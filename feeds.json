@@ -1,12 +1,76 @@
 {
-  "updatedAt": "2026-11-28T04:16:33.197Z",
+  "updatedAt": "2026-11-28T13:12:14.646Z",
   "messages": [
     {
       "source": "BILD.DE",
-      "title": "Sachbearbeiterin schreibt - Darum kündige ich beim Ausländeramt",
-      "excerpt": "Behördenmitarbeiter sehen sich durch geltendes Recht bei Abschiebungen machtlos.",
-      "url": "https://www.bild.de/politik/inland/sachbearbeiterin-vom-auslaenderamt-erklaert-warum-sie-aufgibt-und-kuendigt-6b045898172877701c070484",
-      "publishedAt": "2026-11-28T04:16:33.087Z",
+      "title": "Das wird die Linke freuen - SPD-General findet Enteignungen gut",
+      "excerpt": "Die SPD-Jugend will Klassenkampf und Sozialismus. Unterstützung kommt von Tim Klüssendorf.",
+      "url": "https://www.bild.de/politik/inland/das-wird-die-linke-freuen-spd-general-kluessendorf-flirtet-mit-enteignungen-6b0a945f741a4ef94784b1c5",
+      "publishedAt": "2026-11-28T13:12:14.117Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Aus Angst vor Kiews Seedrohnen? - Putins Schiffe machen plötzlich kehrt!",
+      "excerpt": "Russischer Militärkonvoi nach Libyen stoppt die Fahrt nach Drohnenangriff.",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/ukraine-krieg-putin-konvoi-kehrt-nach-angriff-auf-korvette-in-libyen-abrupt-um-6b0ab024e6dce45621984d7e",
+      "publishedAt": "2026-11-28T13:12:14.117Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Großer Vergleich nach Altersgruppen - So viel geben die Deutschen für Geschenke aus",
+      "excerpt": "Ältere planen mehr für Weihnachtsgeschenke, Haushalte mit wenig Einkommen sparen.",
+      "url": "https://www.bild.de/politik/inland/die-grosse-schere-so-unterschiedlich-schenken-die-deutschen-6b06efe7d4a4a3142c5735df",
+      "publishedAt": "2026-11-28T13:12:14.117Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Weiterfahren oder neu kaufen? - Ab wann lohnt sich ein neues Auto?",
+      "excerpt": "Werkstattkosten, Wertverlust und Rabatte bestimmen, ob sich ein Fahrzeugwechsel lohnt.",
+      "url": "https://www.bild.de/politik/inland/autowechsel-wann-sich-reparieren-oder-ein-e-auto-wirklich-lohnen-6afedde54d1895cf2a8f1246",
+      "publishedAt": "2026-11-28T13:12:14.117Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Tankwart wütet in BILD - Spritpreis-Deckel ist „bürokratisches Monster“",
+      "excerpt": "Benzin und Diesel könnten ab Januar bis zu 30 Cent je Liter teurer werden.",
+      "url": "https://www.bild.de/politik/inland/benzin-und-diesel-tankwart-warnt-vor-drastischen-erhoehungen-der-preise-6b094a6c4f5d4fcd0acd2d67",
+      "publishedAt": "2026-11-28T13:12:14.117Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Millionen Haushalte betroffen - 85 Prozent! Für viele Kunden wird’s ganz bitter",
+      "excerpt": "Rund 3,7 Millionen Haushalte müssen mit höheren Stromkosten rechnen – teils um 85 Prozent.",
+      "url": "https://www.bild.de/politik/inland/strompreise-2027-millionen-haushalten-drohen-hoehere-kosten-6b098e5a3d0d9d6539f8fe4f",
+      "publishedAt": "2026-11-28T13:12:14.117Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "SPD-Chef fehlt bei Bundeskongress - Juso-Chef Türmer lästert über Klingbeil",
+      "excerpt": "Philipp Türmer nennt den Reformkurs der SPD einen Kürzungskurs.",
+      "url": "https://www.bild.de/politik/inland/spd-juso-chef-tuermer-laestert-ueber-klingbeil-stand-jetzt-der-parteivorsitzende-6b0a833ef0cfb7f6d845f4b0",
+      "publishedAt": "2026-11-28T13:12:14.117Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Hohe Abfindungen für Mitarbeiter - 422.000 Euro! Mercedes vergoldet den Abgang",
+      "excerpt": "Zehntausende Mitarbeiter könnten Geld bekommen. BILD kennt die Details der Abfindungen.",
+      "url": "https://www.bild.de/politik/inland/422-000-euro-abfindung-bei-mercedes-lockt-ein-abgang-mit-sternchen-6b09a72083a96bc174605838",
+      "publishedAt": "2026-11-28T13:12:14.117Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Aussage von CDU-Minister statthaft - Berliner Linke scheitert mit Maulkorb-Antrag",
+      "excerpt": "Brandenburgs Innenminister darf weiter über Judenhass und Clan-Kriminalität sprechen.",
+      "url": "https://www.bild.de/politik/inland/berlin-linke-scheitert-mit-maulkorb-antrag-gegen-brandenburgs-innenminister-6b0a7cf7652df535fbf839a7",
+      "publishedAt": "2026-11-28T13:12:14.117Z",
       "category": "POLITIK"
     },
     {
@@ -14,7 +78,15 @@
       "title": "Spritpreis hoch wegen 3 Buchstaben - Regierung könnte neuen Tank-Schock stoppen!",
       "excerpt": "Die höhere Klimaquote verteuert Benzin ab Januar um bis zu sieben Cent je Liter.",
       "url": "https://www.bild.de/politik/inland/spritpreise-2027-regierung-koennte-neuen-preisschock-verhindern-6b09492f4f5d4fcd0acd2d45",
-      "publishedAt": "2026-11-28T04:16:33.087Z",
+      "publishedAt": "2026-11-28T13:12:14.117Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Sachbearbeiterin schreibt - Darum kündige ich beim Ausländeramt",
+      "excerpt": "Behördenmitarbeiter sehen sich durch geltendes Recht bei Abschiebungen machtlos.",
+      "url": "https://www.bild.de/politik/inland/sachbearbeiterin-vom-auslaenderamt-erklaert-warum-sie-aufgibt-und-kuendigt-6b045898172877701c070484",
+      "publishedAt": "2026-11-28T13:12:14.117Z",
       "category": "POLITIK"
     },
     {
@@ -22,7 +94,7 @@
       "title": "Von BILD gekürt - Gewinner & Verlierer",
       "excerpt": "Hier gibt es die aktuellen Gewinner und Verlierer des Tages.",
       "url": "https://www.bild.de/gewinner-verlierer-5c374fa54ae86300019b6bd4",
-      "publishedAt": "2026-11-28T04:16:33.087Z",
+      "publishedAt": "2026-11-28T13:12:14.117Z",
       "category": "POLITIK"
     },
     {
@@ -30,7 +102,7 @@
       "title": "Gesetzentwurf vorgelegt - Union auf der Zinne! Kanzler sauer über SPD-Rentenplan",
       "excerpt": "Mehrere Unionsabgeordnete zu BILD: Diesem Gesetz werde die Fraktion nicht zustimmen!",
       "url": "https://www.bild.de/politik/inland/gesetzentwurf-vorgelegt-spd-rentenplan-bringt-union-jetzt-richtig-auf-die-zinne-6b099ccc741a4ef94784a24a",
-      "publishedAt": "2026-11-28T04:16:33.087Z",
+      "publishedAt": "2026-11-28T13:12:14.117Z",
       "category": "POLITIK"
     },
     {
@@ -38,7 +110,7 @@
       "title": "Haushalt fix - XXL-Schulden! Wer verliert, wer profitiert",
       "excerpt": "2027 steigen viele Kosten, während Stromsteuer und Rente Bürger entlasten.",
       "url": "https://www.bild.de/politik/inland/bundeshaushalt-2027-wer-mehr-zahlt-und-wer-entlastet-wird-6b0970ed3d0d9d6539f8f9de",
-      "publishedAt": "2026-11-28T04:16:33.087Z",
+      "publishedAt": "2026-11-28T13:12:14.117Z",
       "category": "POLITIK"
     },
     {
@@ -46,15 +118,7 @@
       "title": "Netflix-Serie „Hunting Wives“ - Sex-Szene bringt Trump-Sohn auf die Palme",
       "excerpt": "Donald Trump Jr. kritisiert Netflix dafür, an einem Familienfeiertag freizügige Inhalte zu veröffentlichen.",
       "url": "https://www.bild.de/politik/ausland-und-internationales/trump-sohn-regt-sich-ueber-lesbische-sex-szene-bei-netflix-an-thanksgiving-auf-6b09d4e13d0d9d6539f90a65",
-      "publishedAt": "2026-11-28T04:16:33.087Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Millionen Haushalte betroffen - Jetzt kommt der nächste Strompreis-Schock!",
-      "excerpt": "Rund 3,7 Millionen Haushalte müssen mit höheren Stromkosten rechnen – teils um 85 Prozent.",
-      "url": "https://www.bild.de/politik/inland/strompreise-2027-millionen-haushalten-drohen-hoehere-kosten-6b098e5a3d0d9d6539f8fe4f",
-      "publishedAt": "2026-11-28T04:16:33.087Z",
+      "publishedAt": "2026-11-28T13:12:14.117Z",
       "category": "POLITIK"
     },
     {
@@ -62,7 +126,7 @@
       "title": "Bleibt die „Rente mit 63“? - Die 7 wichtigsten Antworten zum Reform-Plan",
       "excerpt": "Schweitzers Reform sorgt für Streit: Bei 45 Beitragsjahren zählen künftig weniger Zeiten.",
       "url": "https://www.bild.de/politik/inland/bleibt-die-rente-mit-63-die-7-wichtigsten-antworten-zum-reform-plan-6b09bd1e527dabc6d4850b63",
-      "publishedAt": "2026-11-28T04:16:33.087Z",
+      "publishedAt": "2026-11-28T13:12:14.117Z",
       "category": "POLITIK"
     },
     {
@@ -70,79 +134,335 @@
       "title": "Generalleutnant Heico Hübner (58) - Dieser Mann soll Putins Panzer stoppen",
       "excerpt": "Heico Hübner wird neuer Heeresinspekteur und soll die Bundeswehr kampfbereit machen.",
       "url": "https://www.bild.de/politik/inland/generalleutnant-heico-huebner-58-dieser-mann-soll-putins-panzer-stoppen-6b096b83741a4ef947849baa",
-      "publishedAt": "2026-11-28T04:16:33.087Z",
+      "publishedAt": "2026-11-28T13:12:14.117Z",
       "category": "POLITIK"
     },
     {
       "source": "BILD.DE",
-      "title": "Trotz Haftbefehl zu G20? - Nach Florida! Trump lädt Putin zu sich nach Hause ein",
-      "excerpt": "Der Kremlchef könnte erstmals seit 2022 am G20-Gipfel teilnehmen.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/g20-gipfel-in-florida-trump-schockt-mit-neuer-putin-einladung-6b09a5393d0d9d6539f90167",
-      "publishedAt": "2026-11-28T04:16:33.087Z",
+      "title": "Parteitag in Dresden - BSW-Eklat! Austritte auf offener Bühne",
+      "excerpt": "Schärfe Abgrenzung gegen AfD abgelehnt.",
+      "url": "https://www.bild.de/politik/inland/bsw-parteitag-mehrheit-fuer-zusammenarbeit-mit-der-afd-6b0a9ef1d6d8a1d6fd2eb342",
+      "publishedAt": "2026-11-28T13:12:14.116Z",
       "category": "POLITIK"
     },
     {
-      "source": "BILD.DE",
-      "title": "Kommentar zu Haushalt und Rente - Große Schritte, aber kein Grund zum Jubeln",
-      "excerpt": "Regierung beschließt den Haushalt 2027 bei 210 Milliarden Euro Schulden.",
-      "url": "https://www.bild.de/politik/meinung-kommentare-kolumnen/kommentar-grosse-schritte-aber-kein-grund-zum-jubeln-6b09b8d445ef2a8affbeee26",
-      "publishedAt": "2026-11-28T04:16:33.087Z",
+      "source": "TAGESSCHAU.DE",
+      "title": "Jusos wollen Frau ohne Regierungsamt an SPD-Spitze",
+      "excerpt": "Regieren und gleichzeitig die Partei führen: Das passt für die Jusos nicht mehr zusammen. Auf seinem Bundeskongress fordert der SPD-Nachwuchs eine klare Trennung der Ämter - und eine Frau an der Spitze.",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/spd-jusos-tuermer-klingbeil-bundeskongress-100.html",
+      "publishedAt": "2026-11-28T13:05:47.000Z",
+      "category": "INNENPOLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Mehrere Opfer bei Explosion nahe einer Schule in Afghanistan",
+      "excerpt": "Nahe einer Schule im Osten Afghanistans hat es eine Explosion gegeben. Durch die Detonation sind offenbar mehrere Schüler getötet worden. Die Behörden sprechen von Fahrlässigkeit.",
+      "url": "https://www.tagesschau.de/ausland/asien/explosion-an-schule-in-afghanistan-100.html",
+      "publishedAt": "2026-11-28T12:59:51.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "DLF",
+      "title": "Sozialpolitik - Union und SPD diskutieren weiter über Rentenreform - Kritik der Arbeitgeber",
+      "excerpt": "Die Diskussion in der Koalition über die Rentenreform geht weiter. CDU und CSU kritisierten vor allem, dass Bundesarbeitsminister Schweitzer die abschlagsfreie Frührente nach 45 Beitragsjahren im Kern erhalten will, auch",
+      "url": "https://www.deutschlandfunk.de/union-und-spd-diskutieren-weiter-ueber-rentenreform-kritik-der-arbeitgeber-100.html",
+      "publishedAt": "2026-11-28T12:51:46.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Juso-Bundeskongress - Juso-Chef Türmer fordert Verstaatlichung im Bereich Wohnen und Gesundheit",
+      "excerpt": "Juso-Chef Türmer hat umfassende Verstaatlichungen in gesellschaftlich wichtigen Bereichen wie Wohnen und Gesundheit gefordert. Auf dem Bundeskongress der SPD-Nachwuchsorganisation in Bochum sagte Türmer, es sei nicht hin",
+      "url": "https://www.deutschlandfunk.de/juso-chef-tuermer-fordert-verstaatlichung-im-bereich-wohnen-und-gesundheit-102.html",
+      "publishedAt": "2026-11-28T12:51:46.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Bundesparteitag in Dresden - BSW-Vorsitzender De Masi wirbt für eine sachbezogene Zusammenarbeit mit der AfD",
+      "excerpt": "Im BSW wird weiter über die Frage einer Zusammenarbeit mit der AfD gerungen. Der Vorsitzende De Masi warnte seine Partei vor einer Spaltung in dieser Frage. Er warb für eine sachbezogene Zusammenarbeit.",
+      "url": "https://www.deutschlandfunk.de/bsw-vorsitzender-de-masi-wirbt-fuer-eine-sachbezogene-zusammenarbeit-mit-der-afd-102.html",
+      "publishedAt": "2026-11-28T12:51:46.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Gosen-Neu Zittau - Brandenburg ehrt getöteten Erzieher für besonderen Mut",
+      "excerpt": "Nach der Gewalttat an einer Schule im brandenburgischen Gosen-Neu Zittau im vergangenen Sommer ist heute der Mut eines dabei getöteten Erziehers gewürdigt worden.",
+      "url": "https://www.deutschlandfunk.de/brandenburg-ehrt-getoeteten-erzieher-fuer-besonderen-mut-100.html",
+      "publishedAt": "2026-11-28T12:51:46.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Angaben britischer Behörde - Bewaffnete Angreifer kapern Schiff vor jemenitischer Küste",
+      "excerpt": "Vor der Küste des Jemen haben bewaffnete Angreifer nach Angaben der britischen Schifffahrtsbehörde ein Frachtschiff gekapert.",
+      "url": "https://www.deutschlandfunk.de/bewaffnete-angreifer-kapern-schiff-vor-jemenitischer-kueste-102.html",
+      "publishedAt": "2026-11-28T12:51:46.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Ukraine-Krieg - Hunderte Drohnen auf dem Weg nach Moskau abgefangen",
+      "excerpt": "Die russische Flugabwehr hat in der Nacht nach offizieller Darstellung erneut hunderte Drohnen auf dem Weg nach Moskau abgefangen.",
+      "url": "https://www.deutschlandfunk.de/hunderte-drohnen-auf-dem-weg-nach-moskau-abgefangen-102.html",
+      "publishedAt": "2026-11-28T12:51:46.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Spanien - Gekenterter Tanker soll in Hafen von Cartagena geschleppt werden",
+      "excerpt": "Der gestern vor der spanischen Insel Ibiza gekenterte Tanker soll in den Hafen von Cartagena geschleppt werden.",
+      "url": "https://www.deutschlandfunk.de/gekenterter-tanker-soll-in-hafen-von-cartagena-geschleppt-werden-112.html",
+      "publishedAt": "2026-11-28T12:51:46.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Jemen - Saudi-Arabien und Huthi-Miliz mit neuen Angriffen",
+      "excerpt": "Saudi-Arabien und die pro-iranische Huthi-Miliz im Jemen haben erneut Angriffe auf die Hauptstädte beider Länder gemeldet.",
+      "url": "https://www.deutschlandfunk.de/saudi-arabien-und-huthi-miliz-mit-neuen-angriffen-100.html",
+      "publishedAt": "2026-11-28T12:51:46.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Erderwärmung - Umweltminister Schneider für Umbau an Rhein",
+      "excerpt": "Bundesumweltminister Schneider plädiert angesichts des voranschreitenden Klimawandels für Änderungen am Rhein.",
+      "url": "https://www.deutschlandfunk.de/umweltminister-schneider-fuer-umbau-an-rhein-100.html",
+      "publishedAt": "2026-11-28T12:51:46.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Bundesagentur für Arbeit - Nahles: \"Berufseinstieg fällt vielen Jugendlichen offenbar schwer\"",
+      "excerpt": "Die Bundesagentur für Arbeit registriert bei Jugendlichen ein Zögern bei der Entscheidung für einen Berufseinstieg.",
+      "url": "https://www.deutschlandfunk.de/nahles-berufseinstieg-faellt-vielen-jugendlichen-offenbar-schwer-106.html",
+      "publishedAt": "2026-11-28T12:51:46.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Sozialpolitik - Bundesarbeitsminister Schweitzer verteidigt Entwurf für Rentenreform",
+      "excerpt": "Bundesarbeitsminister Schweitzer hat seinen Entwurf für eine Rentenreform verteidigt. Der SPD-Politiker sprach in der ARD von einem tragfähigen Kompromissvorschlag. Auch seien die Gemeinsamkeiten in der schwarz-roten Koa",
+      "url": "https://www.deutschlandfunk.de/bundesarbeitsminister-schweitzer-verteidigt-entwurf-fuer-rentenreform-100.html",
+      "publishedAt": "2026-11-28T12:51:46.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Nach \"Nius\"-Absage - Medienunternehmen VRM sagt nun auch möglichen Druckauftrag für \"Junge Welt\" ab",
+      "excerpt": "Das Medienunternehmen VRM sagt nach dem Druckauftrag für \"Nius\" nun auch einen möglichen Auftrag für die \"Junge Welt\" ab.",
+      "url": "https://www.deutschlandfunk.de/medienunternehmen-vrm-sagt-nun-auch-moeglichen-druckauftrag-fuer-junge-welt-ab-102.html",
+      "publishedAt": "2026-11-28T12:51:46.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Afghanistan - Mindestens sieben Tote bei Sprengstoff-Explosion - Ursache unbekannt",
+      "excerpt": "In Afghanistan sind bei einer Explosion mindestens sieben Menschen ums Leben gekommen.",
+      "url": "https://www.deutschlandfunk.de/mindestens-sieben-tote-bei-sprengstoff-explosion-ursache-unbekannt-102.html",
+      "publishedAt": "2026-11-28T12:51:46.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Sicherheit - Flugbetrieb in Köln-Bonn nach Drohnensichtung gestoppt",
+      "excerpt": "Eine Drohne hat den Betrieb am Flughafen Köln/Bonn für über zwei Stunden lahmgelegt.",
+      "url": "https://www.deutschlandfunk.de/flugbetrieb-in-koeln-bonn-nach-drohnensichtung-gestoppt-104.html",
+      "publishedAt": "2026-11-28T12:51:46.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Frankreich - Durchsuchung in Parteizentrale des Rassemblement National",
+      "excerpt": "In Frankreich ist in der Parteizentrale des Rassemblement National das Büro des Wahlprogramm-Koordinators von Präsidentschaftskandidatin Le Pen durchsucht worden. Nach Informationen der Nachrichtenagentur AFP fand die Ak",
+      "url": "https://www.deutschlandfunk.de/durchsuchung-in-parteizentrale-des-rassemblement-national-100.html",
+      "publishedAt": "2026-11-28T12:51:46.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Interview der Woche - Verbraucherzentrale Bundesverband: Vorständin Pop für weitere Entlastungen bei Energiekosten",
+      "excerpt": "Der Verbraucherzentrale Bundesverband fordert weitergehende Maßnahmen zur Entlastung der Bürger bei den Energiekosten. Die Vorständin des Bundesverbands, Pop, sagte im \"Interview der Woche\" des Deutschlandfunks, die von ",
+      "url": "https://www.deutschlandfunk.de/verbraucherzentrale-bundesverband-vorstaendin-pop-fuer-weitere-entlastungen-bei-energiekosten-102.html",
+      "publishedAt": "2026-11-28T12:51:46.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Zeitgenössische Kunst - In Brüssel öffnet das Kunstmuseum \"Kanal\" - eines der größten Museumsprojekte Europas",
+      "excerpt": "In Brüssel hat seit heute ein neues Museum für zeitgenössische Kunst.",
+      "url": "https://www.deutschlandfunk.de/in-bruessel-oeffnet-das-kunstmuseum-kanal-eines-der-groessten-museumsprojekte-europas-102.html",
+      "publishedAt": "2026-11-28T12:51:46.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Nach zehn Jahren Umzugsphase - Neues \"London Museum\" in historischer Markthalle eröffnet",
+      "excerpt": "Nach jahrelangen Umzugsarbeiten wird das \"London Museum\" wiedereröffnet - an einem neuen Standort.",
+      "url": "https://www.deutschlandfunk.de/neues-london-museum-in-historischer-markthalle-eroeffnet-102.html",
+      "publishedAt": "2026-11-28T12:51:46.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "SPIEGEL.DE",
+      "title": "BSW und AfD: Fabio De Masi wirbt für sachbezogene Zusammenarbeit",
+      "excerpt": "Die Zusammenarbeit mit der AfD rettet das BSW vor der Bedeutungslosigkeit, so sehen es offenbar viele in der Partei. Ihr Co-Chef De Masi spricht sich deshalb dafür aus, »strategisch klug« vorzugehen.",
+      "url": "https://www.spiegel.de/politik/deutschland/bsw-und-afd-fabio-de-masi-wirbt-fuer-sachbezogene-zusammenarbeit-a-858dd2c9-8a00-41ef-925a-90558ed76c30#ref=rss",
+      "publishedAt": "2026-11-28T12:27:00.000Z",
       "category": "POLITIK"
     },
     {
-      "source": "BILD.DE",
-      "title": "Gesetzentwurf am Black Friday - BILD-Politikchef erklärt den Renten-Deal",
-      "excerpt": "Ausgerechnet am Black Friday hat Arbeitsminister Schweitzer seinen Entwurf für die Rentenreform ans Kanzleramt geschickt. Ob das ein...",
-      "url": "https://www.bild.de/politik/gesetzentwurf-am-black-friday-bild-politikchef-erklaert-den-renten-deal-6b0997703d0d9d6539f90001",
-      "publishedAt": "2026-11-28T04:16:33.087Z",
+      "source": "TAZ.DE",
+      "title": "Ärzte ohne Grenzen im Gazastreifen: Israelische Armee tötet zwei Mitarbeiter",
+      "excerpt": "Ärzte ohne Grenzen beklagt einen Angriff auf eine Klinik in Gaza. Zwei Wachleute wurden getötet. Israels Armee behauptet, sie hätten der Hamas angehört. mehr...",
+      "url": "https://taz.de/Aerzte-ohne-Grenzen-im-Gazastreifen/!6234031/",
+      "publishedAt": "2026-11-28T12:22:00.000Z",
       "category": "POLITIK"
     },
     {
-      "source": "BILD.DE",
-      "title": "Ukraine landet Wirkungstreffer - Die Jagd auf Russlands Bomber",
-      "excerpt": "Die Ukraine zerstört russische Kampfjets am Boden, um Gleitbomben zu stoppen.",
-      "url": "https://www.bild.de/politik/ukraine-landet-wirkungstreffer-die-jagd-auf-russlands-bomber-6b0999f683a96bc174605706",
-      "publishedAt": "2026-11-28T04:16:33.087Z",
+      "source": "TAGESSCHAU.DE",
+      "title": "Datenleak zeigt Ausmaß russischer Verluste im Krieg gegen die Ukraine",
+      "excerpt": "Russland hält die offiziellen Zahlen zu seinen Verlusten im Ukraine-Krieg unter Verschluss. Nun liefert ein Hackerangriff auf die Statistikbehörde Einblicke - und gibt Hinweise auf Hunderttausende getötete russische Sold",
+      "url": "https://www.tagesschau.de/ausland/europa/russland-rosstat-datenleak-hacker-100.html",
+      "publishedAt": "2026-11-28T12:16:17.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Jean-Luc Mélenchon in Deutschland: Die Medien warnen, die Jugend jubelt",
+      "excerpt": "Bei einem Besuch in Berlin wirbt Frankreichs prominentester Linker Jean-Luc Mélenchon für eine europäische Zeitenwende – in deren Zentrum er sich selbst sieht. mehr...",
+      "url": "https://taz.de/Jean-Luc-Melenchon-in-Deutschland/!6234027/",
+      "publishedAt": "2026-11-28T11:52:00.000Z",
       "category": "POLITIK"
     },
     {
-      "source": "BILD.DE",
-      "title": "Merz und Klingbeil atmen auf - Bundestag beschließt Mega-Schulden-Haushalt",
-      "excerpt": "Berlin – Deutschlands Schuldenberg wird noch weiter wachsen. Der Bundestag hat am Freitag den XXL-Haushalt für das Jahr 2027 beschlo...",
-      "url": "https://www.bild.de/politik/inland/bundestag-beschliesst-mega-schulden-haushalt-6b0987ca3d0d9d6539f8fcf1",
-      "publishedAt": "2026-11-28T04:16:33.087Z",
+      "source": "TAZ.DE",
+      "title": "Moderatorin über Friedhofs-Veranstaltung: „Leben und Sterben ein bisschen zusammentackern“",
+      "excerpt": "Texte und Musik, Gespräch und geschmierte Stullen: In der Reihe „Das letzte Wort“ bittet Tania Kibermanis erstmals auf den Parkfriedhof Hamburg-Ohlsdorf. mehr...",
+      "url": "https://taz.de/Moderatorin-ueber-Friedhofs-Veranstaltung/!6229844/",
+      "publishedAt": "2026-11-28T11:00:00.000Z",
       "category": "POLITIK"
     },
     {
-      "source": "BILD.DE",
-      "title": "2 Prozent mehr ab Mai - Das steht bei 40 Metallberufen auf dem Lohnzettel",
-      "excerpt": "Tarifabschluss bringt Beschäftigten 2027 und 2028 mehr Geld.",
-      "url": "https://www.bild.de/politik/inland/metall-tarif-2027-so-viel-mehr-verdienen-40-berufe-6b0969d198adb43a8b3684b1",
-      "publishedAt": "2026-11-28T04:16:33.087Z",
+      "source": "TAZ.DE",
+      "title": "Stadtgespräch aus Seoul: Metalldetektoren gegen KI-Betrug",
+      "excerpt": "Die südkoreanische Aufnahmeprüfung Suneung ist ein Großereignis im Land. Damit Schü­le­r*in­nen keine KI nutzen, gibt es aufwändigste Sicherheitsvorkehrungen. mehr...",
+      "url": "https://taz.de/Stadtgespraech-aus-Seoul/!6227894/",
+      "publishedAt": "2026-11-28T10:52:00.000Z",
       "category": "POLITIK"
     },
     {
-      "source": "BILD.DE",
-      "title": "Minister Schweitzer legt Gesetzentwurf vor - Rentenreform! Wer dann länger arbeiten müsste",
-      "excerpt": "Exklusiv! Was Arbeitsminister Schweitzer plant",
-      "url": "https://www.bild.de/politik/inland/minister-schweitzer-legt-gesetzentwurf-vor-rentenreform-da-wer-jetzt-laenger-arbeiten-muss-6b0979bb6a4ea151d91c2638",
-      "publishedAt": "2026-11-28T04:16:33.087Z",
+      "source": "TAZ.DE",
+      "title": "Buch über den Spanischen Bürgerkrieg: Sie kämpften auch für ihre eigenen Rechte",
+      "excerpt": "Der Historiker Hartmut Botsmann beleuchtet in seinem Buch „Mallorca 1936“ die Rolle von Frauen im Spanischen Bürgerkrieg auf Mallorca. mehr...",
+      "url": "https://taz.de/Buch-ueber-den-Spanischen-Buergerkrieg/!6232355/",
+      "publishedAt": "2026-11-28T10:50:00.000Z",
       "category": "POLITIK"
     },
     {
-      "source": "BILD.DE",
-      "title": "Nach Blockade-Skandal im Bundestag - Klöckner liest Reichinnek die Leviten",
-      "excerpt": "Linken-Abgeordneten drohen nach einer Sitzblockade bis zu 2000 Euro Ordnungsgeld.",
-      "url": "https://www.bild.de/politik/inland/blockade-skandal-im-bundestag-kloeckner-liest-reichinnek-die-leviten-6b0971cc98adb43a8b3685ae",
-      "publishedAt": "2026-11-28T04:16:33.087Z",
+      "source": "TAZ.DE",
+      "title": "Wahl in Sachsen-Anhalt: Bald ist Black Tuesday",
+      "excerpt": "In zehn Tagen könnte Ulrich Siegmund von der AfD zum Ministerpräsidenten gewählt werden. Drei Szenarien sind realistisch. Alle sind schlecht. mehr...",
+      "url": "https://taz.de/Wahl-in-Sachsen-Anhalt/!6227823/",
+      "publishedAt": "2026-11-28T10:45:00.000Z",
       "category": "POLITIK"
     },
     {
-      "source": "BILD.DE",
-      "title": "Gescheiterter Gipfel - Das sind die Gierigen beim EU- Milliarden-Poker",
-      "excerpt": "Merz will den Brüsseler Haushalt kürzen und mehr Geld für Verteidigung sichern.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/eu-gipfel-im-streit-gescheitert-wer-merz-an-die-milliarden-will-6b09408f4f5d4fcd0acd2c4d",
-      "publishedAt": "2026-11-28T04:16:33.087Z",
+      "source": "TAZ.DE",
+      "title": "Rechtsstreit mit Apple: OpenAI reicht Gegenklage ein",
+      "excerpt": "Im Juli hatte Apple den ChatGPT-Entwickler wegen des Diebstahls von Geschäftsgeheimnissen vor Gericht gebracht. Jetzt kontert das KI-Unternehmen mit dem gleichen Vorwurf. mehr...",
+      "url": "https://taz.de/Rechtsstreit-mit-Apple/!6234025/",
+      "publishedAt": "2026-11-28T10:02:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Mitarbeiter von Ärzte ohne Grenzen im Gazastreifen getötet",
+      "excerpt": "Israel wirft der Hamas im Gazastreifen immer wieder vor, sich als humanitäre Helfer auszugeben. Nun hat das Militär bei einem Angriff zwei Wachleute von Ärzte ohne Grenzen getötet. Die Hilfsorganisation zeigt sich empört",
+      "url": "https://www.tagesschau.de/ausland/asien/gaza-israel-angriff-hamas-aerzte-ohne-grenzen-100.html",
+      "publishedAt": "2026-11-28T09:58:16.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Volksabstimmung: Darf die Schweiz bald einfacher Waffen verkaufen?",
+      "excerpt": "Das Schweizer Recht erlaubt den Export von Rüstungsgütern nur unter engen Vorgaben. Das schwäche die Sicherheit des Landes, meint die Regierung. Sie will das ändern - und lässt die Schweizer am Sonntag darüber abstimmen.",
+      "url": "https://www.tagesschau.de/ausland/europa/schweiz-abstimmung-kriegsmaterialgesetz-100.html",
+      "publishedAt": "2026-11-28T09:45:23.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Gas-Pipeline in Alaska: Auf wankendem Grund",
+      "excerpt": "Donald Trump will eine 1.300 Kilometer lange Pipeline quer durch Alaska bauen. Doch der Boden, auf dem sie stehen soll, taut. mehr...",
+      "url": "https://taz.de/Gas-Pipeline-in-Alaska/!6227863/",
+      "publishedAt": "2026-11-28T09:45:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "SPIEGEL.DE",
+      "title": "BSW berät auf Parteitag über Umgang mit AfD – Mitgründer Klaus Ernst droht erneut mit Austritt",
+      "excerpt": "In Dresden kommen die Delegierten des BSW erneut zum Parteitag zusammen. Mitgründer Klaus Ernst bringt sich zuvor in Stellung.",
+      "url": "https://www.spiegel.de/politik/bsw-beraet-auf-parteitag-ueber-umgang-mit-afd-mitgruender-ernst-droht-erneut-mit-austritt-a-934e247e-3023-4da5-b420-f7c0d460efdc#ref=rss",
+      "publishedAt": "2026-11-28T09:34:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Ärger um Francesca Albanese: Costa Rica verweigert UN-Sonderberichterstatterin Einreise",
+      "excerpt": "Sie sollte die Ehrendoktorwürde einer Uni erhalten, wurde aber aus „Gründen der nationalen Sicherheit“ nicht ins Land gelassen. Das UN-Kommissariat zeigt sich „tief besorgt“. mehr...",
+      "url": "https://taz.de/Aerger-um-Francesca-Albanese/!6234022/",
+      "publishedAt": "2026-11-28T09:25:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Debatte über Elif Eralp: Eine Kämpferin soll regieren lernen",
+      "excerpt": "Eine Frau darf Wahlsiegerin sein – aber bevor Elif Eralp regieren darf, muss offenbar erst ihre Persönlichkeit durchdekliniert werden. mehr...",
+      "url": "https://taz.de/Debatte-ueber-Elif-Eralp/!6233757/",
+      "publishedAt": "2026-11-28T09:00:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Der Hausbesuch: Samstags gibt es Suppe für alle",
+      "excerpt": "Die WohnUnion in Halle pachtet Häuser und baut kollektive Wohnstrukturen auf. Elisabeth Otto, Ute Krause und Curt Stauss leben dort gemeinsam. mehr...",
+      "url": "https://taz.de/Genossenschaftliches-Wohnen/!6227522/",
+      "publishedAt": "2026-11-28T07:47:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Erinnerungen an Detlef Kuhlbrodt: Berliner Szenen als Fenster zur Welt",
+      "excerpt": "Über Texte, die von gar nichts handeln, kollektive Ekstase, das Rauchen, und warum er vor „paar“ nie „ein“ setzte: Szenen im Gedenken an Detlef Kuhlbrodt. mehr...",
+      "url": "https://taz.de/Erinnerungen-an-Detlef-Kuhlbrodt/!6227881/",
+      "publishedAt": "2026-11-28T07:40:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "SPIEGEL.DE",
+      "title": "Rente: Arbeitsminister Schweitzer verärgert Union mit eigenem Rentenplan - die Stimmen",
+      "excerpt": "Arbeitsminister Alexander Schweitzer prescht mit seinem Rentenplan vor. Die Union reagiert verärgert, die SPD lobt einen »guten Ausgleich«. Wer was sagt – der Überblick.",
+      "url": "https://www.spiegel.de/politik/rente-arbeitsminister-schweitzer-veraergert-union-mit-eigenem-rentenplan-die-stimmen-a-55dea0b2-3d47-4c29-89c2-3bc1ad73b4f7#ref=rss",
+      "publishedAt": "2026-11-28T06:56:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "SPIEGEL.DE",
+      "title": "Deutsche Bahn: Steffen Bilger schließt weniger Verbindungen für mehr Pünktlichkeit nicht aus",
+      "excerpt": "Das Schienennetz ist überlastet, viele Züge kommen zu spät. Eine Expertenkommission soll Vorschläge machen, wie die Bahn wieder pünktlicher wird. Verkehrsminister Steffen Bilger skizziert eine Ultima Ratio.",
+      "url": "https://www.spiegel.de/politik/deutsche-bahn-verkehrsminister-bilger-schliesst-reduzierung-von-zugverbindungen-nicht-aus-a-93f03fc0-0a5b-4e7e-9499-9f9241fafc80#ref=rss",
+      "publishedAt": "2026-11-28T06:29:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "SPIEGEL.DE",
+      "title": "News: Pedro Sánchez unter Druck, Welthungerkrise, Streit um Arbeitsminister Schweitzer",
+      "excerpt": "In Spanien muss der Linke Pedro Sánchez seine Abwahl fürchten. Die Weltgemeinschaft versagt im Kampf gegen den Hunger. Und Arbeitsminister Alexander Schweitzer bringt die Union gegen sich auf. Das ist die Lage am Samstag",
+      "url": "https://www.spiegel.de/politik/deutschland/news-pedro-sanchez-unter-druck-welthungerkrise-streit-um-arbeitsminister-schweitzer-a-3d869da9-bc60-41fd-b33a-7cae1ee61e1d#ref=rss",
+      "publishedAt": "2026-11-28T05:34:00.000Z",
       "category": "POLITIK"
     },
     {
@@ -154,163 +474,11 @@
       "category": "POLITIK"
     },
     {
-      "source": "DLF",
-      "title": "Frankreich - Durchsuchung in Parteizentrale des Rassemblement National",
-      "excerpt": "In Frankreich ist in der Parteizentrale des Rassemblement National das Büro des Wahlprogramm-Koordinators von Präsidentschaftskandidatin Le Pen durchsucht worden. Nach Informationen der Nachrichtenagentur AFP fand die Ak",
-      "url": "https://www.deutschlandfunk.de/durchsuchung-in-parteizentrale-des-rassemblement-national-100.html",
-      "publishedAt": "2026-11-28T03:43:02.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Sozialpolitik - Bundesarbeitsminister Schweitzer verteidigt Entwurf für Rentenreform",
-      "excerpt": "Bundesarbeitsminister Schweitzer hat seinen Entwurf für eine Rentenreform verteidigt. Der SPD-Politiker sprach in der ARD von einem tragfähigen Kompromissvorschlag. Auch seien die Gemeinsamkeiten in der schwarz-roten Koa",
-      "url": "https://www.deutschlandfunk.de/bundesarbeitsminister-schweitzer-verteidigt-entwurf-fuer-rentenreform-100.html",
-      "publishedAt": "2026-11-28T03:43:02.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Bundesagentur für Arbeit - Nahles: \"Berufseinstieg fällt vielen Jugendlichen offenbar schwer\"",
-      "excerpt": "Die Bundesagentur für Arbeit registriert bei Jugendlichen ein Zögern bei der Entscheidung für einen Berufseinstieg.",
-      "url": "https://www.deutschlandfunk.de/nahles-berufseinstieg-faellt-vielen-jugendlichen-offenbar-schwer-100.html",
-      "publishedAt": "2026-11-28T03:43:02.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Bundeskongress - Juso-Chef wirft SPD Orientierungs- und Mutlosigkeit vor",
-      "excerpt": "Juso-Chef Türmer hat der SPD Orientierungs- und Mutlosigkeit vorgeworfen.",
-      "url": "https://www.deutschlandfunk.de/juso-chef-wirft-spd-orientierungs-und-mutlosigkeit-vor-108.html",
-      "publishedAt": "2026-11-28T03:43:02.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Erderwärmung - Umweltminister Schneider für Umbau an Rheins",
-      "excerpt": "Bundesumweltminister Schneider plädiert angesichts des voranschreitenden Klimawandels für Änderungen am Rhein.",
-      "url": "https://www.deutschlandfunk.de/umweltminister-schneider-fuer-umbau-an-rheins-102.html",
-      "publishedAt": "2026-11-28T03:43:02.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Interview der Woche - Verbraucherzentrale Bundesverband: Vorständin Pop für weitere Entlastungen bei Energiekosten",
-      "excerpt": "Der Verbraucherzentrale Bundesverband fordert weitergehende Maßnahmen zur Entlastung der Bürger bei den Energiekosten. Die Vorständin des Bundesverbands, Pop, sagte im \"Interview der Woche\" des Deutschlandfunks, die von ",
-      "url": "https://www.deutschlandfunk.de/verbraucherzentrale-bundesverband-vorstaendin-pop-fuer-weitere-entlastungen-bei-energiekosten-102.html",
-      "publishedAt": "2026-11-28T03:43:02.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Sicherheit - Flugbetrieb in Köln-Bonn nach Drohnensichtung gestoppt",
-      "excerpt": "Eine Drohne hat den Betrieb am Flughafen Köln/Bonn für über zwei Stunden lahmgelegt.",
-      "url": "https://www.deutschlandfunk.de/flugbetrieb-in-koeln-bonn-nach-drohnensichtung-gestoppt-104.html",
-      "publishedAt": "2026-11-28T03:43:02.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Gazastreifen - Unterschiedliche Angaben über durch israelische Armee Getötete",
-      "excerpt": "Nach der Tötung zweier Mitarbeiter der Hilfsorganisation Ärzte ohne Grenzen im Gazastreifen durch das israelische Militär gibt es unterschiedliche Darstellungen über die Hintergründe.",
-      "url": "https://www.deutschlandfunk.de/unterschiedliche-angaben-ueber-durch-israelische-armee-getoetete-102.html",
-      "publishedAt": "2026-11-28T03:43:02.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Militär - Russland stellt U-Boot mit Hyperschallraketen offiziell in Dienst",
-      "excerpt": "Der russische Präsident Putin hat ein neues U-Boot mit Hyperschallraketen an Bord offiziell in Dienst gestellt.",
-      "url": "https://www.deutschlandfunk.de/russland-stellt-u-boot-mit-hyperschallraketen-offiziell-in-dienst-104.html",
-      "publishedAt": "2026-11-28T03:43:02.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Iran-Konflikt - US-Militär meldet Angriff auf Handelsschiff im Golf von Oman",
-      "excerpt": "Das US-Militär hat nach eigenen Angaben ein Handelsschiff im Golf von Oman angegriffen.",
-      "url": "https://www.deutschlandfunk.de/us-militaer-meldet-angriff-auf-handelsschiff-im-golf-von-oman-110.html",
-      "publishedAt": "2026-11-28T03:43:02.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Parteien - BSW-Parteitag in Dresden: Streit über Umgang mit der AfD",
-      "excerpt": "Auf dem BSW-Bundesparteitag ringen die Delegierten über den künftigen Kurs.",
-      "url": "https://www.deutschlandfunk.de/bsw-parteitag-in-dresden-streit-ueber-umgang-mit-der-afd-110.html",
-      "publishedAt": "2026-11-28T03:43:02.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Spanien - Gekenterter Tanker soll in Hafen von Cartagena geschleppt werden",
-      "excerpt": "Der gestern vor der spanischen Insel Ibiza gekenterte Tanker soll in den Hafen von Cartagena geschleppt werden.",
-      "url": "https://www.deutschlandfunk.de/gekenterter-tanker-soll-in-hafen-von-cartagena-geschleppt-werden-104.html",
-      "publishedAt": "2026-11-28T03:43:02.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Fußball-Bundesliga - Werder Bremen - Borussia Mönchengladbach: 3:3",
-      "excerpt": "Werder Bremen und Borussia Mönchengladbach haben sich im Freitagsspiel der Fußball-Bundesliga unentschieden getrennt. Die Partie endete 3:3. Damit bleibt Mönchengladbach Tabellenletzter.",
-      "url": "https://www.deutschlandfunk.de/werder-bremen-borussia-moenchengladbach-3-108.html",
-      "publishedAt": "2026-11-28T03:43:02.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Sicherheit - \"Spiegel\": Proiranische Gruppe plante auch Anschlag auf Synagoge in Schweden",
-      "excerpt": "Im Fall der mutmaßlichen Terrorgruppe, die einen Anschlag auf eine Kölner Synagoge geplant haben soll, gibt es offenbar auch eine Spur nach Schweden.",
-      "url": "https://www.deutschlandfunk.de/spiegel-proiranische-gruppe-plante-auch-anschlag-auf-synagoge-in-schweden-104.html",
-      "publishedAt": "2026-11-28T03:43:02.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Sicherheit - Ukraine ⁠will Waffenruhe im Schwarzen Meer zur Sicherung des Lebensmittelexports",
-      "excerpt": "Die Ukraine ⁠strebt nach eigenen Angaben eine Waffenruhe im Schwarzen Meer zur Sicherung des Lebensmittelexports an.",
-      "url": "https://www.deutschlandfunk.de/ukraine-will-waffenruhe-im-schwarzen-meer-zur-sicherung-des-lebensmittelexports-104.html",
-      "publishedAt": "2026-11-28T03:43:02.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Neues Bündnis - Türkei ratifiziert Verteidigungspakt mit Saudi-Arabien und Pakistan",
-      "excerpt": "Durch die Zustimmung des türkischen Präsidenten Erdogan ist das neue Verteidigungsabkommen des Landes mit Saudi-Arabien und Pakistan in Kraft getreten.",
-      "url": "https://www.deutschlandfunk.de/tuerkei-ratifiziert-verteidigungspakt-mit-saudi-arabien-und-pakistan-102.html",
-      "publishedAt": "2026-11-28T03:43:02.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Hamburg - Sadistisches Online-Netzwerk: Höchststrafe für \"White Tiger\" beantragt",
-      "excerpt": "Die Hamburger Staatsanwaltschaft fordert die Höchststrafe für den heute 22-Jährigen, der unter dem Namen \"White Tiger\" führendes Mitglied eines sadistischen Online-Netzwerks gewesen sein soll.",
-      "url": "https://www.deutschlandfunk.de/sadistisches-online-netzwerk-hoechststrafe-fuer-white-tiger-beantragt-106.html",
-      "publishedAt": "2026-11-28T03:43:02.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Zeitgenössische Kunst - Köln soll für 100 Millionen Euro ein neues Museum bekommen",
-      "excerpt": "In Köln soll einem Bericht zufolge ein neues, privat finanziertes Museum für zeitgenössische Kunst entstehen.",
-      "url": "https://www.deutschlandfunk.de/koeln-soll-fuer-100-millionen-euro-ein-neues-museum-bekommen-106.html",
-      "publishedAt": "2026-11-28T03:43:02.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
       "source": "TAGESSCHAU.DE",
       "title": "Treibstoffkrise in Malawi: Kaum Geld - und dann der Iran-Krieg",
       "excerpt": "Malawi leidet unter einer extremen Treibstoffkrise. Die fragile Wirtschaft hängt vom Tabakexport ab - zu schwachen Deviseneinnahmen kommt die Lage an der Straße von Hormus hinzu. Die Krise wirkt sich auf alle Lebensberei",
       "url": "https://www.tagesschau.de/ausland/afrika/malawi-treibstoffkrise-100.html",
       "publishedAt": "2026-11-28T03:34:41.000Z",
-      "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "US-Militär beschießt Frachter im Golf von Oman",
-      "excerpt": "Im Golf von Oman hat das US-Militär nach eigenen Angaben ein Handelsschiff beschossen. Die Besatzung habe versucht, die US-Blockade iranischer Häfen zu durchbrechen. Das Schiff sei manövrierunfähig, die Crew unverletzt.",
-      "url": "https://www.tagesschau.de/ausland/asien/iran-usa-frachter-beschuss-golf-oman-100.html",
-      "publishedAt": "2026-11-28T03:27:38.000Z",
       "category": "AUSLANDSPOLITIK"
     },
     {
@@ -348,7 +516,7 @@
     {
       "source": "TAZ.DE",
       "title": "Erstes deutsches Supermodel: Eine Kunstfigur ihrer Zeit",
-      "excerpt": "Vera von Lehndorff ist mit 87 Jahren gestorben. Mit ihrer Hauprolle im Filmklassiker „Blow Up“ von Michelangelo Antionioni wurde sie weltberühmt. mehr...",
+      "excerpt": "Vera von Lehndorff ist mit 87 Jahren gestorben. Mit ihrer Rolle im Filmklassiker „Blow Up“ von Michelangelo Antonioni wurde sie weltberühmt. mehr...",
       "url": "https://taz.de/Erstes-deutsches-Supermodel/!6233850/",
       "publishedAt": "2026-11-27T19:28:00.000Z",
       "category": "POLITIK"
@@ -372,41 +540,9 @@
     {
       "source": "TAZ.DE",
       "title": "Neue Daten der WHO: Warum in Russland weniger gesoffen wird",
-      "excerpt": "Der Alkoholkonsum der Russen geht zurück: so sehr, dass die Deutschen mittlerweile mehr als sie trinken. In welchen Ländern noch mehr getrunken wird. mehr...",
+      "excerpt": "Der Alkoholkonsum der Russen geht zurück – so sehr, dass die Deutschen mittlerweile mehr als sie trinken. In welchen Ländern noch mehr getrunken wird. mehr...",
       "url": "https://taz.de/Alkoholkonsum-niedriger-als-in-Deutschland-Warum-trinken-die-Russen-nicht-mehr-so-viel/!6234000/",
       "publishedAt": "2026-11-27T19:19:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "EU-Haushalt: Es geht nicht nur um Geld, sondern auch um eine Vision",
-      "excerpt": "Beim neuen EU-Haushalt gibt es viele Konfliktpunkte: Ukrainehilfen, Subventionen, Regionalförderung. Was die EU sein will, muss geklärt werden. mehr...",
-      "url": "https://taz.de/EU-Haushalt/!6227846/",
-      "publishedAt": "2026-11-27T19:14:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Ministerpräsidenten-Wahl in Spanien: Dieser alte Hund",
-      "excerpt": "Schon oft wurde der spanische Ministerpräsident Pedro Sánchez totgesagt. Jedes Mal kam er zurück. Schafft er es auch bei diesen Wahlen? mehr...",
-      "url": "https://taz.de/Ministerpraesidenten-Wahl-in-Spanien/!6223525/",
-      "publishedAt": "2026-11-27T19:08:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Israel nach den Wahlen: Ein seltsames Dazwischen",
-      "excerpt": "Vier Wochen nach Israels Schicksalswahl ist noch unklar, wie es politisch weitergeht. Stimmen aus einem zerrissenen Land, das nach seinem Weg sucht. mehr...",
-      "url": "https://taz.de/Israel-vier-Wochen-nach-der-Schicksalswahl-Wie-geht-es-weiter/!6227850/",
-      "publishedAt": "2026-11-27T18:57:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Jeremy Corbyn über linke Politik: „Wir haben einen Weg aufgezeigt“",
-      "excerpt": "Der britische Ex-Labour-Chef über den aktuellen Trend nach links, seinen Nachfolger Andy Burnham und sein „Gaza-Tribunal“, das er in Berlin vorstellt. mehr...",
-      "url": "https://taz.de/Jeremy-Corbyn-ueber-linke-Politik/!6233807/",
-      "publishedAt": "2026-11-27T18:47:00.000Z",
       "category": "POLITIK"
     },
     {
@@ -426,36 +562,12 @@
       "category": "KARRIERE & STUDIUM"
     },
     {
-      "source": "TAZ.DE",
-      "title": "Aktion im Bundestag: Was will die Linke sein?",
-      "excerpt": "Linke Abgeordnete stören eine Veranstaltung eines grünen Parlamentskollegen. Das bricht ein Tabu – und zerstört das Vertrauen in Rot-Grün-Rot. mehr...",
-      "url": "https://taz.de/Aktion-im-Bundestag/!6233661/",
-      "publishedAt": "2026-11-27T16:39:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Debattenkultur im Deutschen Bundestag: Die gespielte Ohnmacht",
-      "excerpt": "Po­li­ti­ke­r*in­nen machen im Bundestag keine Politik, sondern PR. Warum sind sie dort nicht ideenreicher? mehr...",
-      "url": "https://taz.de/Debattenkultur-im-Deutschen-Bundestag/!6232860/",
-      "publishedAt": "2026-11-27T16:33:00.000Z",
-      "category": "POLITIK"
-    },
-    {
       "source": "TAGESSCHAU.DE",
       "title": "Das plant Arbeitsminister Schweitzer für die Rente",
       "excerpt": "Seit Monaten ringt die Koalition um einen Kompromiss bei der Rente. Arbeitsminister Schweitzer hat nun einen ersten Entwurf vorgelegt. Einer der Punkte: Die \"Rente mit 63\" soll im Kern bestehen bleiben. Von Jan-Peter Bar",
       "url": "https://www.tagesschau.de/inland/innenpolitik/rentenreform-entwurf-arbeitsministerium-100.html",
       "publishedAt": "2026-11-27T16:30:51.000Z",
       "category": "INNENPOLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Sexualisierte Gewalt im Surfsport: Eine sehr üble Welle",
-      "excerpt": "Ein Fall von sexualisierter Gewalt erschüttert die Surfszene. Immer mehr Frauen berichten von Übergriffen. Machokultur türmt sich hier sehr schnell auf. mehr...",
-      "url": "https://taz.de/Sexualisierte-Gewalt-im-Surfsport/!6227831/",
-      "publishedAt": "2026-11-27T16:27:00.000Z",
-      "category": "POLITIK"
     },
     {
       "source": "SPIEGEL.DE",
@@ -467,9 +579,9 @@
     },
     {
       "source": "SPIEGEL.DE",
-      "title": "Grüne und Linke fordern wegen Flug Transparenz von Merz",
+      "title": "Friedrich Merz: Grüne und Linke fordern wegen Flug Transparenz",
       "excerpt": "Friedrich Merz könnte mit dem Flugzeug eines Unternehmers aus seinem Wahlkreis zu Parteiterminen geflogen sein. Die Linke will Aufklärung, ein Grüner spricht von einer »unglaublichen Geschmacklosigkeit«.",
-      "url": "https://www.spiegel.de/politik/deutschland/gruene-und-linke-fordern-wegen-flug-transparenz-von-merz-a-1ed0603a-a6b1-4dad-85c9-7d505a740195#ref=rss",
+      "url": "https://www.spiegel.de/politik/deutschland/friedrich-merz-gruene-und-linke-fordern-wegen-flug-transparenz-a-1ed0603a-a6b1-4dad-85c9-7d505a740195#ref=rss",
       "publishedAt": "2026-11-27T16:16:00.000Z",
       "category": "POLITIK"
     },
@@ -482,56 +594,16 @@
       "category": "INNENPOLITIK"
     },
     {
-      "source": "TAZ.DE",
-      "title": "Buch über Zeitschrift in Palästina: Der „Orient“, den es nicht geben durfte",
-      "excerpt": "Eine kleine Zeitschrift im Palästina der 1940er Jahre und ein großer Konflikt: Wie liberal darf Zionismus sein? Esther Gardei hat die Geschichte des „Orient“ aufgeschrieben. mehr...",
-      "url": "https://taz.de/Buch-ueber-Zeitschrift-in-Palaestina/!6230815/",
-      "publishedAt": "2026-11-27T15:25:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Antisemitismus bei Frankreichs Rechten: „Keine Jugendsünde, sondern eine Schweinerei“",
-      "excerpt": "Jordan Bardella, Chef des rechtsextremen Rassemblement National, steht erneut wegen Antisemitismus unter Druck und streitet weiter alles ab. mehr...",
-      "url": "https://taz.de/Antisemitismus-bei-Frankreichs-Rechten/!6233804/",
-      "publishedAt": "2026-11-27T15:23:00.000Z",
-      "category": "POLITIK"
-    },
-    {
       "source": "SPIEGEL.DE",
-      "title": "Rente: Arbeitsminister Alexander Schweitzer legt Gesetzentwurf zur Rentenreform vor",
+      "title": "Rente: Arbeitsminister Alexander Schweitzer legt Gesetzentwurf zur Reform vor",
       "excerpt": "Gibt es einen Kompromiss im Rentenstreit? Der Arbeitsminister prescht mit einem Gesetzentwurf vor. Dieser sei jedoch, sagt das Kanzleramt, noch im Stadium der »Frühkoordinierung«.",
       "url": "https://www.spiegel.de/politik/deutschland/rente-arbeitsminister-alexander-schweitzer-legt-gesetzentwurf-zur-rentenreform-vor-a-78332671-b923-4dc6-addc-399722e6d309#ref=rss",
       "publishedAt": "2026-11-27T15:18:00.000Z",
       "category": "POLITIK"
     },
     {
-      "source": "TAZ.DE",
-      "title": "Höchststand bei Verteidigungsausgaben: Bundestag beschließt Haushalt",
-      "excerpt": "Das Parlament hat den Haushalt für das kommende Jahr auf den Weg gebracht. Der Finanzminister sieht für kommendes Jahr die privaten Investoren am Zug. mehr...",
-      "url": "https://taz.de/Hoechststand-bei-Verteidigungsausgaben/!6233979/",
-      "publishedAt": "2026-11-27T15:13:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "Schiffsunglück vor Ibiza: Gefahr für Umwelt gering",
-      "excerpt": "Der Öltanker \"Med Emre\" treibt kieloben im Mittelmeer vor Ibiza. Eine größere Gefahr für die Umwelt geht von ihm nach ersten Erkenntnissen aber wohl nicht aus. Inzwischen wird die Abschleppung des Schiffs geplant.",
-      "url": "https://www.tagesschau.de/ausland/europa/tankerunglueck-ibiza-vorsichtige-entwarnung-100.html",
-      "publishedAt": "2026-11-27T15:03:21.000Z",
-      "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Prozessauftakt nach Brandanschlägen: „Es ging halt nicht anders“",
-      "excerpt": "Ein Ex-Funktionär der Partei „Die Basis“ gesteht seine Angriffe auf Büros der etablierten Parteien in Flensburg – und erklärt sie für alternativlos. mehr...",
-      "url": "https://taz.de/Prozessauftakt-nach-Brandanschlaegen/!6233324/",
-      "publishedAt": "2026-11-27T14:58:00.000Z",
-      "category": "POLITIK"
-    },
-    {
       "source": "SPIEGEL.DE",
-      "title": "Friedrich Merz und die Koalition: Die Regierung muss endlich wieder verantwortungsvoll haushalten – Kommentar",
+      "title": "Haushalt: Die Bundesregierung muss endlich wieder verantwortungsvoll haushalten – Meinung",
       "excerpt": "Die Koalition hat entschieden, wofür sie Geld ausgeben will. Doch der Haushalt strotzt vor Buchungstricks. Das könnte sich noch bitter rächen.",
       "url": "https://www.spiegel.de/politik/deutschland/friedrich-merz-und-die-koalition-die-regierung-muss-endlich-wieder-verantwortungsvoll-haushalten-kommentar-a-cdfd726b-3872-4e30-9f8b-dbc800c7dec5#ref=rss",
       "publishedAt": "2026-11-27T14:56:00.000Z",
@@ -618,14 +690,6 @@
       "category": "INNENPOLITIK"
     },
     {
-      "source": "TAZ.DE",
-      "title": "Gespräch mit Miguel Martinez: „Alerta, Alerta – Antifasticker“",
-      "excerpt": "Das originale Logo der Antifa vereinigt zwei linke Strömungen im Kampf gegen den Faschismus. Miguel Martinez hat Tausende Variationen gesammelt, die jetzt als Buch erscheinen. mehr...",
-      "url": "https://taz.de/Gespraech-mit-Miguel-Martinez/!6227879/",
-      "publishedAt": "2026-11-27T10:39:00.000Z",
-      "category": "POLITIK"
-    },
-    {
       "source": "TAGESSCHAU.DE",
       "title": "Shopping: KI-Agenten werden beliebter",
       "excerpt": "Das Angebot an digitalen Einkaufshelfern steigt. Experten sehen Wachstumspotenzial. Doch Verbraucherschützer warnen vor Risiken, die Politik vor weiterem Ladensterben in den Städten. Von Heidi Radvilas.",
@@ -674,44 +738,12 @@
       "category": "POLITIK"
     },
     {
-      "source": "SPIEGEL.DE",
-      "title": "Rente: Thorsten Frei dringt auf Einigung und mahnt Verantwortung für das Land an",
-      "excerpt": "Im Kanzleramt beraten am Abend führende Koalitionäre über die Rentenreform. Im Fernsehen machen der Unionsfraktionschef und der SPD-Generalsekretär einmal mehr deutlich, wo die Differenzen liegen.",
-      "url": "https://www.spiegel.de/politik/rente-thorsten-frei-dringt-auf-einigung-und-mahnt-verantwortung-fuer-das-land-an-a-07e8756d-edb9-4db9-9c8c-8d23eb6a2010#ref=rss",
-      "publishedAt": "2026-11-27T06:20:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "SPIEGEL.DE",
-      "title": "Iran: Kuwait-Attacke mit zwei Toten – Regime weist Verantwortung zurück",
-      "excerpt": "Kuwait wird oft Opfer iranischer Angriffe. Für die jüngste Attacke, bei der zwei Italiener starben, weist das Regime in Teheran allerdings vehement jedwede Verantwortung zurück.",
-      "url": "https://www.spiegel.de/politik/iran-kuwait-attacke-mit-zwei-toten-regime-weist-verantwortung-zurueck-a-7ab9df93-311f-4b40-a72d-aea59f484358#ref=rss",
-      "publishedAt": "2026-11-27T06:03:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "SPIEGEL.DE",
-      "title": "Ukrainekrieg: Friedrich Merz begrüßt Donald Trumps Ansage an Wladimir Putin",
-      "excerpt": "US-Präsident Donald Trump hat Kremlchef Wladimir Putin nach eigenen Angaben aufgefordert, die militärische Aggression in Europa zu beenden. Bundeskanzler Friedrich Merz begrüßt das ausdrücklich.",
-      "url": "https://www.spiegel.de/politik/ukrainekrieg-friedrich-merz-begruesst-donald-trumps-ansage-an-wladimir-putin-a-b7fbe958-8a80-470f-836b-43abbb359b0f#ref=rss",
-      "publishedAt": "2026-11-27T05:51:00.000Z",
-      "category": "POLITIK"
-    },
-    {
       "source": "TAGESSCHAU.DE",
       "title": "Parlamentswahl: Wie Spaniens Volkspartei die Ära Sánchez abwickeln will",
       "excerpt": "Spaniens konservative Volkspartei PP hat gute Aussichten, bei der Parlamentswahl am Wochenende stärkste Kraft zu werden. Sie verspricht dem Land tiefgreifende Änderungen. Wo will sie umsteuern? Von F. Welz.",
       "url": "https://www.tagesschau.de/ausland/europa/spanien-wahl-volkspartei-100.html",
       "publishedAt": "2026-11-27T05:43:42.000Z",
       "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "SPIEGEL.DE",
-      "title": "News: Bundestag stimmt über umstrittenen Haushalt 2027 ab, Black Friday, Tech-Bros",
-      "excerpt": "Der Bundestag stimmt über den umstrittenen Etat für 2027 ab. Ein Vordenker der US-Demokraten will die Macht der Techmilliardäre brechen. Der Black Friday lockt Schnäppchenjäger – und alarmiert Gewerkschaften. Das ist die",
-      "url": "https://www.spiegel.de/politik/deutschland/news-bundestag-stimmt-ueber-umstrittenen-haushalt-2027-ab-black-friday-tech-bros-a-0b1477f8-87c0-41a9-a19e-58a8f241fb36#ref=rss",
-      "publishedAt": "2026-11-27T04:44:00.000Z",
-      "category": "POLITIK"
     },
     {
       "source": "TAGESSCHAU.DE",
@@ -736,14 +768,6 @@
       "url": "https://www.tagesschau.de/ausland/europa/eu-haushalt-ukraine-100.html",
       "publishedAt": "2026-11-26T21:37:41.000Z",
       "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "SPIEGEL.DE",
-      "title": "EU-Gipfel: Friedrich Merz kündigt vorzeitiges Ende der Haushaltsberatungen an",
-      "excerpt": "Die Staats- und Regierungschefs der EU beenden ihre Beratungen über den künftigen Haushalt laut Kanzler Merz bereits am Donnerstag. Die Mitgliedstaaten liegen mit ihren Forderungen weiterhin auseinander.",
-      "url": "https://www.spiegel.de/politik/deutschland/eu-gipfel-merz-kuendigt-vorzeitiges-ende-der-haushaltsberatungen-an-a-7a483887-37b0-474f-9aeb-59cc2f83db36#ref=rss",
-      "publishedAt": "2026-11-26T21:28:00.000Z",
-      "category": "POLITIK"
     },
     {
       "source": "DLF",
@@ -898,14 +922,6 @@
       "category": "WIRTSCHAFT & PREISE"
     },
     {
-      "source": "TAGESSCHAU.DE",
-      "title": "EU-Parlament stimmt neuen Arzneimittelregeln zu",
-      "excerpt": "Ob Antibiotika oder Fiebersäfte für Kinder: Immer wieder fehlen in Europa Medikamente - Grund ist auch die große Abhängigkeit von Asien. Das will die EU ändern. Das Parlament stimmte neuen Arzneimitteln-Regeln zu.",
-      "url": "https://www.tagesschau.de/ausland/europa/eu-parlament-arzneimittel-100.html",
-      "publishedAt": "2026-11-25T14:00:56.000Z",
-      "category": "AUSLANDSPOLITIK"
-    },
-    {
       "source": "DLF",
       "title": "Gemeinsam studieren: Eine Hochschule im Kosovo für Serben und Albaner",
       "excerpt": "Kersting, Christoph www.deutschlandfunk.de, Campus & Karriere",
@@ -955,27 +971,11 @@
     },
     {
       "source": "TAGESSCHAU.DE",
-      "title": "Run auf kostenlose Finnland-Reise für Singles",
-      "excerpt": "Kostenlos durch Finnland reisen und sich dabei verlieben: Diese Idee der staatlichen Tourismusorganisation sorgt für große Nachfrage aus aller Welt. Hunderttausende Singles haben sich beworben. Was erwartet die 16 Auserw",
-      "url": "https://www.tagesschau.de/ausland/europa/single-urlaub-finnland-100.html",
-      "publishedAt": "2026-11-25T10:40:38.000Z",
-      "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
       "title": "Kerzen dürften deutlich teurer werden",
       "excerpt": "Der Adventskranz gehört für viele zur Vorweihnachtszeit, doch die Kerzen dafür könnten in diesem Jahr ziemlich teuer werden. Hersteller rechnen mit Preissteigerungen von 30 bis 50 Prozent.",
       "url": "https://www.tagesschau.de/wirtschaft/verbraucher/kerzen-preise-wachs-zoelle-100.html",
       "publishedAt": "2026-11-25T09:40:38.000Z",
       "category": "WIRTSCHAFT & PREISE"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "Heftiger Schlagabtausch bei Generaldebatte erwartet",
-      "excerpt": "Kanzler Merz im Fokus: Bei der Haushaltswoche im Bundestag wird heute der Etat des Kanzleramts verhandelt. Traditionell eine Gelegenheit für die Opposition, mit der Regierung abzurechnen. Heftig gestritten werden könnte ",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/generaldebatte-bundestag-150.html",
-      "publishedAt": "2026-11-25T06:32:57.000Z",
-      "category": "INNENPOLITIK"
     },
     {
       "source": "TAGESSCHAU.DE",
