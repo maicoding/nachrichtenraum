@@ -1,12 +1,76 @@
 {
-  "updatedAt": "2026-11-29T18:52:54.471Z",
+  "updatedAt": "2026-11-30T01:20:53.867Z",
   "messages": [
+    {
+      "source": "BILD.DE",
+      "title": "Rache-Zoff in der SPD - Heil geht auf Gabriel los",
+      "excerpt": "Ex-Arbeitsminister weist Vorwürfe gegen die SPD-Basis zurück.",
+      "url": "https://www.bild.de/politik/politik-talkshows-im-tv-talk-kritik/bei-caren-miosga-rache-zoff-heil-geht-auf-gabriel-los-6b0cb580741a4ef94784d14e",
+      "publishedAt": "2026-11-30T01:20:53.522Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Machtwechsel - Rechtsbündnis gewinnt Wahl in Spanien",
+      "excerpt": "PP und Vox könnten in Spanien die absolute Mehrheit erreichen.",
+      "url": "https://www.bild.de/politik/spanien-wahl-rechtes-lager-steuert-auf-absolute-mehrheit-zu-6b0c86ce741a4ef94784cf25",
+      "publishedAt": "2026-11-30T01:20:53.522Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Von BILD gekürt - Gewinner & Verlierer",
+      "excerpt": "Hier gibt es die aktuellen Gewinner und Verlierer des Tages.",
+      "url": "https://www.bild.de/gewinner-verlierer-5c374fa54ae86300019b6bd4",
+      "publishedAt": "2026-11-30T01:20:53.522Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Nach wochenlangem Druck von den USA - Israel genehmigt internationale Truppe gegen Hamas",
+      "excerpt": "ISF-Truppen sollen Hamas-Kämpfer entwaffnen, damit der Wiederaufbau im Gazastreifen beginnen kann.",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/nach-wochenlangem-druck-von-den-usa-israel-genehmigt-internationale-truppe-gegen-hamas-6b0c8bcc980c1be4d25574b8",
+      "publishedAt": "2026-11-30T01:20:53.522Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Kommentar vom BILD-Politikchef - Schwarz-Rot ist tot",
+      "excerpt": "Schwarz-Rot hat sich in eine hoffnungslose Lage manövriert. Das gegenseitige Vertrauen ist weg.",
+      "url": "https://www.bild.de/politik/meinung-kommentare-kolumnen/kommentar-vom-bild-politikchef-schwarz-rot-ist-tot-6b0c3dca741a4ef94784cab6",
+      "publishedAt": "2026-11-30T01:20:53.522Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "„Starre Haltung“ beendet - FDP kippt Brandmauer zur AfD",
+      "excerpt": "Berlin – Die FDP zieht einen Schlussstrich unter ihren internen Streit über den Umgang mit Abstimmungen, bei denen auch Stimmen extr...",
+      "url": "https://www.bild.de/politik/inland/fdp-beendet-starre-afd-linie-diese-zeit-ist-ueberwunden-6b0c7747741a4ef94784ce79",
+      "publishedAt": "2026-11-30T01:20:53.522Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Knapp 3 Millionen Rial für 1 Dollar - Iran steht vor dem Währungskollaps",
+      "excerpt": "Der US-Dollar nähert sich der Marke von drei Millionen Rial.",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/iranischer-rial-vor-3-millionen-marke-inflation-eskaliert-6b0c7c2a741a4ef94784cec0",
+      "publishedAt": "2026-11-30T01:20:53.522Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Nach Ukraine-Angriffen auf Ölraffinerien - Russen jammern über Spritmangel",
+      "excerpt": "Drohnenangriffe auf Ölraffinerien sollen in Russland zu langen Warteschlangen an den Tankstellen führen.",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/nach-ukraine-angriffen-auf-oelraffinerien-russen-jammern-ueber-spritmangel-6b0c5b6a741a4ef94784ccdf",
+      "publishedAt": "2026-11-30T01:20:53.522Z",
+      "category": "POLITIK"
+    },
     {
       "source": "BILD.DE",
       "title": "SPD, Linke und Grüne - Historischer Protest gegen AfD-Siegmund geplant",
       "excerpt": "Die SPD reist am 8. Dezember nach Magdeburg und plant eine Sonder-Fraktionssitzung.",
       "url": "https://www.bild.de/politik/inland/spd-faehrt-nach-magdeburg-protest-gegen-siegmunds-wahl-6b0c0316741a4ef94784c571",
-      "publishedAt": "2026-11-29T18:52:53.826Z",
+      "publishedAt": "2026-11-30T01:20:53.522Z",
       "category": "POLITIK"
     },
     {
@@ -14,7 +78,7 @@
       "title": "Geheim-Essen in Saarbrücken - Der Dinner-Pakt",
       "excerpt": "Geheimes Polit-Dinner zwischen AfD und BSW! Wagenknecht und Chrupalla machen ernst.",
       "url": "https://www.bild.de/politik/geheim-essen-in-saarbruecken-der-dinner-pakt-6b0c27c77df78695bac97f54",
-      "publishedAt": "2026-11-29T18:52:53.826Z",
+      "publishedAt": "2026-11-30T01:20:53.522Z",
       "category": "POLITIK"
     },
     {
@@ -22,7 +86,7 @@
       "title": "Druck auf Reiche - SPD fordert Spritpreisdeckel schon vor Weihnachten",
       "excerpt": "Koalitionspolitiker wollen die Preisbremse früher einführen.",
       "url": "https://www.bild.de/politik/inland/spritpreisdeckel-spd-fordert-start-noch-vor-weihnachten-6b0c1d207df78695bac97e4d",
-      "publishedAt": "2026-11-29T18:52:53.826Z",
+      "publishedAt": "2026-11-30T01:20:53.522Z",
       "category": "POLITIK"
     },
     {
@@ -30,7 +94,7 @@
       "title": "Sprit-Sauerei - Tränen an der Tanke",
       "excerpt": "Dabei hätte die Regierung längst handeln können.",
       "url": "https://www.bild.de/politik/inland/die-strompreisbremse-von-friedrich-merz-koennte-an-der-tankstelle-verpuffen-6b0b1aa47df78695bac97179",
-      "publishedAt": "2026-11-29T18:52:53.826Z",
+      "publishedAt": "2026-11-30T01:20:53.522Z",
       "category": "POLITIK"
     },
     {
@@ -38,7 +102,7 @@
       "title": "Kolumne: Geht das nur mir so? - Ein gequälter Hund verrät viel über die Menschen",
       "excerpt": "Ich frage mich, was eigentlich mit manchen Menschen nicht stimmt.",
       "url": "https://www.bild.de/politik/meinung-kommentare-kolumnen/kolumne-geht-das-nur-mir-so-ein-gequaelter-hund-verraet-mir-viel-ueber-die-menschen-6b0abcaa741a4ef94784b43a",
-      "publishedAt": "2026-11-29T18:52:53.826Z",
+      "publishedAt": "2026-11-30T01:20:53.522Z",
       "category": "POLITIK"
     },
     {
@@ -46,7 +110,7 @@
       "title": "„Trigender“ und „genderfluid“ - Briten-Gesundheitsdienst definiert 12 Geschlechter",
       "excerpt": "NHS gerät wegen Gendervorgaben zu Sprache und Toiletten in die Kritik.",
       "url": "https://www.bild.de/politik/ausland-und-internationales/england-staatlicher-gesundheitsdienst-nhs-definiert-zwoelf-geschlechter-6b0c0288741a4ef94784c55a",
-      "publishedAt": "2026-11-29T18:52:53.826Z",
+      "publishedAt": "2026-11-30T01:20:53.522Z",
       "category": "POLITIK"
     },
     {
@@ -54,7 +118,7 @@
       "title": "Als Kind biss sie Wowereit in die Nase - „Schnappi-Mädchen“ taucht bei Jusos wieder auf",
       "excerpt": "Juso Elisa Busch fordert eine Frau an der SPD-Spitze und kritisiert die Parteiführung.",
       "url": "https://www.bild.de/politik/inland/als-kind-biss-sie-wowereit-in-die-nase-schnappi-maedchen-taucht-bei-jusos-wieder-auf-6b0c1215741a4ef94784c75f",
-      "publishedAt": "2026-11-29T18:52:53.826Z",
+      "publishedAt": "2026-11-30T01:20:53.522Z",
       "category": "POLITIK"
     },
     {
@@ -62,7 +126,7 @@
       "title": "„Hilferuf” von SPD-Größe - Jetzt soll Klingbeil Berlins SPD stoppen!",
       "excerpt": "Ex-Landesminister Wolfgang Nagel warnt vor schweren Schäden für die SPD.",
       "url": "https://www.bild.de/politik/inland/emde-raus-gaza-gedenktag-rein-jetzt-soll-klingbeil-berlins-spd-stoppen-6b096ba36a4ea151d91c24bf",
-      "publishedAt": "2026-11-29T18:52:53.826Z",
+      "publishedAt": "2026-11-30T01:20:53.522Z",
       "category": "POLITIK"
     },
     {
@@ -70,7 +134,7 @@
       "title": "Kommentar von Robert Schneider - Dann lauft doch gleich zur Linken über!",
       "excerpt": "SPD-General Klüssendorf unterstützt die Verstaatlichungspläne der Jusos.",
       "url": "https://www.bild.de/politik/meinung-kommentare-kolumnen/tim-kluessendorf-die-spd-driftet-mit-den-jusos-nach-linksaussen-6b0b03a09ffaaa49e9c87683",
-      "publishedAt": "2026-11-29T18:52:53.826Z",
+      "publishedAt": "2026-11-30T01:20:53.522Z",
       "category": "POLITIK"
     },
     {
@@ -78,71 +142,255 @@
       "title": "Russen-Firmen am Nato-Drehkreuz - Kritische Sicherheitslücke am Flughafen Leipzig!",
       "excerpt": "Mitarbeiter einer russischen Unternehmensgruppe hatten Zugang zu sensiblen Bereichen.",
       "url": "https://www.bild.de/politik/inland/russland-firmen-an-flughafen-leipzig-kritische-sicherheitsluecke-enthuellt-6b0bd558d8d5d6961b708557",
-      "publishedAt": "2026-11-29T18:52:53.826Z",
+      "publishedAt": "2026-11-30T01:20:53.522Z",
       "category": "POLITIK"
     },
     {
-      "source": "BILD.DE",
-      "title": "Musk stocksauer! - Mullahs nutzten Starlink für Angriffe auf USA",
-      "excerpt": "Ausgerechnet Elon Musks Satelliten-Internet soll dem Iran bei Angriffen auf US-Truppen geholfen haben!",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/iran-soll-starlink-bei-angriffen-auf-us-truppen-eingesetzt-haben-6b0bd5fc741a4ef94784c1aa",
-      "publishedAt": "2026-11-29T18:52:53.826Z",
+      "source": "DLF",
+      "title": "Nach Parlamentswahl - Konservativ-rechte Mehrheit in Spanien, Niederlage für Sozialist Sánchez",
+      "excerpt": "In Spanien hat das rechte Lager die vorgezogene Parlamentswahl gewonnen. Nach Auszählung fast aller Stimmen wird die konservative Volkspartei PP von Oppositionsführer Feijóo stärkste Kraft. Zusammen mit der rechtsgericht",
+      "url": "https://www.deutschlandfunk.de/konservativ-rechte-mehrheit-in-spanien-niederlage-fuer-sozialist-s-nchez-102.html",
+      "publishedAt": "2026-11-30T01:16:38.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Extreme Parteien - FDP verändert Brandmauer-Beschluss für Abstimmungen, betont aber \"weiterhin keine Zusammenarbeit\"",
+      "excerpt": "Die FDP hat ihren Brandmauer-Beschluss zum Umgang mit der AfD angepasst.",
+      "url": "https://www.deutschlandfunk.de/fdp-veraendert-brandmauer-beschluss-fuer-abstimmungen-betont-aber-weiterhin-keine-zusammenarbeit-102.html",
+      "publishedAt": "2026-11-30T01:16:38.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Bündnis 90/Die Grünen - Ost-Mitglieder verlangen Repräsentanz in Fraktionsführung",
+      "excerpt": "Bei den Grünen gibt es unter ostdeutschen Mitgliedern Unmut über eine fehlende Vertretung im Vorstand der Bundestagsfraktion.",
+      "url": "https://www.deutschlandfunk.de/ost-mitglieder-verlangen-repraesentanz-in-fraktionsfuehrung-102.html",
+      "publishedAt": "2026-11-30T01:16:38.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Medienbericht - Bundestagsfraktionen von SPD, Linken und Grünen wollen gegen Ministerpräsidentenwahl in Sachsen-Anhalt demonstrieren",
+      "excerpt": "Die Bundestagsfraktionen von SPD und Linken wollen offenbar geschlossen an einer Demonstration gegen die Ministerpräsidentenwahl in Sachsen-Anhalt teilnehmen. Die \"Bild\"-Zeitung berichtet, dass die 120 SPD-Abgeordneten a",
+      "url": "https://www.deutschlandfunk.de/bundestagsfraktionen-von-spd-linken-und-gruenen-wollen-gegen-ministerpraesidentenwahl-in-sachsen-anh-108.html",
+      "publishedAt": "2026-11-30T01:16:38.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Rentenreform - Union verlangt vom Arbeitsminister Korrekturen am Rentenkonzept",
+      "excerpt": "Beim Thema Rentenreform sind sich die Regierungsparteien Union und SPD weiter nicht einig.",
+      "url": "https://www.deutschlandfunk.de/union-verlangt-vom-arbeitsminister-korrekturen-am-rentenkonzept-108.html",
+      "publishedAt": "2026-11-30T01:16:38.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "In eigener Sache - Änderungen beim Deutschlandfunk",
+      "excerpt": "Im Deutschlandfunk-Programm gibt es ab heute einige Änderungen.",
+      "url": "https://www.deutschlandfunk.de/aenderungen-beim-deutschlandfunk-100.html",
+      "publishedAt": "2026-11-30T01:16:38.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Internationaler Strafgerichtshof - Prozess gegen philippinischen Ex-Präsidenten Duterte beginnt",
+      "excerpt": "Vor dem Internationalen Strafgerichtshof in Den Haag beginnt heute der Prozess gegen den früheren philippinischen Präsidenten Duterte.",
+      "url": "https://www.deutschlandfunk.de/prozess-gegen-philippinischen-ex-praesidenten-duterte-beginnt-100.html",
+      "publishedAt": "2026-11-30T01:16:38.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Italien - Merz beim Papst und bei Meloni",
+      "excerpt": "Bundeskanzler Merz wird heute von Papst Leo zu einer Privataudienz empfangen - als erster katholischer Kanzler seit fast 30 Jahren.",
+      "url": "https://www.deutschlandfunk.de/merz-beim-papst-und-bei-meloni-100.html",
+      "publishedAt": "2026-11-30T01:16:38.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Raumfahrtunternehmen - SpaceX weist Bericht über iranische Starlink-Nutzung zurück",
+      "excerpt": "Das Raumfahrtunternehmen SpaceX hat einen Medienbericht zurückgewiesen, laut dem der Iran das Satelliten-System Starlink für Angriffe auf US-Truppen genutzt hat.",
+      "url": "https://www.deutschlandfunk.de/spacex-weist-bericht-ueber-iranische-starlink-nutzung-zurueck-106.html",
+      "publishedAt": "2026-11-30T01:16:38.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Fußball-Bundesliga - Dortmund verliert zuhause gegen Leverkusen",
+      "excerpt": "In der Fußball-Bundesliga hat Borussia Dortmund gegen Bayer Leverkusen 1:2 verloren. Für den BVB war es die erste Niederlage in dieser Bundesliga-Saison.",
+      "url": "https://www.deutschlandfunk.de/dortmund-verliert-zuhause-gegen-leverkusen-102.html",
+      "publishedAt": "2026-11-30T01:16:38.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Bürgerkrieg - Viele Tote nach Angriffen des Militärs in Myanmar - auch Wohngebiete und Schule getroffen",
+      "excerpt": "Nach den jüngsten Luftangriffen der Armee in Myanmar ist die Zahl der Getöteten laut Berichten von Oppositionsgruppen auf mehr als 70 gestiegen.",
+      "url": "https://www.deutschlandfunk.de/viele-tote-nach-angriffen-des-militaers-in-myanmar-auch-wohngebiete-und-schule-getroffen-102.html",
+      "publishedAt": "2026-11-30T01:16:38.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Regierungskritiker - Erneut gewaltsame Proteste in Albanien",
+      "excerpt": "In der albanischen Hauptstadt Tirana hat es erneut Proteste gegen die Regierung gegeben. Nach Angaben von Journalisten warfen Demonstranten Steine und Feuerwerkskörper auf Polizeifahrzeuge. Die Polizei setzte Wasserwerfe",
+      "url": "https://www.deutschlandfunk.de/erneut-gewaltsame-proteste-in-albanien-108.html",
+      "publishedAt": "2026-11-30T01:16:38.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Offizielle Zahlen - Mehr als 6.000 Tote durch Ebola-Epidemie in der Demokratischen Republik Kongo",
+      "excerpt": "In der Demokratischen Republik Kongo sind mehr als 6.000 Menschen an Ebola gestorben. Das geht aus Zahlen der Regierung des zentralafrikanischen Landes hervor. Damit ist der derzeitige Ebola-Ausbruch der zweitgrößte, der",
+      "url": "https://www.deutschlandfunk.de/mehr-als-6-000-tote-durch-ebola-epidemie-in-der-demokratischen-republik-kongo-104.html",
+      "publishedAt": "2026-11-30T01:16:38.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Israel - Gespräch zur Regierungsbildung von Eisenkot mit Netanjahu endet ohne Einigung",
+      "excerpt": "In Israel hat der Oppositions-Politiker Eisenkot im Gespräch mit Ministerpräsident Netanjahu über eine Regierungsbildung keine Einigung erzielt. Israelische Medien melden, das Treffen sei abgebrochen worden. Es seien auc",
+      "url": "https://www.deutschlandfunk.de/gespraech-zur-regierungsbildung-von-eisenkot-mit-netanjahu-endet-ohne-einigung-108.html",
+      "publishedAt": "2026-11-30T01:16:38.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Bern - Schweizer stimmen per Volksabstimmung für Lockerung bei Waffenexporten und für weitreichendes Böllerverbot",
+      "excerpt": "In der Schweiz hat die Bevölkerung die gelockerten Exportbestimmungen für Rüstungsgüter bestätigt. Das Schweizer Fernsehen SRF meldet eine Zustimmung von 54 Prozent.",
+      "url": "https://www.deutschlandfunk.de/schweizer-stimmen-per-volksabstimmung-fuer-lockerung-bei-waffenexporten-und-fuer-weitreichendes-boel-102.html",
+      "publishedAt": "2026-11-30T01:16:38.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Türkei - Istanbul: Proteste gegen hohe Lebenshaltungskosten",
+      "excerpt": "In Istanbul haben zahlreiche Menschen gegen steigende Preise und für Gerechtigkeit demonstriert.",
+      "url": "https://www.deutschlandfunk.de/istanbul-proteste-gegen-hohe-lebenshaltungskosten-102.html",
+      "publishedAt": "2026-11-30T01:16:38.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Frankfurt - Schuster bleibt Präsident des Zentralrats der Juden",
+      "excerpt": "Der Präsident des Zentralrats der Juden in Deutschland, Schuster, ist für eine vierte Amtszeit gewählt worden.",
+      "url": "https://www.deutschlandfunk.de/schuster-bleibt-praesident-des-zentralrats-der-juden-112.html",
+      "publishedAt": "2026-11-30T01:16:38.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Skandinavien - SMS vom Staat: Norweger sollen Richtigkeit ihrer Registrierung für Religionen prüfen",
+      "excerpt": "Die norwegische Regierung verschickt von heute an SMS-Nachrichten an mehr als 3,5 Millionen Einwohner, die einer Religions- oder Weltanschauungsgemeinschaft angehören.",
+      "url": "https://www.deutschlandfunk.de/sms-vom-staat-norweger-sollen-richtigkeit-ihrer-registrierung-fuer-religionen-pruefen-104.html",
+      "publishedAt": "2026-11-30T01:16:38.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Rechtes Lager gewinnt bei Parlamentswahl in Spanien",
+      "excerpt": "Nach Auszählung fast aller Stimmen liegt die konservative Volkspartei bei der vorgezogenen Parlamentswahl in Spanien klar vorne. Ministerpräsident Sánchez von der Sozialistischen Arbeiterpartei hat seine Niederlage berei",
+      "url": "https://www.tagesschau.de/ausland/europa/eilmeldung-sanchez-wahlniederlage-parlamentswahl-spanien-100.html",
+      "publishedAt": "2026-11-30T00:04:18.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "SPIEGEL.DE",
+      "title": "AfD: FDP gibt Brandmauer bei Abstimmungen auf",
+      "excerpt": "Die FDP darf ihre Vorhaben künftig auch mit Stimmen der AfD durchsetzen. Direkte Zusammenarbeit soll es aber weiterhin nicht geben.",
+      "url": "https://www.spiegel.de/politik/deutschland/afd-fdp-gibt-brandmauer-bei-abstimmungen-auf-a-edb734c1-17e0-4bb3-af14-b553584306ab#ref=rss",
+      "publishedAt": "2026-11-29T21:14:00.000Z",
       "category": "POLITIK"
     },
     {
-      "source": "BILD.DE",
-      "title": "Geheimoperation Deutschland - General erklärt, wie er uns auf den Ernstfall vorbereitet",
-      "excerpt": "General André Bodemann erklärt den Operationsplan Deutschland.",
-      "url": "https://www.bild.de/politik/inland/vorbereitungen-laufen-laengst-im-hintergrund-geheimoperation-deutschland-6b08fa6809772de371850bca",
-      "publishedAt": "2026-11-29T18:52:53.826Z",
+      "source": "SPIEGEL.DE",
+      "title": "Wahl in Sachsen-Anhalt: SPD, Linke und Grüne planen offenbar Protest gegen Siegmund-Wahl in Magdeburg",
+      "excerpt": "Die mögliche Wahl eines AfD-Politikers zum Ministerpräsidenten wird wohl von Protesten mehrerer Bundestagsfraktionen begleitet. SPD, Grüne und Linke fahren einem Bericht zufolge am 8. Dezember nach Magdeburg.",
+      "url": "https://www.spiegel.de/politik/deutschland/wahl-in-sachsen-anhalt-spd-linke-und-gruene-planen-offenbar-protest-gegen-siegmund-wahl-in-magdeburg-a-ce292371-8e9e-440c-a98e-d882c78c0056#ref=rss",
+      "publishedAt": "2026-11-29T20:41:00.000Z",
       "category": "POLITIK"
     },
     {
-      "source": "BILD.DE",
-      "title": "Jusos rufen Klassenkampf aus - Linksruck in der SPD",
-      "excerpt": "Jusos fordern Enteignungen und wollen wieder mit der Fatah-Jugend kooperieren.",
-      "url": "https://www.bild.de/politik/inland/jusos-spd-jugend-fordert-enteignungen-und-attackiert-klingbeil-6b0adc317df78695bac96cbb",
-      "publishedAt": "2026-11-29T18:52:53.826Z",
+      "source": "TAGESSCHAU.DE",
+      "title": "Wahl in Spanien: Umfragen deuten auf Sieg der Opposition hin",
+      "excerpt": "Die Wahllokale in Spanien sind geschlossen. Verlässliche Prognosen wie in Deutschland gibt es dort nicht. Umfragen deuten aber auf einen Machtwechsel hin. Die konservative PP könnte demnach regieren - wenn sie mit einem ",
+      "url": "https://www.tagesschau.de/ausland/europa/spanien-wahl-150.html",
+      "publishedAt": "2026-11-29T20:29:30.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen?",
+      "excerpt": "Der Satellitendienst Starlink von SpaceEx-Chef Musk wird auch von Kriegsparteien genutzt. Nun berichtet die Washington Post, dass ausgerechnet Iran das Netz für Angriffe auf US-Truppen genutzt haben soll.",
+      "url": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html",
+      "publishedAt": "2026-11-29T19:34:37.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Comeback von Johnny Depp mit „Ebenezer“: Die Rolle, die er verdient",
+      "excerpt": "Online empören sich Feministinnen darüber, dass Johnny Depp wieder eine große Kinorolle bekommt. Dabei gibt seine Scrooge-Verkörperung Anlass zum Feiern. mehr...",
+      "url": "https://taz.de/Comeback-von-Johnny-Depp-mit-Ebenezer/!6233018/",
+      "publishedAt": "2026-11-29T19:06:00.000Z",
       "category": "POLITIK"
     },
     {
-      "source": "BILD.DE",
-      "title": "Juso-Pöbelei gegen Klingbeil - „Weil du die Eierstöcke nicht hast, hier zu sein“",
-      "excerpt": "Jusos attackieren SPD-Chef Lars Klingbeil bei ihrem Bundeskongress scharf.",
-      "url": "https://www.bild.de/politik/inland/lars-klingbeil-von-jusos-attackiert-weil-du-die-eierstoecke-nicht-hast-hier-zu-sein-6b0b172c7df78695bac97131",
-      "publishedAt": "2026-11-29T18:52:53.826Z",
+      "source": "TAZ.DE",
+      "title": "Pussy Riot im Interview: „Was in Russland passiert, kann sich überall wiederholen“",
+      "excerpt": "Die Repressionen in Russland sind noch brutaler geworden, sagt Maria Aljochina. Nun kommt sie mit ihrem Kollektiv Pussy Riot wieder auf Tournee. mehr...",
+      "url": "https://taz.de/Pussy-Riot-im-Interview/!6234057/",
+      "publishedAt": "2026-11-29T19:05:00.000Z",
       "category": "POLITIK"
     },
     {
-      "source": "BILD.DE",
-      "title": "Neuer Sonntagstrend - Umfrage-Plus für Merz und Klingbeil",
-      "excerpt": "Union und SPD legen zu, doch die Regierungsparteien bleiben ohne Mehrheit.",
-      "url": "https://www.bild.de/politik/inland/sonntagstrend-union-legt-zu-afd-bleibt-mit-28-prozent-vorn-6b09b2e76a4ea151d91c31f0",
-      "publishedAt": "2026-11-29T18:52:53.826Z",
+      "source": "TAZ.DE",
+      "title": "Streit um die Falklandinseln: Wer hat Anspruch auf die Rohstoffe der Malwinen?",
+      "excerpt": "Argentinien scheitert vor dem Seegerichtshof mit einer Klage gegen ein britisches Ölprojekt vor den Falklandinseln. Und doch freut sich die Milei-Regierung. mehr...",
+      "url": "https://taz.de/Streit-um-die-Falklandinseln/!6234065/",
+      "publishedAt": "2026-11-29T19:04:00.000Z",
       "category": "POLITIK"
     },
     {
-      "source": "BILD.DE",
-      "title": "Rundumschlag vom AfD-Chef - Chrupalla über Weidel-Zoff, DAX-Treffen, Höcke-Lob",
-      "excerpt": "AfD-Chef bestätigt Spannungen und Gespräche mit CDU-Abgeordneten.",
-      "url": "https://www.bild.de/politik/inland/tino-chrupalla-zoff-mit-weidel-dax-treffen-und-lob-fuer-hoecke-6b0af719d6d8a1d6fd2eba62",
-      "publishedAt": "2026-11-29T18:52:53.826Z",
+      "source": "TAZ.DE",
+      "title": "Baltische Staaten: Der Weg von Russlands „Blutgetreide“",
+      "excerpt": "Russland exportiert immer mehr Getreide über den Transitweg der baltischen Staaten. Die wollen diesen Handel jetzt allerdings strenger kontrollieren. mehr...",
+      "url": "https://taz.de/Baltische-Staaten/!6233996/",
+      "publishedAt": "2026-11-29T19:04:00.000Z",
       "category": "POLITIK"
     },
     {
-      "source": "BILD.DE",
-      "title": "BSW-Parteitag - Wagenknecht hat schon immer mehr in sich gesehen als andere",
-      "excerpt": "Sahra Wagenknecht führt ihren Tross zielstrebig dahin, wohin sie immer wollte.",
-      "url": "https://www.bild.de/politik/meinung-kommentare-kolumnen/sahra-wagenknecht-das-bsw-oeffnet-der-afd-die-tuer-6b0b043cd6d8a1d6fd2ebc0e",
-      "publishedAt": "2026-11-29T18:52:53.826Z",
+      "source": "TAZ.DE",
+      "title": "Landtag von Sachsen-Anhalt: Die Linke will für Neuwahl stimmen",
+      "excerpt": "Bevor Ulrich Siegmund Ministerpräsident wird, will die Linke lieber Neuwahlen. Bisher hat daran nur eine weitere Partei Interesse geäußert: die AfD. mehr...",
+      "url": "https://taz.de/Landtag-von-Sachsen-Anhalt/!6234095/",
+      "publishedAt": "2026-11-29T19:03:00.000Z",
       "category": "POLITIK"
     },
     {
-      "source": "BILD.DE",
-      "title": "Hybride Angriffe auf Deutschland - Dobrindt warnt vor der „Schattenfront“",
-      "excerpt": "Verfassungsschutz ließ zwei türkische Tatverdächtige wegen Starlink-Sabotage festnehmen.",
-      "url": "https://www.bild.de/politik/inland/starlink-sabotage-dobrindt-warnt-vor-hybriden-angriffen-6b0ac4b4af2fc70dadfffe26",
-      "publishedAt": "2026-11-29T18:52:53.826Z",
+      "source": "TAZ.DE",
+      "title": "Kommentare über weibliche Körper: Error 404 – Frauenkörper nicht verfügbar",
+      "excerpt": "Weibliche Körper werden ständig bewertet. Auch vermeintliche Komplimente machen Frauen zu Konkurrentinnen. Es ist Zeit, neue Spielregeln zu erfinden. mehr...",
+      "url": "https://taz.de/Kommentare-ueber-weibliche-Koerper/!6233525/",
+      "publishedAt": "2026-11-29T19:02:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Regierungsbildung in Israel: Netanjahu ist disqualifiziert",
+      "excerpt": "Eisenkot hat die Verhandlungen mit Netanjahu über eine „Einheitsregierung“ in Israel vorerst abgebrochen. Es stehen ohnehin bessere Partner bereit. mehr...",
+      "url": "https://taz.de/Regierungsbildung-in-Israel/!6234188/",
+      "publishedAt": "2026-11-29T18:58:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Schmuggel nach Gaza: Von Brüdern und Systemlücken",
+      "excerpt": "Drei blinde Brüder aus Israel machten einst mit spektakulären Telefonbetrügereien Schlagzeilen. Nun soll einer von ihnen am Schmuggel nach Gaza beteiligt sein. mehr...",
+      "url": "https://taz.de/Schmuggel-nach-Gaza/!6230288/",
+      "publishedAt": "2026-11-29T18:57:00.000Z",
       "category": "POLITIK"
     },
     {
@@ -160,150 +408,6 @@
       "url": "https://www.spiegel.de/politik/bundeswehr-was-bringt-der-fragebogen-fuer-den-neuen-wehrdienst-wirklich-a-298fb26a-575c-410f-92d4-cb034832ba42#ref=rss",
       "publishedAt": "2026-11-29T18:43:00.000Z",
       "category": "POLITIK"
-    },
-    {
-      "source": "DLF",
-      "title": "Medienbericht - Bundestagsfraktionen von SPD, Linken und Grünen wollen gegen Ministerpräsidentenwahl in Sachsen-Anhalt demonstrieren",
-      "excerpt": "Die Bundestagsfraktionen von SPD und Linken wollen offenbar geschlossen an einer Demonstration gegen die Ministerpräsidentenwahl in Sachsen-Anhalt teilnehmen. Die \"Bild\"-Zeitung berichtet, dass die 120 SPD-Abgeordneten a",
-      "url": "https://www.deutschlandfunk.de/bundestagsfraktionen-von-spd-linken-und-gruenen-wollen-gegen-ministerpraesidentenwahl-in-sachsen-anh-100.html",
-      "publishedAt": "2026-11-29T18:42:09.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Vorgezogene Parlamentswahl - Spanien steuert auf historisch hohe Wahlbeteiligung zu",
-      "excerpt": "Bei der vorgezogenen Parlamentswahl in Spanien haben bis zum Abend so viele Menschen abgestimmt wie seit fast 50 Jahren nicht mehr.",
-      "url": "https://www.deutschlandfunk.de/spanien-steuert-auf-historisch-hohe-wahlbeteiligung-zu-100.html",
-      "publishedAt": "2026-11-29T18:42:09.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Regierungskritiker - Erneut gewaltsame Proteste in Albanien",
-      "excerpt": "In der albanischen Hauptstadt Tirana hat es erneut Proteste gegen die Regierung gegeben.",
-      "url": "https://www.deutschlandfunk.de/erneut-gewaltsame-proteste-in-albanien-104.html",
-      "publishedAt": "2026-11-29T18:42:09.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Gesetzliche Altersvorsorge - Unionsfraktionschef Frei nennt Schweitzer-Vorschlag \"nicht akzeptabel\"",
-      "excerpt": "Unionsfraktionsschef Frei hat sich gegen das Rentenreform-Konzept von Bundesarbeitsminister Schweitzer (SPD) ausgeprochen. Der CDU-Politiker kritisierte in der \"Frankfurter Allgemeinen Zeitung\", Schweitzer habe die Punkt",
-      "url": "https://www.deutschlandfunk.de/unionsfraktionschef-frei-nennt-schweitzer-vorschlag-nicht-akzeptabel-104.html",
-      "publishedAt": "2026-11-29T18:42:09.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Bürgerkrieg - Viele Tote nach Angriffen des Militärs in Myanmar - auch Wohngebiete und Schule getroffen",
-      "excerpt": "Nach den jüngsten Luftangriffen der Armee in Myanmar ist die Zahl der Getöteten laut Berichten von Oppositionsgruppen auf mehr als 70 gestiegen.",
-      "url": "https://www.deutschlandfunk.de/viele-tote-nach-angriffen-des-militaers-in-myanmar-auch-wohngebiete-und-schule-getroffen-100.html",
-      "publishedAt": "2026-11-29T18:42:09.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Regierungskritiker - Erneut gewaltsame Proteste in Albanien",
-      "excerpt": "In der albanischen Hauptstadt Tirana hat es erneut Proteste gegen die Regierung gegeben. Nach Angaben von Journalisten warfen Demonstranten Steine und Feuerwerkskörper auf Polizeifahrzeuge. Die Polizei setzte Wasserwerfe",
-      "url": "https://www.deutschlandfunk.de/erneut-gewaltsame-proteste-in-albanien-100.html",
-      "publishedAt": "2026-11-29T18:42:09.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Offizielle Zahlen - Mehr als 6.000 Tote durch Ebola-Epidemie in der Demokratischen Republik Kongo",
-      "excerpt": "In der Demokratischen Republik Kongo sind mehr als 6.000 Menschen an Ebola gestorben. Das geht aus Zahlen der Regierung des zentralafrikanischen Landes hervor. Damit ist der derzeitige Ebola-Ausbruch der zweitgrößte, der",
-      "url": "https://www.deutschlandfunk.de/mehr-als-6-000-tote-durch-ebola-epidemie-in-der-demokratischen-republik-kongo-100.html",
-      "publishedAt": "2026-11-29T18:42:09.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Israel - Gespräch zur Regierungsbildung von Eisenkot mit Netanjahu endet ohne Einigung",
-      "excerpt": "In Israel hat der Oppositions-Politiker Eisenkot im Gespräch mit Ministerpräsident Netanjahu über eine Regierungsbildung keine Einigung erzielt. Israelische Medien melden, das Treffen sei abgebrochen worden. Es seien auc",
-      "url": "https://www.deutschlandfunk.de/gespraech-zur-regierungsbildung-von-eisenkot-mit-netanjahu-endet-ohne-einigung-100.html",
-      "publishedAt": "2026-11-29T18:42:09.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Frankfurt - Schuster bleibt Präsident des Zentralrats der Juden",
-      "excerpt": "Der Präsident des Zentralrats der Juden in Deutschland, Schuster, ist für eine vierte Amtszeit gewählt worden.",
-      "url": "https://www.deutschlandfunk.de/schuster-bleibt-praesident-des-zentralrats-der-juden-106.html",
-      "publishedAt": "2026-11-29T18:42:09.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Bern - Schweizer stimmen per Volksabstimmung für Lockerung bei Waffenexporten und für weitreichendes Böllerverbot",
-      "excerpt": "In der Schweiz hat die Bevölkerung die gelockerten Exportbestimmungen für Rüstungsgüter bestätigt. Das Schweizer Fernsehen SRF meldet eine Zustimmung von 54 Prozent.",
-      "url": "https://www.deutschlandfunk.de/schweizer-stimmen-per-volksabstimmung-fuer-lockerung-bei-waffenexporten-und-fuer-weitreichendes-boel-100.html",
-      "publishedAt": "2026-11-29T18:42:09.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Vorgezogene Neuwahl - Worum es bei der heutigen Parlamentswahl in Spanien vor allem geht",
-      "excerpt": "In Spanien wählen die Bürger heute ein neues Parlament. Die konservative Oppositionspartei Partido Popular und die rechtsgerichtete Vox liegen in Umfragen vorn. Ministerpräsident Sánchez von der sozialdemokratischen PSOE",
-      "url": "https://www.deutschlandfunk.de/worum-es-bei-der-heutigen-parlamentswahl-in-spanien-vor-allem-geht-100.html",
-      "publishedAt": "2026-11-29T18:42:09.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Türkei - Istanbul: Proteste gegen hohe Lebenshaltungskosten",
-      "excerpt": "In Istanbul haben zahlreiche Menschen gegen steigende Preise und für Gerechtigkeit demonstriert.",
-      "url": "https://www.deutschlandfunk.de/istanbul-proteste-gegen-hohe-lebenshaltungskosten-100.html",
-      "publishedAt": "2026-11-29T18:42:09.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Fußball-Bundesliga - Freiburg spielt unentschieden gegen Leipzig - Augsburg schlägt Hoffenheim",
-      "excerpt": "In der Fußball-Bundesliga haben sich der SC Freiburg und RB Leipzig 2:2 getrennt.",
-      "url": "https://www.deutschlandfunk.de/freiburg-spielt-unentschieden-gegen-leipzig-augsburg-schlaegt-hoffenheim-102.html",
-      "publishedAt": "2026-11-29T18:42:09.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Nach Besuch in Havanna - WHO-Direktor Tedros fordert Aufhebung der US-Sanktionen gegen Kuba",
-      "excerpt": "Der Direktor der Weltgesundheitsorganisation, Tedros, hat die USA aufgefordert, ihre Sanktionen gegen Kuba aufzuheben.",
-      "url": "https://www.deutschlandfunk.de/who-direktor-tedros-fordert-aufhebung-der-us-sanktionen-gegen-kuba-102.html",
-      "publishedAt": "2026-11-29T18:42:09.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Fußball-Bundesliga - Jess Thorup wird neuer Trainer beim 1. FC Union Berlin",
-      "excerpt": "Jess Thorup wird nach übereinstimmenden Medienberichten neuer Trainer beim Fußball-Bundesligisten 1. FC Union Berlin.",
-      "url": "https://www.deutschlandfunk.de/jess-thorup-wird-neuer-trainer-beim-1-fc-union-berlin-102.html",
-      "publishedAt": "2026-11-29T18:42:09.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Krieg - In der Nacht erneut ukrainische und russische Angriffe",
-      "excerpt": "Bei russischen Angriffen auf die Ukraine sind drei Menschen getötet worden.",
-      "url": "https://www.deutschlandfunk.de/in-der-nacht-erneut-ukrainische-und-russische-angriffe-102.html",
-      "publishedAt": "2026-11-29T18:42:09.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Straße von Hormus - Zwei Tanker laut iranischen Angaben auf Seeminen gefahren und in Brand geraten",
-      "excerpt": "In der Straße von Hormus sind nach iranischen Angaben zwei Tanker auf Seeminen gefahren und in Brand geraten.",
-      "url": "https://www.deutschlandfunk.de/zwei-tanker-laut-iranischen-angaben-auf-seeminen-gefahren-und-in-brand-geraten-100.html",
-      "publishedAt": "2026-11-29T18:42:09.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Nahost - Pakistan entsendet Truppen nach Saudi-Arabien",
-      "excerpt": "Pakistan entsendet Truppen nach Saudi-Arabien.",
-      "url": "https://www.deutschlandfunk.de/pakistan-entsendet-truppen-nach-saudi-arabien-100.html",
-      "publishedAt": "2026-11-29T18:42:09.000Z",
-      "category": "NACHRICHTEN"
     },
     {
       "source": "TAGESSCHAU.DE",
@@ -354,14 +458,6 @@
       "category": "POLITIK"
     },
     {
-      "source": "TAZ.DE",
-      "title": "Referendum mit Abstand gewonnen: Schweizer Waffen, weltweite Geschäfte",
-      "excerpt": "Die Schweiz stimmt für eine Lockerung des strengen Waffen-Exportregimes. Profitieren könnte der deutsche Konzern Rheinmetall – die Ukraine hingegen weniger. mehr...",
-      "url": "https://taz.de/Referendum-mit-Abstand-gewonnen/!6234278/",
-      "publishedAt": "2026-11-29T17:09:00.000Z",
-      "category": "POLITIK"
-    },
-    {
       "source": "SPIEGEL.DE",
       "title": "Rente: SPD sieht Kompromiss – Union widerspricht: »nicht akzeptabel«",
       "excerpt": "Beim Reizthema Rente kommt die Koalition seit Monaten nicht voran. Die Union zeigt sich unzufrieden mit dem neuen Entwurf des SPD-Arbeitsministers – vor allem über die »Rente mit 63« gibt es Streit.",
@@ -394,14 +490,6 @@
       "category": "AUSLANDSPOLITIK"
     },
     {
-      "source": "TAZ.DE",
-      "title": "Kinder fragen, die taz antwortet: Wie ist das Leben entstanden?",
-      "excerpt": "Wir wollen von Kindern wissen, welche Fragen sie beschäftigen. Jede Woche beantworten wir eine. Diese Frage kommt von Fleur, 8 Jahre alt. mehr...",
-      "url": "https://taz.de/Kinder-fragen-die-taz-antwortet/!6227860/",
-      "publishedAt": "2026-11-29T15:46:00.000Z",
-      "category": "POLITIK"
-    },
-    {
       "source": "TAGESSCHAU.DE",
       "title": "Keine Einigung zwischen Netanjahu und Eisenkot über Regierungsbildung",
       "excerpt": "In Israel stocken die Bemühungen um eine Einheitsregierung: Oppositionsführer Eisenkot und der geschäftsführende Premier Netanjahu haben ihre Gespräche ohne Einigung beendet. Ein geplantes weiteres Treffen wurde abgesagt",
@@ -423,14 +511,6 @@
       "excerpt": "Kein Kontinent hat mehr Erfahrungen mit dem Internationalen Strafgerichtshof gesammelt als Afrika. Das Weltgericht hat dort seinen Schrecken verloren. mehr...",
       "url": "https://taz.de/Afrika-und-der-IStGH/!6234159/",
       "publishedAt": "2026-11-29T15:42:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Referendum in der Schweiz: Schweiz stimmt für Böllerverbot",
-      "excerpt": "Mit klarer Mehrheit hat sich in der Schweiz eine Initiative zum Verbot lärmenden privaten Feuerwerks durchgesetzt. Bestimmte Ausnahmen sind möglich. mehr...",
-      "url": "https://taz.de/Referendum-in-der-Schweiz/!6234086/",
-      "publishedAt": "2026-11-29T15:41:00.000Z",
       "category": "POLITIK"
     },
     {
@@ -459,30 +539,6 @@
     },
     {
       "source": "TAZ.DE",
-      "title": "Grönländische Biathlonstars: Das ist so cool",
-      "excerpt": "Es gibt keine Schießstände in Grönland. Die Geschwister Slettemark sind trotzdem sehr gut in ihrem Sport. mehr...",
-      "url": "https://taz.de/Groenlaendische-Biathlonstars/!6234131/",
-      "publishedAt": "2026-11-29T14:54:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Rentenreform und Kürzungen: Die Rente war noch nie gerecht, leider",
-      "excerpt": "Bundesarbeitsminister Alexander Schweitzer hat einen Gesetzentwurf zur Rente vorgelegt. Wichtige Gerechtigkeitsfragen bleiben dort unbeantwortet. mehr...",
-      "url": "https://taz.de/Rentenreform-und-Kuerzungen/!6234059/",
-      "publishedAt": "2026-11-29T14:53:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "Russischer Angriffskrieg fordert Todesopfer auf beiden Seiten",
-      "excerpt": "Russland hat erneut mehrere Regionen in der Ukraine angegriffen, mindestens drei Zivilisten wurden getötet. Die Ukraine griff laut Kreml mehrere Regionen in Russland mit Drohnen an - vor allem die um die Hauptstadt Moska",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-146.html",
-      "publishedAt": "2026-11-29T14:22:26.000Z",
-      "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "TAZ.DE",
       "title": "Rentenreform, Wagenknecht, Frieden: Zu Hause im Scheitern",
       "excerpt": "Neues vom „Magdeburger Weg“ des BSW. Neues von Neuer? Und das größte Problem in der Rentendebatte ist einer, der nicht in Rente ist mehr...",
       "url": "https://taz.de/Rentenreform-Wagenknecht-Frieden/!6234082/",
@@ -504,14 +560,6 @@
       "url": "https://www.tagesschau.de/inland/innenpolitik/rentenreform-entwurf-schweitzer-klingbeil-100.html",
       "publishedAt": "2026-11-29T11:49:46.000Z",
       "category": "INNENPOLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen?",
-      "excerpt": "Der Satellitendienst Starlink von SpaceEx-Chef Musk wird auch von Kriegsparteien genutzt. Nun berichtet die Washington Post, dass ausgerechnet Iran das Netz für Angriffe auf US-Truppen genutzt haben soll.",
-      "url": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html",
-      "publishedAt": "2026-11-29T10:36:45.000Z",
-      "category": "AUSLANDSPOLITIK"
     },
     {
       "source": "SPIEGEL.DE",
@@ -559,22 +607,6 @@
       "excerpt": "Je näher der Parteitag der Grünen rückt, desto wichtiger wird für die Co-Chefs Franziska Brantner und Felix Banaszak die Flügel-Frage. Mit Änderungen zu den Leitanträgen melden sich nun ausgerechnet die beiden Ex-Vorsitz",
       "url": "https://www.spiegel.de/politik/deutschland/die-gruenen-vor-dem-parteitag-die-ex-vorsitzenden-ricarcda-lang-und-omid-nouripour-ringen-hinter-den-kulissen-um-den-kuenftigen-kurs-a-bb952939-20a5-4bf0-ba24-e1be35463d1a#ref=rss",
       "publishedAt": "2026-11-29T08:19:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Vor den Wahlen in Spanien: Stierkämpfe oder Regenbogenflagge?",
-      "excerpt": "Kurz vor den Wahlen ist Spanien tief gespalten: Die einen wollen mehr nationales Brauchtum, die anderen weniger Gewalt gegen Frauen und Queere. mehr...",
-      "url": "https://taz.de/Vor-den-Wahlen-in-Spanien/!6232837/",
-      "publishedAt": "2026-11-29T08:04:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Wahltag in Spanien: Umfragen sagen Rechtsruck voraus",
-      "excerpt": "Der linke Regierungschef Pedro Sánchez ist mit seiner Minderheitsregierung erstaunlich weit gekommen. Doch laut Umfragen droht ihm bei der Wahl ein Absturz. mehr...",
-      "url": "https://taz.de/Wahltag-in-Spanien/!6234058/",
-      "publishedAt": "2026-11-29T07:37:00.000Z",
       "category": "POLITIK"
     },
     {
@@ -674,14 +706,6 @@
       "category": "INNENPOLITIK"
     },
     {
-      "source": "TAZ.DE",
-      "title": "Spanien vor der Wahl: Bittere Lehrstunde für die Linke?",
-      "excerpt": "Umfragen sehen Rechte und extrem Rechte vorn. Sie zeigen, dass sich linke Zögerlichkeit an der Regierung rächen kann. Ein Weckruf für Linke auch hierzulande. mehr...",
-      "url": "https://taz.de/Spanien-vor-der-Wahl/!6233831/",
-      "publishedAt": "2026-11-28T14:06:00.000Z",
-      "category": "POLITIK"
-    },
-    {
       "source": "SPIEGEL.DE",
       "title": "AfD: BSW-Bundesparteitag lehnt Antrag auf schärfere Abgrenzung ab",
       "excerpt": "Das BSW macht auch künftig gemeinsame Sache mit der AfD. Beim Bundesparteitag lehnte es eine Mehrheit ab, sich schärfer von der Partei zu distanzieren. Mehrere Delegierte, darunter Gründungsmitglied Klaus Ernst, erklärte",
@@ -735,22 +759,6 @@
       "excerpt": "Arbeitsminister Alexander Schweitzer prescht mit seinem Rentenplan vor. Die Union reagiert verärgert, die SPD lobt einen »guten Ausgleich«. Wer was sagt – der Überblick.",
       "url": "https://www.spiegel.de/politik/rente-arbeitsminister-schweitzer-veraergert-union-mit-eigenem-rentenplan-die-stimmen-a-55dea0b2-3d47-4c29-89c2-3bc1ad73b4f7#ref=rss",
       "publishedAt": "2026-11-28T06:56:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "SPIEGEL.DE",
-      "title": "Deutsche Bahn: Steffen Bilger schließt weniger Verbindungen für mehr Pünktlichkeit nicht aus",
-      "excerpt": "Das Schienennetz ist überlastet, viele Züge kommen zu spät. Eine Expertenkommission soll Vorschläge machen, wie die Bahn wieder pünktlicher wird. Verkehrsminister Steffen Bilger skizziert eine Ultima Ratio.",
-      "url": "https://www.spiegel.de/politik/deutsche-bahn-verkehrsminister-bilger-schliesst-reduzierung-von-zugverbindungen-nicht-aus-a-93f03fc0-0a5b-4e7e-9499-9f9241fafc80#ref=rss",
-      "publishedAt": "2026-11-28T06:29:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "SPIEGEL.DE",
-      "title": "News: Pedro Sánchez unter Druck, Welthungerkrise, Streit um Arbeitsminister Schweitzer",
-      "excerpt": "In Spanien muss der Linke Pedro Sánchez seine Abwahl fürchten. Die Weltgemeinschaft versagt im Kampf gegen den Hunger. Und Arbeitsminister Alexander Schweitzer bringt die Union gegen sich auf. Das ist die Lage am Samstag",
-      "url": "https://www.spiegel.de/politik/deutschland/news-pedro-sanchez-unter-druck-welthungerkrise-streit-um-arbeitsminister-schweitzer-a-3d869da9-bc60-41fd-b33a-7cae1ee61e1d#ref=rss",
-      "publishedAt": "2026-11-28T05:34:00.000Z",
       "category": "POLITIK"
     },
     {
@@ -871,14 +879,6 @@
       "excerpt": "Spaniens konservative Volkspartei PP hat gute Aussichten, bei der Parlamentswahl am Wochenende stärkste Kraft zu werden. Sie verspricht dem Land tiefgreifende Änderungen. Wo will sie umsteuern? Von F. Welz.",
       "url": "https://www.tagesschau.de/ausland/europa/spanien-wahl-volkspartei-100.html",
       "publishedAt": "2026-11-27T05:43:42.000Z",
-      "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "Bosnien und Herzogowina: Dodik hebt Sohn auf den Thron",
-      "excerpt": "Milorad Dodik war über mehr als 20 Jahre der mächtige Mann in der serbisch dominierten Republika Srpska. 2025 musste er nach internationalem Druck zurücktreten. Nun macht er seinen Sohn zum Regierungschef. Von Oliver Soo",
-      "url": "https://www.tagesschau.de/ausland/europa/dodik-bosnien-sohn-100.html",
-      "publishedAt": "2026-11-27T01:29:29.000Z",
       "category": "AUSLANDSPOLITIK"
     },
     {
