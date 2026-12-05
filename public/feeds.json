@@ -1,140 +1,84 @@
 {
-  "updatedAt": "2026-12-04T17:26:40.927Z",
+  "updatedAt": "2026-12-05T00:12:17.951Z",
   "messages": [
     {
       "source": "BILD.DE",
-      "title": "Ministerpräsidenten-Wahl in Sachsen-Anhalt - Siegmund-Gegnerin geht’s nicht ums Gewinnen",
-      "excerpt": "Die SPD-Ministerin will einen AfD-Ministerpräsidenten in Sachsen-Anhalt verhindern.",
-      "url": "https://www.bild.de/politik/inland/siegmund-gegnerin-petra-grimm-benne-habe-es-wenigstens-versucht-6b12aa79ddca4313c12531fa",
-      "publishedAt": "2026-12-04T17:26:40.500Z",
+      "title": "Das gab’s seit 81 Jahren nicht - US-Massenmörder wird heute im Rollstuhl erschossen",
+      "excerpt": "Nidal Hasan soll als erster US-Soldat seit 1945 durch ein Kommando hingerichtet werden.",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/nidal-hasan-militaer-will-massenmoerder-im-rollstuhl-erschiessen-6b12f7b161487da8bfac6a27",
+      "publishedAt": "2026-12-05T00:12:17.663Z",
       "category": "POLITIK"
     },
     {
       "source": "BILD.DE",
-      "title": "Lagezentrum - Tödliche Explosion in Putins Atomzentrum",
+      "title": "„Gift für die Auto-Industrie“ - Auto-Papst zerpflückt Klingbeils Kfz-Überlegungen",
+      "excerpt": "Dudenhöffer warnt: Höhere Abgaben auf E-Autos könnten Deutschlands Autobranche schädigen.",
+      "url": "https://www.bild.de/politik/inland/experte-zerpflueckt-plaene-fuer-kfz-steuer-gift-fuer-die-auto-industrie-6b1293bc66480c799eaa46ea",
+      "publishedAt": "2026-12-05T00:12:17.663Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Neue Russen-Angriffe auf Kiew - Klitschko befürchtet Kinder unter Trümmern",
+      "excerpt": "Russland greift Kiew mit Raketen und Drohnen an, mindestens ein Mensch stirbt.",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/neue-russen-angriffe-auf-kiew-klitschko-befuerchtet-kinder-unter-truemmern-6b1322edd08af517bfabe6d4",
+      "publishedAt": "2026-12-05T00:12:17.663Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Wie ehrlich antworten die Abgeordneten? - Wählen Sie Siegmund?",
+      "excerpt": "Der AfD fehlen drei Stimmen für das Amt des Ministerpräsidenten.",
+      "url": "https://www.bild.de/politik/inland/wie-ehrlich-antworten-die-abgeordneten-auf-diese-frage-waehlen-sie-siegmund-6b118b9e5761721afdd6e5b5",
+      "publishedAt": "2026-12-05T00:12:17.663Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Kreml verbreitet Fake-Telefonat - Macron soll Krieg gegen Russland geplant haben",
+      "excerpt": "Ein erfundenes Gespräch löst einen diplomatischen Streit zwischen Moskau und Europa aus.",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/kampagne-mit-gefaelschtem-telefonat-achtung-kreml-fake-macron-plante-krieg-gegen-russland-6b1316add08af517bfabe613",
+      "publishedAt": "2026-12-05T00:12:17.663Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Parteitag in Berlin - Gaza-Zoff bei den Grünen",
+      "excerpt": "Britta Haßelmann weist Vorwürfe zurück und setzt offene Abstimmungen durch.",
+      "url": "https://www.bild.de/politik/inland/britta-hasselmann-hoert-auf-eigene-leute-zu-diffamieren-6b1300fd5dd56e60f2c8dab6",
+      "publishedAt": "2026-12-05T00:12:17.663Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Arbeitgeber-Boss warnt vor „Beitragsbombe“ - Regierung greift uns immer ungenierter in die Tasche!",
+      "excerpt": "Ein wichtiger Arbeitgebervertreter warnt vor der „nächsten Beitragsbombe“ in der Pflege.",
+      "url": "https://www.bild.de/politik/inland/arbeitgeber-boss-erzuernt-regierung-greift-buergern-immer-ungenierter-in-die-tasche-6b12fe86ddca4313c12539c4",
+      "publishedAt": "2026-12-05T00:12:17.663Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "RONZHEIMER - Robert Habeck: Die geheime Warnung vor Putins Angriff",
+      "excerpt": "Wie sehr hat Deutschland Wladimir Putin unterschätzt? Im ersten Teil des ausführlichen Gesprächs mit Paul Ronzheimer gibt der ehemal...",
+      "url": "https://www.bild.de/politik/ronzheimer-robert-habeck-die-geheime-warnung-vor-putins-angriff-6b11e9895dd56e60f2c8c45f",
+      "publishedAt": "2026-12-05T00:12:17.663Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Trotz Trump-Einladung - Putin kneift vor G20-Gipfel",
+      "excerpt": "Russlands Präsident Putin bleibt dem G20-Treffen in den USA fern.",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/trotz-einladung-von-donald-trump-putin-kneift-vor-g20-gipfel-6b12c9db5dd56e60f2c8d410",
+      "publishedAt": "2026-12-05T00:12:17.663Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Lagezentrum zur Explosion in Atomzentrum - Was für und gegen Russlands Darstellung spricht",
       "excerpt": "In diesem russischen Atomforschungsinstitut bauten sowjetische Forscher ihre erste Atombombe. Jetzt sind im russischen Atomzentrum S...",
       "url": "https://www.bild.de/politik/sarow-fuenf-tote-nach-explosion-bislang-keine-nukleare-gefahr-6b12c75b66480c799eaa4dc3",
-      "publishedAt": "2026-12-04T17:26:40.500Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Wer ist AfD-Siegmunds Gegenkandidatin? - „Ein Vorschlag zwischen Farce und Verzweiflung“",
-      "excerpt": "SPD und Grüne stellen kurz vor der Wahl eine Kandidatin gegen die AfD auf.",
-      "url": "https://www.bild.de/politik/gegenkandidatin-von-afd-siegmund-grimm-benne-ist-ein-vorschlag-zwischen-farce-und-verzweiflung-6b12b9025dd56e60f2c8d1a0",
-      "publishedAt": "2026-12-04T17:26:40.500Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Immer größere Armee-Stützpunkte - Neue Beweise! Putin rüstet an Nato-Grenze auf",
-      "excerpt": "Satellitenbilder zeigen Ausbau von fünf russischen Militärstandorten im Norden.",
-      "url": "https://www.bild.de/politik/russland-ruestet-an-nato-grenze-auf-bilder-zeigen-neue-stuetzpunkte-6b1291a866480c799eaa469a",
-      "publishedAt": "2026-12-04T17:26:40.500Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Satire - Wer soll Genosse Herzblatt sein?",
-      "excerpt": "Die SPD sucht eine neue Führungsspitze. BILD kennt die Stellenausschreibung.",
-      "url": "https://www.bild.de/politik/inland/satire-zum-vorsitz-bei-der-spd-wer-soll-genosse-herzblatt-sein-6b1138ecd08af517bfabb389",
-      "publishedAt": "2026-12-04T17:26:40.500Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Altkanzlerin zu möglicher Siegmund-Wahl - Bringt Sie ein AfD-Regierungschef um den Schlaf, Frau Merkel?",
-      "excerpt": "Angela Merkel äußert sich in Berlin zur Weltpolitik und zur Wahl in Sachsen-Anhalt.",
-      "url": "https://www.bild.de/politik/inland/altkanzlerin-zu-moeglicher-wahl-von-ulrich-siegmund-bringt-sie-ein-afd-regierungschef-um-den-schlaf-frau-merkel-6b11d4fa5dd56e60f2c8c3c3",
-      "publishedAt": "2026-12-04T17:26:40.500Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Gutartiger Tumor entfernt - Kanzler Merz an Mittelfinger operiert",
-      "excerpt": "Gleich mehr bei BILD.",
-      "url": "https://www.bild.de/politik/gutartiger-tumor-entfernt-kanzler-merz-an-mittelfinger-operiert-6b12b34addca4313c125331c",
-      "publishedAt": "2026-12-04T17:26:40.500Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Putins Atombombenfabrik - Nach Notfall! Russen sprechen von Unfall mit Sprengstoff",
-      "excerpt": "Bei Wartungsarbeiten im Nuklearzentrum Sarow kam es zu einem schweren Vorfall.",
-      "url": "https://www.bild.de/politik/sogar-kreml-propaganda-kann-es-nicht-verschweigen-atomnotfall-in-russland-6b126d3766480c799eaa4228",
-      "publishedAt": "2026-12-04T17:26:40.500Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Mega-Importe wegen Dunkelflaute - Nachbarn sauer! Deutsche Strompolitik treibt Preise in Europa hoch",
-      "excerpt": "Deutschlands Energie soll aus Wind und Sonne kommen! Das hat jetzt dramatische Auswirkungen!",
-      "url": "https://www.bild.de/politik/inland/mega-importe-wegen-dunkelflaute-unser-strompreis-hammer-trifft-jetzt-ganz-europa-6b127c36d08af517bfabcff0",
-      "publishedAt": "2026-12-04T17:26:40.500Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Heimlich-Koalition in Thüringen - CDU stimmt für Linke-Vorstoß zur Vermögensteuer",
-      "excerpt": "CDU verhilft Linkspartei in Thüringen zur Mehrheit bei Vermögenssteuer-Antrag",
-      "url": "https://www.bild.de/politik/inland/thueringer-cdu-verhilft-linke-vorstoss-zur-vermoegensteuer-zur-mehrheit-6b127aef66480c799eaa435d",
-      "publishedAt": "2026-12-04T17:26:40.500Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Aus Klingbeils Ministerium - Das steht im neuen Papier zur Kfz-Steuer",
-      "excerpt": "Kfz-Steuer könnte ab 2031 nach Gewicht, Fläche und Leistung berechnet werden.",
-      "url": "https://www.bild.de/politik/inland/kfz-steuer-wie-klingbeil-versucht-einen-bild-bericht-zu-dementieren-6b129a53d08af517bfabd54a",
-      "publishedAt": "2026-12-04T17:26:40.500Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "630 Politiker im Check - Würde Ihr Abgeordneter in die normale Rente wechseln?",
-      "excerpt": "Renten-Revolution im Bundestag: 14X Abgeordnete wollen das Pensionssystem abschaffen",
-      "url": "https://www.bild.de/politik/inland/bundestag-diese-abgeordneten-sind-fuer-rente-statt-pension-die-liste-6b0fd772741a4ef94785bd36",
-      "publishedAt": "2026-12-04T17:26:40.500Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Nvidia-Chef über mutmaßliche Sex-Spionin - „Wir waren nicht verliebt“",
-      "excerpt": "Nvidia-Chef Jensen Huang räumt Affären und Chip-Schmuggel nach China ein.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/nvidia-chef-huang-im-kreuzverhoer-glauben-sie-dass-elvis-noch-lebt-6b11a468d08af517bfabc64c",
-      "publishedAt": "2026-12-04T17:26:40.500Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Abgeordnete wollen in Rentenkasse - „Jetzt darf es keine Taschenspieler-Tricks geben!“",
-      "excerpt": "Bundestagsabgeordnete sollen in die gesetzliche Rentenversicherung einzahlen.",
-      "url": "https://www.bild.de/politik/abgeordnete-wollen-in-rentenkasse-einzahlen-jetzt-darf-es-keine-taschenspieler-tricks-geben-6b129423ddca4313c1252e40",
-      "publishedAt": "2026-12-04T17:26:40.500Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Ab Januar neue Regeln - BILD erklärt die neue Rechnungspflicht",
-      "excerpt": "Ab Januar 2027 müssen Firmen ab 800.000 Euro Umsatz E-Rechnungen versenden.",
-      "url": "https://www.bild.de/politik/e-rechnung-ab-2027-pdf-per-mail-ist-keine-e-rechnung-6b0d41c339eb86163fa230aa",
-      "publishedAt": "2026-12-04T17:26:40.500Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "RONZHEIMER - Die gefährlichste Phase des Krieges hat begonnen. Mit Margarete Klein",
-      "excerpt": "Im Gespräch mit Paul Ronzheimer analysiert die Politologin und Russland-Expertin Dr. Margarete Klein von der Stiftung Wissenschaft u...",
-      "url": "https://www.bild.de/politik/ronzheimer-die-gefaehrlichste-phase-des-krieges-hat-begonnen-mit-margarete-klein-6b12a011d08af517bfabd626",
-      "publishedAt": "2026-12-04T17:26:40.500Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Nach mutmaßlicher Attacke - AfD-Mann wollte Baseballschläger zurück",
-      "excerpt": "Nach mutmaßlichem Angriff auf 14-Jährigen bleibt die Waffe sichergestellt.",
-      "url": "https://www.bild.de/politik/inland/nach-mutmasslicher-attacke-afd-mann-wollte-baseballschlaeger-zurueck-6b0ff8ecd732f4e951de4572",
-      "publishedAt": "2026-12-04T17:26:40.500Z",
+      "publishedAt": "2026-12-05T00:12:17.663Z",
       "category": "POLITIK"
     },
     {
@@ -142,156 +86,364 @@
       "title": "Vorfall in russischer Atom-Anlage - Was geschah in Putins Atomfabrik?",
       "excerpt": "Bei einer Explosion in Sarow starben fünf Menschen; ein Strahlenaustritt ist nicht belegt.",
       "url": "https://www.bild.de/politik/ausland-und-internationales/sarow-fuenf-tote-bei-brand-in-russlands-atomzentrum-6b129fd7d08af517bfabd61c",
-      "publishedAt": "2026-12-04T17:26:40.499Z",
+      "publishedAt": "2026-12-05T00:12:17.663Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Chaos um KFZ-Steuer im Finanzministerium - „Klingbeil-Ministerium zündet fieseste Nebelkerze“",
+      "excerpt": "Vorschläge für eine neue Kfz-Steuer sehen das Ende der E-Auto-Befreiung vor.",
+      "url": "https://www.bild.de/politik/kfz-steuer-klingbeil-zuendet-ganz-bewusst-nebelkerzen-6b12eba6ddca4313c12538ad",
+      "publishedAt": "2026-12-05T00:12:17.663Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Aus Klingbeils Ministerium - Das steht im neuen Papier zur Kfz-Steuer",
+      "excerpt": "Kfz-Steuer könnte ab 2031 nach Gewicht, Fläche und Leistung berechnet werden.",
+      "url": "https://www.bild.de/politik/inland/kfz-steuer-wie-klingbeil-versucht-einen-bild-bericht-zu-dementieren-6b129a53d08af517bfabd54a",
+      "publishedAt": "2026-12-05T00:12:17.663Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Nach Demontage im Kongress - Lässt Trump den Nvidia-Boss doch fallen?",
+      "excerpt": "Nvidia-Chef Jensen Huang gerät nach Senatsanhörung politisch unter Druck.",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/nach-senat-fiasko-von-huang-laesst-trump-jetzt-den-sex-ceo-fallen-6b12dcf366480c799eaa50a7",
+      "publishedAt": "2026-12-05T00:12:17.663Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Ministerpräsidenten-Wahl in Sachsen-Anhalt - Siegmund-Gegnerin geht’s nicht ums Gewinnen",
+      "excerpt": "Die SPD-Ministerin will einen AfD-Ministerpräsidenten in Sachsen-Anhalt verhindern.",
+      "url": "https://www.bild.de/politik/inland/siegmund-gegnerin-petra-grimm-benne-habe-es-wenigstens-versucht-6b12aa79ddca4313c12531fa",
+      "publishedAt": "2026-12-05T00:12:17.663Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Wer ist AfD-Siegmunds Gegenkandidatin? - „Ein Vorschlag zwischen Farce und Verzweiflung“",
+      "excerpt": "SPD und Grüne stellen kurz vor der Wahl eine Kandidatin gegen die AfD auf.",
+      "url": "https://www.bild.de/politik/gegenkandidatin-von-afd-siegmund-grimm-benne-ist-ein-vorschlag-zwischen-farce-und-verzweiflung-6b12b9025dd56e60f2c8d1a0",
+      "publishedAt": "2026-12-05T00:12:17.663Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Immer größere Armee-Stützpunkte - Neue Beweise! Putin rüstet an Nato-Grenze auf",
+      "excerpt": "Satellitenbilder zeigen Ausbau von fünf russischen Militärstandorten im Norden.",
+      "url": "https://www.bild.de/politik/russland-ruestet-an-nato-grenze-auf-bilder-zeigen-neue-stuetzpunkte-6b1291a866480c799eaa469a",
+      "publishedAt": "2026-12-05T00:12:17.663Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Satire - Wer soll Genosse Herzblatt sein?",
+      "excerpt": "Die SPD sucht eine neue Führungsspitze. BILD kennt die Stellenausschreibung.",
+      "url": "https://www.bild.de/politik/inland/satire-zum-vorsitz-bei-der-spd-wer-soll-genosse-herzblatt-sein-6b1138ecd08af517bfabb389",
+      "publishedAt": "2026-12-05T00:12:17.663Z",
       "category": "POLITIK"
     },
     {
       "source": "DLF",
       "title": "Sicherheitspolitik - Breuer bezeichnet aktuelle Phase im Ukraine-Krieg als \"gefährlichste Zeit\"",
-      "excerpt": "Der Generalinspekteur der Bundeswehr, Breuer, hat die aktuelle Phase des Ukraine-Kriegs als die gefährlichste Zeit in seinen mehr als 42 Jahren als Soldat bezeichnet.",
-      "url": "https://www.deutschlandfunk.de/breuer-bezeichnet-aktuelle-phase-im-ukraine-krieg-als-gefaehrlichste-zeit-102.html",
-      "publishedAt": "2026-12-04T17:22:11.000Z",
+      "excerpt": "Der Generalinspekteur der Bundeswehr, Breuer, hat die aktuelle Phase des Ukraine-Kriegs als die gefährlichste Zeit in seinen mehr als 42 Jahren als Soldat bezeichnet. Es gebe ein \"brisantes Angriffsverhalten von russisch",
+      "url": "https://www.deutschlandfunk.de/breuer-bezeichnet-aktuelle-phase-im-ukraine-krieg-als-gefaehrlichste-zeit-106.html",
+      "publishedAt": "2026-12-05T00:06:58.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "Innere Sicherheit - Innenminister einigen sich auf Drohnenabwehrstrategie und unterstützten Hamburger Obdachlosen-Vorstoß",
-      "excerpt": "Die Innenminister von Bund und Ländern haben sich auf ihrer Herbstsitzung in Hamburg auf ein Vorgehen gegen Drohnenattacken geeinigt. Der gemeinsame Entwurf für eine Drohnenabwehrstrategie sieht die Beschaffung von Techn",
-      "url": "https://www.deutschlandfunk.de/innenminister-einigen-sich-auf-drohnenabwehrstrategie-und-unterstuetzten-hamburger-obdachlosen-vorst-100.html",
-      "publishedAt": "2026-12-04T17:22:11.000Z",
+      "title": "Straße von Hormus - US-Kampfflugzeug abgestürzt - Pilot überlebt",
+      "excerpt": "Ein F-16-Kampfflugzeug der US-Streitkräfte ist über der Straße von Hormus abgestürzt.",
+      "url": "https://www.deutschlandfunk.de/us-kampfflugzeug-abgestuerzt-pilot-ueberlebt-102.html",
+      "publishedAt": "2026-12-05T00:06:58.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "Entwaffnung der Miliz - Ausschreitungen zwischen Hisbollah und Sicherheitskräften im Libanon",
-      "excerpt": "Angesichts der geplanten Entwaffnung der Hisbollah im Libanon ist es zu Ausschreitungen zwischen Milizanhängern und Sicherheitskräften gekommen.",
-      "url": "https://www.deutschlandfunk.de/ausschreitungen-zwischen-hisbollah-und-sicherheitskraeften-im-libanon-100.html",
-      "publishedAt": "2026-12-04T17:22:11.000Z",
+      "title": "Bundesparteitag in Berlin - Brantner und Banaszak stellen sich zur Wiederwahl als Vorsitzende",
+      "excerpt": "Beim Bundesparteitag der Grünen stellen sich heute die Vorsitzenden Brantner und Banaszak zur Wiederwahl.",
+      "url": "https://www.deutschlandfunk.de/brantner-und-banaszak-stellen-sich-zur-wiederwahl-als-vorsitzende-102.html",
+      "publishedAt": "2026-12-05T00:06:58.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "Reform - Was künftig in der Pflege gelten soll",
-      "excerpt": "Um die Pflegeversicherung finanziell abzusichern, soll ein Spargesetz für 2027 kommen. Darauf haben sich die Regierungsfraktionen in Berlin geeinigt. Die Details im Einzelnen:",
-      "url": "https://www.deutschlandfunk.de/was-kuenftig-in-der-pflege-gelten-soll-100.html",
-      "publishedAt": "2026-12-04T17:22:11.000Z",
+      "title": "Russland - Auswärtiges Amt besorgt wegen Explosion in Atom-Institut",
+      "excerpt": "Das Auswärtige Amt in Berlin hat die Explosion im russischen Atomforschungszentrum Sarow als besorgniserregend bezeichnet.",
+      "url": "https://www.deutschlandfunk.de/auswaertiges-amt-besorgt-wegen-explosion-in-atom-institut-112.html",
+      "publishedAt": "2026-12-05T00:06:58.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "Sozialpolitik - Koalition einigt sich auf Änderungen an Pflegereform",
-      "excerpt": "Die Koalition hat sich auf Nachbesserungen an den umstrittenen Plänen zur Stabilisierung der Pflegeversicherung verständigt. Wie die Fraktionen von Union und SPD in Berlin mitteilten, sollen harte Einschnitte bei Unterst",
-      "url": "https://www.deutschlandfunk.de/koalition-einigt-sich-auf-aenderungen-an-pflegereform-100.html",
-      "publishedAt": "2026-12-04T17:22:11.000Z",
+      "title": "USA - Trumps früherer Sicherheitsberater Bolton zu sechs Monaten Haft verurteilt",
+      "excerpt": "Der frühere Sicherheitsberater von US-Präsident Trump, Bolton, ist wegen der Weitergabe geheimer Informationen zu sechs Monaten Haft verurteilt worden.",
+      "url": "https://www.deutschlandfunk.de/trumps-frueherer-sicherheitsberater-bolton-zu-sechs-monaten-haft-verurteilt-106.html",
+      "publishedAt": "2026-12-05T00:06:58.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "OLG Düsseldorf - Verfahren um Brandanschlag von Solingen wird nicht wieder aufgenommen",
-      "excerpt": "Der rechtsradikal motivierte Brandanschlag im Jahr 1993 in Solingen wird vorerst juristisch nicht wieder aufgerollt.",
-      "url": "https://www.deutschlandfunk.de/verfahren-um-brandanschlag-von-solingen-wird-nicht-wieder-aufgenommen-100.html",
-      "publishedAt": "2026-12-04T17:22:11.000Z",
+      "title": "Fußball - DFB-Frauen besiegen Peru mit 10:0",
+      "excerpt": "Die deutsche Fußball-Nationalmannschaft der Frauen hat die Auswahl aus Peru mit 10:0 besiegt.",
+      "url": "https://www.deutschlandfunk.de/dfb-frauen-besiegen-peru-mit-10-102.html",
+      "publishedAt": "2026-12-05T00:06:58.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "Konferenz in Paris - Europäische Staaten weiten Sanktionen gegen russische Schattenflotte aus",
-      "excerpt": "Die europäischen Staaten wollen ihre Sanktionen gegen die russische Schattenflotte ausweiten.",
-      "url": "https://www.deutschlandfunk.de/europaeische-staaten-weiten-sanktionen-gegen-russische-schattenflotte-aus-100.html",
-      "publishedAt": "2026-12-04T17:22:11.000Z",
+      "title": "Fußball-Bundesliga - Bayern München besiegt Paderborn",
+      "excerpt": "Im Freitagsspiel der Fußball-Bundesliga hat Bayern München mit 1:0 gegen Paderborn gewonnen. Das Tor erzielte der Franzose Michael Olise in der 11. Minute.",
+      "url": "https://www.deutschlandfunk.de/bayern-muenchen-besiegt-paderborn-110.html",
+      "publishedAt": "2026-12-05T00:06:58.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "Russische Bedrohung - Österreich verlängert Wehrdienst auf neun Monate",
-      "excerpt": "In Österreich soll der Wehrdienst von sechs auf neun Monate verlängert werden.",
-      "url": "https://www.deutschlandfunk.de/oesterreich-verlaengert-wehrdienst-auf-neun-monate-100.html",
-      "publishedAt": "2026-12-04T17:22:11.000Z",
+      "title": "ESC-Legende - Komponist und Musikproduzent Ralph Siegel gestorben",
+      "excerpt": "Der Schlagerkomponist und Musikproduzent Ralph Siegel ist im Alter von 81 Jahren gestorben. Das teilte seine Familie mit.",
+      "url": "https://www.deutschlandfunk.de/komponist-und-musikproduzent-ralph-siegel-gestorben-106.html",
+      "publishedAt": "2026-12-05T00:06:58.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Kreml - Putin reist nicht zu G20-Gipfel nach Miami",
+      "excerpt": "Der russische Staatschef Putin wird nicht persönlich am G20-Gipfel in den USA teilnehmen.",
+      "url": "https://www.deutschlandfunk.de/putin-reist-nicht-zu-g20-gipfel-nach-miami-104.html",
+      "publishedAt": "2026-12-05T00:06:58.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "USA - Oberstes US-Gericht ermöglicht Hinrichtung von Fort-Hood-Attentäter",
+      "excerpt": "Das Oberste Gericht in den Vereinigten Staaten hat die Hinrichtung des Ford-Hood-Attentäters ermöglicht.",
+      "url": "https://www.deutschlandfunk.de/oberstes-us-gericht-ermoeglicht-hinrichtung-von-fort-hood-attentaeter-106.html",
+      "publishedAt": "2026-12-05T00:06:58.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "London - Kein verschärftes Klimaschutz-Regelwerk für Schifffahrt",
+      "excerpt": "Mehr als einhundert Staaten haben sich bei einer Konferenz nicht auf ein verschärftes Klimaschutz-Regelwerk für die internationale Schifffahrt einigen können.",
+      "url": "https://www.deutschlandfunk.de/kein-verschaerftes-klimaschutz-regelwerk-fuer-schifffahrt-104.html",
+      "publishedAt": "2026-12-05T00:06:58.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Davos - EZB-Chefin Lagarde übernimmt Spitze von Weltwirtschaftsforum",
+      "excerpt": "Die scheidende EZB-Präsidentin Lagarde soll den Vorsitz des Weltwirtschaftsforums in Davos übernehmen.",
+      "url": "https://www.deutschlandfunk.de/ezb-chefin-lagarde-uebernimmt-spitze-von-weltwirtschaftsforum-108.html",
+      "publishedAt": "2026-12-05T00:06:58.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
       "title": "Berlin - Bundestag verschärft Kontrollen an seinen Eingängen",
       "excerpt": "Der Bundestag verschärft seine Sicherheitsbestimmungen.",
-      "url": "https://www.deutschlandfunk.de/bundestag-verschaerft-kontrollen-an-seinen-eingaengen-102.html",
-      "publishedAt": "2026-12-04T17:22:11.000Z",
+      "url": "https://www.deutschlandfunk.de/bundestag-verschaerft-kontrollen-an-seinen-eingaengen-104.html",
+      "publishedAt": "2026-12-05T00:06:58.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Entwaffnung der Miliz - Ausschreitungen zwischen Hisbollah und Sicherheitskräften im Libanon",
+      "excerpt": "Angesichts der geplanten Entwaffnung der Hisbollah im Libanon ist es zu Ausschreitungen zwischen Milizanhängern und Sicherheitskräften gekommen.",
+      "url": "https://www.deutschlandfunk.de/ausschreitungen-zwischen-hisbollah-und-sicherheitskraeften-im-libanon-102.html",
+      "publishedAt": "2026-12-05T00:06:58.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Innere Sicherheit - Innenminister einigen sich auf Drohnenabwehrstrategie und unterstützten Hamburger Obdachlosen-Vorstoß",
+      "excerpt": "Die Innenminister von Bund und Ländern haben sich auf ihrer Herbstsitzung in Hamburg auf ein Vorgehen gegen Drohnenattacken geeinigt. Der gemeinsame Entwurf für eine Drohnenabwehrstrategie sieht die Beschaffung von Techn",
+      "url": "https://www.deutschlandfunk.de/innenminister-einigen-sich-auf-drohnenabwehrstrategie-und-unterstuetzten-hamburger-obdachlosen-vorst-102.html",
+      "publishedAt": "2026-12-05T00:06:58.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
       "title": "Wirtschaft - VW-Tarifstreit: IG Metall schlägt Fortsetzung im Januar vor",
       "excerpt": "Im Tarifstreit bei Volkswagen will die IG Metall die Verhandlungen nach dem Jahreswechsel fortsetzen.",
-      "url": "https://www.deutschlandfunk.de/vw-tarifstreit-ig-metall-schlaegt-fortsetzung-im-januar-vor-100.html",
-      "publishedAt": "2026-12-04T17:22:11.000Z",
+      "url": "https://www.deutschlandfunk.de/vw-tarifstreit-ig-metall-schlaegt-fortsetzung-im-januar-vor-106.html",
+      "publishedAt": "2026-12-05T00:06:58.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "Nahost - Machtkampf im Irak - Al-Sadr mobilisiert Zehntausende für Regierung",
-      "excerpt": "Im Irak haben sich zehntausende Anhänger des schiitischen Geistlichen und Politikers al-Sadr hinter die Regierung gestellt.",
-      "url": "https://www.deutschlandfunk.de/machtkampf-im-irak-al-sadr-mobilisiert-zehntausende-fuer-regierung-102.html",
-      "publishedAt": "2026-12-04T17:22:11.000Z",
+      "title": "OLG Düsseldorf - Verfahren um Brandanschlag von Solingen wird nicht wieder aufgenommen",
+      "excerpt": "Der rechtsradikal motivierte Brandanschlag im Jahr 1993 in Solingen wird vorerst juristisch nicht wieder aufgerollt.",
+      "url": "https://www.deutschlandfunk.de/verfahren-um-brandanschlag-von-solingen-wird-nicht-wieder-aufgenommen-104.html",
+      "publishedAt": "2026-12-05T00:06:58.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "Sachsen-Anhalt - Kandidatin Grimm-Benne: Will AfD-Ministerpräsident in Sachsen-Anhalt verhindern",
-      "excerpt": "Wenige Tage vor der Ministerpräsidentenwahl in Sachsen-Anhalt haben SPD und Grüne mit der sozialdemokratischen Arbeitsministerin Grimm-Benne eine eigene Kandidatin vorgestellt.",
-      "url": "https://www.deutschlandfunk.de/kandidatin-grimm-benne-will-afd-ministerpraesident-in-sachsen-anhalt-verhindern-100.html",
-      "publishedAt": "2026-12-04T17:22:11.000Z",
+      "title": "Reform - Was künftig in der Pflege gelten soll",
+      "excerpt": "Um die Pflegeversicherung finanziell abzusichern, soll ein Spargesetz für 2027 kommen. Darauf haben sich die Regierungsfraktionen in Berlin geeinigt. Die Details im Einzelnen:",
+      "url": "https://www.deutschlandfunk.de/was-kuenftig-in-der-pflege-gelten-soll-102.html",
+      "publishedAt": "2026-12-05T00:06:58.000Z",
       "category": "NACHRICHTEN"
     },
     {
-      "source": "DLF",
-      "title": "Fünf Tote in russischem Atomforschungsinstitut - Offenbar Sprengstoffexplosion bei der Produktion konventioneller Geschosse",
-      "excerpt": "Nach dem Zwischenfall in einem Atomforschungszentrum in Russland mit fünf Toten hat das Bundesumweltministerium zur Ruhe aufgerufen. Es gebe aktuell keine Indizien, dass Radioaktivität freigesetzt wurde. Nach russischen ",
-      "url": "https://www.deutschlandfunk.de/offenbar-sprengstoffexplosion-bei-der-produktion-konventioneller-geschosse-100.html",
-      "publishedAt": "2026-12-04T17:22:11.000Z",
-      "category": "NACHRICHTEN"
+      "source": "TAGESSCHAU.DE",
+      "title": "Zweifel an Russlands Informationen nach Vorfall in Atomforschungsanlage",
+      "excerpt": "Russland versichert: Der Vorfall im Atom-Institut Sarow stelle absolut keine Gefahr dar. Überprüfen lässt sich das alles nicht. Ein russischer Forscher und Aktivist hält Misstrauen für angebracht - in mehrfacher Hinsicht",
+      "url": "https://www.tagesschau.de/ausland/asien/russland-sarow-zwischenfall-100.html",
+      "publishedAt": "2026-12-04T23:04:32.000Z",
+      "category": "AUSLANDSPOLITIK"
     },
     {
-      "source": "DLF",
-      "title": "Schweiz - OSZE-Konferenz einigt sich nicht auf neuen Vorsitz",
-      "excerpt": "Bei der Konferenz der Organisation für Sicherheit und Zusammenarbeit in Europa - OSZE - im schweizerischen Lugano hat es keine Einigung über den künftigen Vorsitz gegeben.",
-      "url": "https://www.deutschlandfunk.de/osze-konferenz-einigt-sich-nicht-auf-neuen-vorsitz-100.html",
-      "publishedAt": "2026-12-04T17:22:11.000Z",
-      "category": "NACHRICHTEN"
+      "source": "TAGESSCHAU.DE",
+      "title": "USA: Supreme Court erlaubt Militärhinrichtung von Attentäter",
+      "excerpt": "Die Todesstrafe gegen den Ford-Hood-Attentäter Hasan darf vollstreckt werden. Der Supreme Court wies Hasans Bitte um Aufschub seiner Exekution ab. Nun soll er am Samstag von US-Soldaten erschossen werden.",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-hinrichtung-fort-hood-supreme-court-100.html",
+      "publishedAt": "2026-12-04T20:51:52.000Z",
+      "category": "AUSLANDSPOLITIK"
     },
     {
-      "source": "DLF",
-      "title": "Nordrhein-Westfalen - Sondersitzung im Landtag: Wüst verspricht Ford-Beschäftigten Unterstützung",
-      "excerpt": "Der nordrhein-westfälische Ministerpräsident Wüst hat den Kölner Beschäftigten des Automobilherstellers Ford Unterstützung zugesichert.",
-      "url": "https://www.deutschlandfunk.de/sondersitzung-im-landtag-wuest-verspricht-ford-beschaeftigten-unterstuetzung-102.html",
-      "publishedAt": "2026-12-04T17:22:11.000Z",
-      "category": "NACHRICHTEN"
+      "source": "TAGESSCHAU.DE",
+      "title": "USA: Trumps Ex-Sicherheitsberater Bolton muss 6 Monate in Haft",
+      "excerpt": "John Bolton war bis 2019 Sicherheitsberater von US-Präsident Trump, dann zerstritt er sich mit dem US-Präsidenten. Nun wurde der 78-Jährige zu sechs Monaten Haft verurteilt, weil er geheime Dokumente weitergegeben hatte.",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-sicherheitsberater-bolton-haft-100.html",
+      "publishedAt": "2026-12-04T19:52:44.000Z",
+      "category": "AUSLANDSPOLITIK"
     },
     {
-      "source": "DLF",
-      "title": "Nahost - Israelische Siedler nach Brandanschlag im Westjordanland festgenommen",
-      "excerpt": "Israelische Sicherheitskräfte haben einen Tag nach einem Brandanschlag im Westjordanland drei jüdische Siedler festgenommen.",
-      "url": "https://www.deutschlandfunk.de/israelische-siedler-nach-brandanschlag-im-westjordanland-festgenommen-102.html",
-      "publishedAt": "2026-12-04T17:22:11.000Z",
-      "category": "NACHRICHTEN"
+      "source": "TAZ.DE",
+      "title": "Letzte Innenministerkonferenz ohne AfD: „Es gilt das Prinzip ‚need to know‘“",
+      "excerpt": "Wird bald ein sachsen-anhaltischer AfD-Innenminister Zugriff auf Verfassungsschutz-Informationen erhalten? Bundesminister Dobrindt zeigt sich betont gelassen. mehr...",
+      "url": "https://taz.de/Letzte-Innenministerkonferenz-ohne-AfD/!6236386/",
+      "publishedAt": "2026-12-04T19:22:00.000Z",
+      "category": "POLITIK"
     },
     {
-      "source": "DLF",
-      "title": "Pazifik - El Niño verschärft Wasserkrise in Inselstaaten",
-      "excerpt": "In mehreren Pazifikstaaten verschärft sich die Wasserknappheit infolge des Wetterphänomens El Niño.",
-      "url": "https://www.deutschlandfunk.de/el-ni-o-verschaerft-wasserkrise-in-inselstaaten-102.html",
-      "publishedAt": "2026-12-04T17:22:11.000Z",
-      "category": "NACHRICHTEN"
+      "source": "TAZ.DE",
+      "title": "Zukunft von Klimakonferenzen: Der Mühe wert",
+      "excerpt": "Wozu sollten es noch Klimakonferenzen geben, wenn sie keine echte Einigung erzielen? Der Sinn liegt vor allem in den Begegnungen der Menschen. mehr...",
+      "url": "https://taz.de/Zukunft-von-Klimakonferenzen/!6235677/",
+      "publishedAt": "2026-12-04T19:21:00.000Z",
+      "category": "POLITIK"
     },
     {
-      "source": "DLF",
-      "title": "Sachsen-Anhalt - Bildungsstätte Anne Frank: Abgeordnete sollen die Wahl von AfD-Politiker Siegmund zum Ministerpräsidenten verhindern",
-      "excerpt": "Die Bildungsstätte Anne Frank hat an die Abgeordneten des Landtags in Sachsen-Anhalt appelliert, die Wahl des AfD-Politikers Siegmund zum Ministerpräsidenten zu verhindern.",
-      "url": "https://www.deutschlandfunk.de/bildungsstaette-anne-frank-abgeordnete-sollen-die-wahl-von-afd-politiker-siegmund-zum-ministerpraesi-100.html",
-      "publishedAt": "2026-12-04T17:22:11.000Z",
-      "category": "NACHRICHTEN"
+      "source": "TAZ.DE",
+      "title": "Grünen-Bundesparteitag in Berlin: Gestörte Orchestrierung",
+      "excerpt": "Querelen um die Satzungsreform überschatten den Auftakt des Parteitags der Grünen in Berlin. Dabei wollen sie einen neuen Politikstil pflegen. mehr...",
+      "url": "https://taz.de/Gruenen-Bundesparteitag-in-Berlin/!6236390/",
+      "publishedAt": "2026-12-04T19:19:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Nordmazedonien: Eine Stadt wird von den Kühen befreit",
+      "excerpt": "Kriva Planka hatte über Jahre ein tierisches Problem: Hunderte herrenlose Kühe streiften durch die nordmazedonische Stadt - zum Leidwesen der Einwohner. Jetzt werden sie in einer großen Aktion eingefangen. Von Oliver Soo",
+      "url": "https://www.tagesschau.de/ausland/nordmazedonien-kuehe-100.html",
+      "publishedAt": "2026-12-04T18:51:08.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "EZB-Chefin Christine Lagarde wechselt zu Weltwirtschaftsforum",
+      "excerpt": "Ende Oktober hat Christine Lagarde ihren vorzeitigen Rückzug von der Europäischen Zentralbank verkündet. Nun steht fest, dass die Französin zum Weltwirtschaftsforum in die Schweiz wechselt.",
+      "url": "https://www.tagesschau.de/ausland/europa/weltwirtschaftsforum-davos-lagarde-100.html",
+      "publishedAt": "2026-12-04T18:15:13.000Z",
+      "category": "AUSLANDSPOLITIK"
     },
     {
       "source": "SPIEGEL.DE",
-      "title": "News des Tages: Unfall in Atomfabrik, Ministerpräsidentenwahl in Sachsen-Anhalt, Grünen-Parteitag",
+      "title": "Maximilian Krah: AfD-Politiker wechselt von Sachsen nach Bayern",
+      "excerpt": "In Sachsen erfolgreich, sogar in der eigenen Partei umstritten. Maximilian Krah wechselt den AfD-Landesverband. Eine »Flucht« sei das allerdings nicht, sagte er.",
+      "url": "https://www.spiegel.de/politik/deutschland/maximilian-krah-afd-politiker-wechselt-von-sachsen-nach-bayern-a-8008e6ee-f2b5-4bde-b2e9-0d1a8fd2b30a#ref=rss",
+      "publishedAt": "2026-12-04T18:12:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Netflix-Serie „Stolz und Vorurteil“: Jane Austen rasant erzählt",
+      "excerpt": "Netflix hat Jane Austens „Stolz und Vorurteil“ neu verfilmt. Die Serie folgt dem Trend historischer Produktionen – und bietet etwas Eskapismus. mehr...",
+      "url": "https://taz.de/Netflix-Serie-Stolz-und-Vorurteil/!6235764/",
+      "publishedAt": "2026-12-04T17:44:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Psychedelika als Problemlöser: Auch Nazis nehmen LSD",
+      "excerpt": "Psychedelika sollen Menschen empathischer und liberaler machen. Könnten sie dann nicht auch gesellschaftliche Probleme und Weltkrisen lösen? mehr...",
+      "url": "https://taz.de/Koennte-LSD-gesellschaftliche-Probleme-und-Weltkrisen-loesen/!6231843/",
+      "publishedAt": "2026-12-04T17:43:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Buch über Aids: Nicht nur Freddy Mercury, Keith Haring und Michel Foucault",
+      "excerpt": "Axel Schock erzählt die Geschichte der Aids-Pandemie. Sie liest sich anfangs wie ein Thriller, zieht sich in der Mitte und wird am Ende von der Gegenwart eingeholt. mehr...",
+      "url": "https://taz.de/Buch-ueber-Aids/!6234619/",
+      "publishedAt": "2026-12-04T17:43:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Kampf gegen Masern: Wie man die Herde am Leben hält",
+      "excerpt": "Die USA sind nicht mehr „masernfrei“. Ganz im Gegenteil. Dale Weiser arbeitet dagegen Tag für Tag an – und gegen ihren eigenen Gesundheitsminister. mehr...",
+      "url": "https://taz.de/Kampf-gegen-Masern/!6234816/",
+      "publishedAt": "2026-12-04T17:42:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "SPIEGEL.DE",
+      "title": "Sachsen-Anhalt: Sozialministerin Grimm-Benne tritt gegen Ulrich Siegmund an",
+      "excerpt": "Die Sozialdemokratin Petra Grimm-Benne geht am Dienstag für das Amt der Ministerpräsidentin gegen den Rechtsextremisten Siegmund ins Rennen. Ihre Kandidatur zeigt: Die Zusammenarbeit der demokratischen Parteien ist gesch",
+      "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-sozialministerin-grimm-benne-tritt-gegen-afd-mann-siegmund-an-a-0235764e-68f1-4e65-ae9a-d25aae42e3e8#ref=rss",
+      "publishedAt": "2026-12-04T17:42:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Debatte um die Frührente: Der Streit überdeckt andere Gerechtigkeitsfragen",
+      "excerpt": "Union und SPD haben bei der Debatte um die Frührente einen Kompromiss gefunden. Doch der trifft genau die am härtesten, die am stärksten belastet sind. mehr...",
+      "url": "https://taz.de/Debatte-um-die-Fruehrente/!6231918/",
+      "publishedAt": "2026-12-04T17:41:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Ökonom über veränderte Rentenpläne: „Das ist völlig falsch“",
+      "excerpt": "Peter Bofinger saß auf Wunsch der SPD in der Regierungskommission zur Rente. Was Schwarz-Rot aus deren Vorschlägen machen will, lehnt der Ökonom ab. mehr...",
+      "url": "https://taz.de/Oekonom-ueber-veraenderte-Rentenplaene/!6234768/",
+      "publishedAt": "2026-12-04T17:41:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Regierungsbildung in Sachsen-Anhalt: Keiner will’s gewesen sein",
+      "excerpt": "Die demokratischen Parteien in Sachsen-Anhalt wollen den ersten AfD-Regierungschef seit 1945 noch irgendwie verhindern. Oder zumindest nicht schuld an ihm sein. mehr...",
+      "url": "https://taz.de/Regierungsbildung-in-Sachsen-Anhalt/!6231932/",
+      "publishedAt": "2026-12-04T17:40:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "„Junge Welt“-Redakteur droht Ausweisung: Der Journalist als Staatsfeind",
+      "excerpt": "Ein Journalist aus Mexiko könnte ausgewiesen werden, da er \"die Interessen der BRD\" gefährde. Sein Fall zeigt, wie es um die Pressefreiheit in Deutschland steht. mehr...",
+      "url": "https://taz.de/Junge-Welt-Redakteur-droht-Ausweisung/!6231838/",
+      "publishedAt": "2026-12-04T17:40:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "In Norwegen sorgt die Besetzung des Nobelpreiskommitees für Streit",
+      "excerpt": "Kommende Woche wird in Oslo der Friedensnobelpreis verliehen. Diesmal kam im Vorfeld Streit auf. Der Vorwurf: Das Nobelpreiskomitee sei politisch beeinflusst. Sogar US-Präsident Trump hat sich in die Debatte eingeschalte",
+      "url": "https://www.tagesschau.de/ausland/nobelpreis-norwegen-streit-100.html",
+      "publishedAt": "2026-12-04T17:30:13.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "SPIEGEL.DE",
+      "title": "News des Tages: Unfall Atomfabrik in Russland, Sachsen-Anhalt, Grünen-Parteitag",
       "excerpt": "Russland beschwichtigt nach einem tödlichen Zwischenfall im Atomzentrum. Petra Grimm-Benne will einen AfD-Ministerpräsidenten verhindern. Und: Den Grünen droht ein turbulenter Parteitag. Das ist die Lage am Freitagabend.",
       "url": "https://www.spiegel.de/politik/deutschland/news-des-tages-unfall-in-atomfabrik-ministerpraesidentenwahl-in-sachsen-anhalt-gruenen-parteitag-a-78321936-3d87-4264-9bf5-c48e35aed977#ref=rss",
       "publishedAt": "2026-12-04T16:49:00.000Z",
@@ -312,38 +464,6 @@
       "url": "https://taz.de/Einstufung-durch-WHO-Agentur/!6236142/",
       "publishedAt": "2026-12-04T16:38:00.000Z",
       "category": "POLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "General Breuer: \"Gefährlichste Phase in meinen 42 Jahren als Soldat\"",
-      "excerpt": "Die aktuellen massiven Angriffe Russlands auf die Ukraine seien hochgefährlich, sagt der künftige oberste europäische NATO-Militär, General Breuer. Die NATO müsse schneller werden - damit sie von den aktuellen Ereignisse",
-      "url": "https://www.tagesschau.de/ausland/europa/russland-eskalation-general-breuer-100.html",
-      "publishedAt": "2026-12-04T16:07:03.000Z",
-      "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "Sanktionen gegen Russische Schattenflotte sollen ausgeweitet werden",
-      "excerpt": "Russland macht mit maroden Tankern unter fremder Flagge Milliarden - und finanziert so den Ukraine-Krieg. Die EU und Großbritannien wollen nun mit neuen Sanktionen das \"Ökosystem der Schattenflotte\" treffen - darunter au",
-      "url": "https://www.tagesschau.de/ausland/europa/europaeische-sanktionen-gegen-russlands-schattenflotte-ausgeweitet-100.html",
-      "publishedAt": "2026-12-04T16:07:03.000Z",
-      "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "China schließt Golfplätze: Maßnahme zur Korruptionsbekämpfung?",
-      "excerpt": "Behörden in China haben angeordnet, mehrere Golfplätzen zu schließen. Sie gelten als konspirative Treffpunkte. Beobachter vermuten, dass ihre Schließung Teil einer Säuberungswelle in der kommunistischen Partei ist. Von C",
-      "url": "https://www.tagesschau.de/ausland/asien/china-golfplaetze-geschlossen-100.html",
-      "publishedAt": "2026-12-04T15:44:18.000Z",
-      "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "Jericho im Westjordanland: Wenn die Siedler kommen",
-      "excerpt": "Anfang November übernahmen israelische Siedler Häuser und Land am Rand von Jericho. Seitdem herrscht in der Stadt im Westjordanland die Unsicherheit - die dort lebenden Palästinenser berichten von massiven Schikanen. Von",
-      "url": "https://www.tagesschau.de/ausland/asien/siedler-westjordanland-jericho-100.html",
-      "publishedAt": "2026-12-04T15:42:33.000Z",
-      "category": "AUSLANDSPOLITIK"
     },
     {
       "source": "SPIEGEL.DE",
@@ -387,34 +507,10 @@
     },
     {
       "source": "TAZ.DE",
-      "title": "Handball-EM der Frauen: Gegen die Monokultur",
-      "excerpt": "Statt ein EM-Turnier wie üblich in Deutschland oder Dänemark auszutragen, versucht sich Europas Handballverband nun mit gleich fünf Gastgebern. mehr...",
-      "url": "https://taz.de/Handball-EM-der-Frauen/!6231833/",
-      "publishedAt": "2026-12-04T15:24:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "EU bezeichnet angebliches Gesprächsprotokoll als russische Propaganda",
-      "excerpt": "Bis 2029 Krieg in der Ukraine - darauf sollen sich einem angeblichen Geprächsprotokoll zufolge London und Paris verständigt haben. Beide Länder weisen es als Fälschung zurück, die EU warnt vor russischer Propaganda.",
-      "url": "https://www.tagesschau.de/ausland/europa/eu-telefonat-propaganda-100.html",
-      "publishedAt": "2026-12-04T15:18:40.000Z",
-      "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "TAZ.DE",
       "title": "Russland und die deutsche Aufrüstung: Schafe, Monster und Mäuse",
       "excerpt": "Bundespräsident Steinmeier wird seine frühere Russlandnähe immer wieder angelastet. Heute haben wir uns von Russland entfernt – und rüsten auf. mehr...",
       "url": "https://taz.de/Russland-und-die-deutsche-Aufruestung/!6235650/",
       "publishedAt": "2026-12-04T15:18:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Zauber-Weihnachtsmarkt in München: Harry Potter und die Schlange des Schreckens",
-      "excerpt": "Zehntausende Menschen wollen den weltweit ersten Harry-Potter-Weihnachtsmarkt in München sehen. Doch wieso eigentlich? Um sich vollscheißen zu lassen? mehr...",
-      "url": "https://taz.de/Zauber-Weihnachtsmarkt-in-Muenchen/!6235625/",
-      "publishedAt": "2026-12-04T15:17:00.000Z",
       "category": "POLITIK"
     },
     {
@@ -450,14 +546,6 @@
       "category": "POLITIK"
     },
     {
-      "source": "TAZ.DE",
-      "title": "„Das Hörrohr“ am Gorki Theater: Versandet in einer Traumwelt",
-      "excerpt": "Ulrike Ottinger bringt den surrealistischen Roman „Das Hörrohr“ im Berliner Gorki auf die Bühne. Es ist die erste Schauspielpremiere unter Intendantin Çağla Ilk. mehr...",
-      "url": "https://taz.de/Das-Hoerrohr-am-Gorki-Theater/!6236111/",
-      "publishedAt": "2026-12-04T14:43:00.000Z",
-      "category": "POLITIK"
-    },
-    {
       "source": "TAGESSCHAU.DE",
       "title": "Innenminister fassen Beschlüsse zu Drohnenabwehr und Schutzräumen",
       "excerpt": "Bund und Länder sollen künftig bei der Drohnenabwehr zusammenarbeiten. Das beschlossen die Innenminister auf ihrer Herbsttagung. Uneinig blieben sie hingegen beim Thema Böllerverbot.",
@@ -466,35 +554,11 @@
       "category": "INNENPOLITIK"
     },
     {
-      "source": "TAGESSCHAU.DE",
-      "title": "Spionage-Affäre um Nvidia-Chef:Trump geht auf Distanz zu Huang",
-      "excerpt": "Nvidia-Chef Huang hat in einer stundenlangen Anhörung des US-Senats erstmals eingeräumt, dass Nvidia-Chips nach China gelangt sind. Die Senatoren schonten ihn nicht mit ihren Fragen - und nun geht auch US-Präsident Trump",
-      "url": "https://www.tagesschau.de/ausland/amerika/trump-nvidia-huang-100.html",
-      "publishedAt": "2026-12-04T14:27:31.000Z",
-      "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Größter Binnenhafen Europas: Tariflohn nicht in Sicht",
-      "excerpt": "Der Duisburger Hafen gehört dem Land NRW und der Stadt. Faire Gehälter will der Hafenchef trotzdem nicht zahlen – und sorgt für Streit bei der SPD. mehr...",
-      "url": "https://taz.de/Groesster-Binnenhafen-Europas/!6233676/",
-      "publishedAt": "2026-12-04T14:15:00.000Z",
-      "category": "POLITIK"
-    },
-    {
       "source": "SPIEGEL.DE",
       "title": "Innenministerkonferenz: Streit über Umgang mit möglicher AfD-Regierung in Sachsen-Anhalt",
       "excerpt": "Russische Sabotage, Drohnen, Organisierte Kriminalität: Die Innenminister von Bund und Ländern haben sich auf gemeinsame Sicherheitsmaßnahmen verständigt. Bei zwei politischen Streitfragen blieb eine Einigung aus.",
       "url": "https://www.spiegel.de/politik/innere-sicherheit-innenminister-ringen-um-umgang-mit-moeglicher-afd-regierung-in-sachsen-anhalt-a-162794c4-a73a-4f58-aaf7-26650942e6a1#ref=rss",
       "publishedAt": "2026-12-04T14:04:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Täter-Opfer-Umkehr: Männer auf Bewährung, Mutter im Knast",
-      "excerpt": "Ysra H. soll mit daran beteiligt gewesen sein, sich am gewalttätigen Ex zu rächen. Dafür sitzt sie jetzt in Haft, ohne ihr 11 Monate altes Baby. mehr...",
-      "url": "https://taz.de/Taeter-Opfer-Umkehr/!6233347/",
-      "publishedAt": "2026-12-04T14:01:00.000Z",
       "category": "POLITIK"
     },
     {
@@ -506,35 +570,11 @@
       "category": "INNENPOLITIK"
     },
     {
-      "source": "TAZ.DE",
-      "title": "Koalitionsverhandlungen in Berlin: Rot-Grün-Rot schwört Berlin auf Sparkurs ein",
-      "excerpt": "Die Warnungen vor einer Haushaltsnotlage zeigen Wirkung: Im Schlussspurt der Koalitionsverhandlungen in Berlin dämpfen Linke, Grüne und SPD die Erwartungen. mehr...",
-      "url": "https://taz.de/Koalitionsverhandlungen-in-Berlin/!6235683/",
-      "publishedAt": "2026-12-04T13:49:00.000Z",
-      "category": "POLITIK"
-    },
-    {
       "source": "SPIEGEL.DE",
       "title": "Ulrich Siegmund: Petra Grimm-Benne will AfD-Regierungschef in Sachsen-Anhalt verhindern",
       "excerpt": "Mit Petra Grimm-Benne stellen SPD und Grüne eine weitere Gegenkandidatin zu AfD-Politiker Ulrich Siegmund auf. Die SPD-Politikerin selbst sagt: »Ich fühle mich da ganz persönlich verpflichtet.«",
       "url": "https://www.spiegel.de/politik/sachsen-anhalt-petra-grimm-benne-will-afd-regierungschef-ulrich-siegmund-verhindern-a-dc37de8c-15ad-44ef-a759-620e23f55c93#ref=rss",
       "publishedAt": "2026-12-04T13:30:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Bündnis von PP und Vox: Wie rechts wird die neue Regierung in Spanien?",
-      "excerpt": "Sánchez’ Mitte-links-Koalition ist abgewählt. Es folgt wohl ein Bündnis aus Konservativen und Ultrarechten. Was bedeutet das für Spanien und Europa? mehr...",
-      "url": "https://taz.de/Rechtes-Buendnis-von-PP-und-VOX/!6236141/",
-      "publishedAt": "2026-12-04T13:12:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Ultras im Visier der Polizei: Angriff auf die Fankultur",
-      "excerpt": "Der Polizeieinsatz gegen Ultras von Dynamo Dresden beunruhigt Fans. Der Vorwurf der Bildung einer kriminellen Vereinigung geht vielen zu weit. mehr...",
-      "url": "https://taz.de/Ultras-im-Visier-der-Polizei/!6231862/",
-      "publishedAt": "2026-12-04T12:55:00.000Z",
       "category": "POLITIK"
     },
     {
@@ -570,14 +610,6 @@
       "category": "INNENPOLITIK"
     },
     {
-      "source": "TAZ.DE",
-      "title": "Vor dem Bundesparteitag der Grünen: Sollten die Grünen sich auflösen?",
-      "excerpt": "Ob die Grünen nach links rücken oder im Zentrum bleiben, ist irrelevant. Wer keine unfreie Gesellschaft will, muss jetzt europäische Antworten finden. mehr...",
-      "url": "https://taz.de/Wieso-ich-finde-dass-die-Gruenen-sich-aufloesen-sollten/!6231844/",
-      "publishedAt": "2026-12-04T10:48:00.000Z",
-      "category": "POLITIK"
-    },
-    {
       "source": "TAGESSCHAU.DE",
       "title": "Sachsen-Anhalt: SPD und Grüne wollen Grimm-Benne als Ministerpräsidentin",
       "excerpt": "Kommende Woche entscheidet sich, wer Sachsen-Anhalt künftig regiert. Laut ARD-Hauptstadtstudio wollen SPD und Grüne Sozialministerin Grimm-Benne als Ministerpräsidentin. Beim BSW und Teilen der CDU stößt der Vorschlag au",
@@ -594,14 +626,6 @@
       "category": "INNENPOLITIK"
     },
     {
-      "source": "TAZ.DE",
-      "title": "„Außerplanmäßige Lage“: Fünf Tote bei Unfall in russischem Atom-Institut",
-      "excerpt": "In Sarow wird an Nukleartechnik und Atombomben geforscht. Bundesregierung: Schwerer Zwischenfall, aber „keine Gefahr für Bevölkerung in Deutschland“. mehr...",
-      "url": "https://taz.de/Ausserplanmaessige-Lage/!6236126/",
-      "publishedAt": "2026-12-04T10:22:00.000Z",
-      "category": "POLITIK"
-    },
-    {
       "source": "SPIEGEL.DE",
       "title": "Facharzt-Termine: Carsten Linnemann will Sieben-Tage-Garantie testen",
       "excerpt": "Auch Kanzler Merz hat eingeräumt: Die Vergabe von Facharztterminen muss gerechter werden. Gesundheitsminister Linnemann hat jetzt Verbesserungen angekündigt – zunächst in zwei bis drei Bundesländern.",
@@ -615,14 +639,6 @@
       "excerpt": "Können pflegende Angehörige auch künftig Geld für eine Vertretung bekommen, wenn sie eine Auszeit brauchen? Union und SPD haben lange gerungen, nun soll das Pflegegesetz beschlossen werden, die Einigung liegt dem SPIEGEL",
       "url": "https://www.spiegel.de/politik/deutschland/pflegereform-union-und-spd-einigen-sich-bei-gesetz-a-9a12f197-3377-423e-b510-7fbdb8ce2e93#ref=rss",
       "publishedAt": "2026-12-04T10:16:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "AfD in Sachsen-Anhalt: Wie Hans-Thomas Tillschneider die Religionsfreiheit bekämpft",
-      "excerpt": "Hans-Thomas Tillschneider gilt als Vordenker der AfD. In Sachsen-Anhalt kämpft er gegen die „Islamlobby“ und das „satanische Regenbogenimperium“. mehr...",
-      "url": "https://taz.de/AfD-in-Sachsen-Anhalt/!6232954/",
-      "publishedAt": "2026-12-04T08:05:00.000Z",
       "category": "POLITIK"
     },
     {
@@ -711,22 +727,6 @@
       "excerpt": "Die Bundesregierung ringt um ein härteres Vorgehen gegen Russlands Schattentanker. Schulkinder müssen Masernschutz nachweisen. Und: In Deutschland leben immer mehr Milliardäre. Das ist die Lage am Donnerstagabend.",
       "url": "https://www.spiegel.de/politik/deutschland/news-des-tages-bundespolizeichef-in-russland-nachweis-von-masernschutz-fuer-schulkinder-superreiche-in-deutschland-a-7933d6e1-8bfe-4daa-b9e6-d3eaffa92e46#ref=rss",
       "publishedAt": "2026-12-03T16:51:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "SPIEGEL.DE",
-      "title": "Sachsen-Anhalt: Was ein AfD-Zugriff auf den Verfassungsschutz bedeuten würde",
-      "excerpt": "Kommt die rechtsextreme und russlandnahe AfD in Sachsen-Anhalt an die Macht, dürfte sie Zugriff auf den Verfassungsschutz bekommen. Für den deutschen Sicherheitsapparat gilt das als »Worst Case«.",
-      "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-was-ein-afd-zugriff-auf-den-verfassungsschutz-bedeuten-wuerde-a-715a233e-cf8a-4fb2-8885-ee8e3a5a4dd0#ref=rss",
-      "publishedAt": "2026-12-03T16:19:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "SPIEGEL.DE",
-      "title": "Sachsen-Anhalt: SPD und Grüne schicken Arbeitsministerin Grimm-Benne ins Rennen",
-      "excerpt": "AfD-Politiker Ulrich Siegmund bekommt bei der Ministerpräsidentenwahl in Sachsen-Anhalt weitere Konkurrenz. SPD und Grüne haben sich nach SPIEGEL-Informationen auf einen gemeinsamen Vorschlag verständigt.",
-      "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-spd-und-gruene-wollen-am-freitag-kandidatur-fuer-ministerpraesidentenwahl-praesentieren-a-a6c56b65-8693-4c59-b8c7-30c5d280b886#ref=rss",
-      "publishedAt": "2026-12-03T16:01:00.000Z",
       "category": "POLITIK"
     },
     {
