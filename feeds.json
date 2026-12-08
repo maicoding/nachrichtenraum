@@ -1,323 +1,595 @@
 {
-  "updatedAt": "2026-12-08T03:11:15.117Z",
+  "updatedAt": "2026-12-08T14:26:24.513Z",
   "messages": [
     {
       "source": "BILD.DE",
-      "title": "Vor historischer Sitzung in Sachsen-Anhalt - Siegmund bringt Neuwahlen ins Spiel",
-      "excerpt": "Magdeburg/Berlin – Heute schaut ganz Deutschland nach Magdeburg: Fraktionschef Ulrich Siegmund (36) will sich im Landtag zum ersten ...",
+      "title": "Schon wieder Störer im Landtag - Zweiter Wahlgang muss unterbrochen werden",
+      "excerpt": "Um 12:00 Uhr sollte der zweite Wahlgang im Magdeburger Landtag beginnen, doch es gibt einen weiteren Störer, den der Landtagspräside...",
+      "url": "https://www.bild.de/politik/inland/schon-wieder-stoerer-im-landtag-zweiter-wahlgang-muss-unterbrochen-werden-6b17e67131270324766e4630",
+      "publishedAt": "2026-12-08T14:26:23.944Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Mit 44 Stimmen - Siegmund gewählt",
+      "excerpt": ".",
+      "url": "https://www.bild.de/politik/erster-wahlgang-in-sachsen-anhalt-siegmund-fehlt-eine-stimme-6b17c1e55f60270cb38228e6",
+      "publishedAt": "2026-12-08T14:26:23.944Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Kommentar von Marion Horn zu Magdeburg - Die Verlierer sitzen in Berlin",
+      "excerpt": "Deutschland hat jetzt einen AfD-Ministerpräsidenten. Ulrich Siegmund (36) regiert Sachsen-Anhalt. Und was meldet Berlin? Die Rentenr...",
+      "url": "https://www.bild.de/politik/meinung-kommentare-kolumnen/kommentar-zur-siegmund-wahl-die-verlierer-sitzen-in-berlin-6b17fec05967ff3b659aa235",
+      "publishedAt": "2026-12-08T14:26:23.943Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Bundesrats-Antrag eingebracht - Sieben Bundesländer wollen AfD-Verbot prüfen",
+      "excerpt": "Der Bundesrat soll ein mögliches Verbot der Rechtsaußen-Partei prüfen.",
+      "url": "https://www.bild.de/politik/inland/hamburg-bundesrat-soll-afd-verbot-und-parteifinanzierung-pruefen-6b17db9d31270324766e4447",
+      "publishedAt": "2026-12-08T14:26:23.943Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Chaos rund um die Siegmund-Wahl - Krawalle auf der Straße, drinnen fliegt der „Prinzen“-Sänger raus",
+      "excerpt": "Sachsen-Anhalt hat einen AfD-Ministerpräsidenten, doch Proteste prägen den Amtsantritt.",
+      "url": "https://www.bild.de/politik/inland/ulrich-siegmund-proteste-und-feueralarm-bei-vereidigung-6b17efafcdffd8080a375372",
+      "publishedAt": "2026-12-08T14:26:23.943Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Kanzler zur Siegmund-Wahl - Merz: Mit Siegmund „ist Demokratie nicht abgewählt“",
+      "excerpt": "Friedrich Merz reagiert auf die Wahl von AfD-Politiker Ulrich Siegmund.",
+      "url": "https://www.bild.de/politik/ministerpraesidentenwahl-in-sachsen-anhalt-gleich-erklaert-sich-der-kanzler-6b17fbc665acc5264b6b9163",
+      "publishedAt": "2026-12-08T14:26:23.943Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Merz Statement nach Siegmund-Wahl - „Tiefe Zäsur für unser Land“",
+      "excerpt": "AfD-Kandidat Ulrich Siegmund (36) wurde im zweiten Wahlgang mit 44 Stimmen zum Ministerpräsidenten von Sachsen-Anhalt gewählt. Bunde...",
+      "url": "https://www.bild.de/politik/inland/merz-statement-nach-siegmund-wahl-tiefe-zaesur-fuer-unser-land-6b1802255967ff3b659aa2d9",
+      "publishedAt": "2026-12-08T14:26:23.943Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "BILD kennt die Minister-Namen - CDU-Größe kommt ins Siegmund-Kabinett!",
+      "excerpt": "Für die Landesregierung des ersten AfD-Ministerpräsidenten werden Namen gehandelt.",
+      "url": "https://www.bild.de/politik/inland/afd-in-sachsen-anhalt-so-soll-das-kabinett-ulrich-siegmund-aussehen-6b17fac731270324766e496c",
+      "publishedAt": "2026-12-08T14:26:23.943Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Polizei setzt Pfefferspray ein - Ausschreitungen bei Demo in Magdeburg",
+      "excerpt": "Bei Protesten gegen AfD-Politiker Ulrich Siegmund kommt es zu Zusammenstößen.",
+      "url": "https://www.bild.de/news/magdeburg-ausschreitungen-nach-afd-wahl-polizei-setzt-pfefferspray-ein-6b17f74b30bdf775a197e53c",
+      "publishedAt": "2026-12-08T14:26:23.943Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Erster AfD-Ministerpräsident - Siegmund ist gewählt",
+      "excerpt": "Die AfD stellt erstmals den Regierungschef eines deutschen Bundeslandes.",
       "url": "https://www.bild.de/politik/inland/vor-historischer-sitzung-in-sachsen-anhalt-siegmund-bringt-neuwahlen-ins-spiel-6b16727c78b8fe1a6fcb2160",
-      "publishedAt": "2026-12-08T03:11:14.897Z",
+      "publishedAt": "2026-12-08T14:26:23.943Z",
       "category": "POLITIK"
     },
     {
       "source": "BILD.DE",
-      "title": "Zoff um Anti-AfD-Demo - CDU-Staatsministerin lässt Göring-Eckardt abblitzen",
-      "excerpt": "Die CDU reist nicht nach Magdeburg und setzt auf gute Politik statt auf Proteste.",
-      "url": "https://www.bild.de/politik/inland/zoff-um-anti-afd-demo-cdu-staatsministerin-laesst-goering-eckardt-abblitzen-6b1740bb9131fa5726bd0882",
-      "publishedAt": "2026-12-08T03:11:14.897Z",
+      "title": "Ulf Poschardt zur Ministerpräsidentenwahl - „Man erwartet von der AfD Horror und Albtraum“",
+      "excerpt": "Poschardt zu Gast bei der BILD-Liveberichterstattung zur Ministerpräsidentenwahl in Sachsen-Anhalt. Nach dem Sieg von Siegmund analy...",
+      "url": "https://www.bild.de/politik/inland/ulf-poschardt-zur-ministerpraesidentenwahl-man-erwartet-von-der-afd-horror-und-albtraum-6b17f7c331270324766e4918",
+      "publishedAt": "2026-12-08T14:26:23.943Z",
       "category": "POLITIK"
     },
     {
       "source": "BILD.DE",
-      "title": "Merz-Zeitplan gescheitert - Regierung verschiebt Rentenreform auf 2027",
-      "excerpt": "Gesetzentwurf liegt auf Eis, Kapitalrente soll im Januar 2028 starten.",
-      "url": "https://www.bild.de/politik/inland/merz-zeitplan-gescheitert-regierung-verschiebt-rentenreform-auf-2027-6b172d8d9131fa5726bd0840",
-      "publishedAt": "2026-12-08T03:11:14.897Z",
+      "title": "Tiede über den Feueralarm im Landtag - „Das ist Kindergarten“",
+      "excerpt": "BILD-Chefautor Politik spricht über den Feueralarm bei der Vereidigung des ersten AfD-Ministerpräsidenten.",
+      "url": "https://www.bild.de/politik/tiede-ueber-den-feueralarm-im-landtag-das-ist-kindergarten-6b17fa9d30bdf775a197e5c3",
+      "publishedAt": "2026-12-08T14:26:23.943Z",
       "category": "POLITIK"
     },
     {
       "source": "BILD.DE",
-      "title": "Historische Wahl in Sachsen-Anhalt - Das passiert, wenn...",
-      "excerpt": "Heute greift die AfD nach der Macht: Ulrich Siegmund (36) will Ministerpräsident werden.",
-      "url": "https://www.bild.de/politik/inland/historische-wahl-in-sachsen-anhalt-das-passiert-wenn-6b16760878b8fe1a6fcb21aa",
-      "publishedAt": "2026-12-08T03:11:14.897Z",
+      "title": "Mail von Martenstein - Lieber Boris Pistorius,",
+      "excerpt": "Martenstein fordert von der SPD eine andere Politik, damit die AfD nicht stärker wird.",
+      "url": "https://www.bild.de/politik/meinung-kommentare-kolumnen/mail-von-martenstein-lieber-boris-pistorius-6b16b859b7d040826c9233f1",
+      "publishedAt": "2026-12-08T14:26:23.943Z",
       "category": "POLITIK"
     },
     {
       "source": "BILD.DE",
-      "title": "Von BILD gekürt - Gewinner & Verlierer",
-      "excerpt": "Hier gibt es die aktuellen Gewinner und Verlierer des Tages.",
-      "url": "https://www.bild.de/gewinner-verlierer-5c374fa54ae86300019b6bd4",
-      "publishedAt": "2026-12-08T03:11:14.897Z",
+      "title": "Siegmund gewählt - Wer sind die Überläufer?",
+      "excerpt": "AfD-Kandidat Ulrich Siegmund schaffte es im 2. Anlauf mit 5 Stimmen anderer Fraktionen.",
+      "url": "https://www.bild.de/politik/inland/siegmund-scheitert-wer-sind-die-ueberlaeufer-6b17cef5cdffd8080a374ec5",
+      "publishedAt": "2026-12-08T14:26:23.943Z",
       "category": "POLITIK"
     },
     {
       "source": "BILD.DE",
-      "title": "Ministerpräsidentenwahl in Sachsen-Anhalt - Diese CDU-Frau soll Siegmund schlagen",
-      "excerpt": "In Sachsen-Anhalt sind die Augen auf die CDU-Kandidatin gerichtet.",
-      "url": "https://www.bild.de/politik/inland/tamara-zieschang-cdu-schickt-sie-gegen-afd-favoriten-ins-rennen-6b15c4f09c0057569438e73a",
-      "publishedAt": "2026-12-08T03:11:14.897Z",
+      "title": "Erster AfD-Ministerpräsident in Deutschland - Feueralarm bei Siegmunds Vereidigung",
+      "excerpt": "Mehr gleich bei BILD.",
+      "url": "https://www.bild.de/politik/erster-afd-ministerpraesident-in-deutschland-feueralarm-bei-siegmunds-vereidigung-6b17f1c865acc5264b6b8feb",
+      "publishedAt": "2026-12-08T14:26:23.943Z",
       "category": "POLITIK"
     },
     {
       "source": "BILD.DE",
-      "title": "Kommentar von NIkolaus Harbusch - Seid Staatsmänner, keine Staatsschauspieler!",
-      "excerpt": "SPD, Grüne und Linke rufen in Magdeburg zu Protesten auf.",
-      "url": "https://www.bild.de/politik/meinung-kommentare-kolumnen/magdeburg-krise-die-auseinandersetzung-gehoert-ins-parlament-6b16776778b8fe1a6fcb21d9",
-      "publishedAt": "2026-12-08T03:11:14.897Z",
+      "title": "Siegmund Ministerpräsident - AfD an der Macht!",
+      "excerpt": "Ulrich Siegmund ist neuer Ministerpräsident von Sachsen-Anhalt.",
+      "url": "https://www.bild.de/politik/inland/ulrich-siegmund-ist-deutschlands-erster-afd-ministerpraesident-portraet-6b17c5dd52c1d70cd415d3f4",
+      "publishedAt": "2026-12-08T14:26:23.943Z",
       "category": "POLITIK"
     },
     {
       "source": "BILD.DE",
-      "title": "„Nicht mehrheitsfähig“ - CDU räumt Schweitzers Renten-Vorschlag ab",
-      "excerpt": "Die Finanzierung der Reform ist ungeklärt und gefährdet den Koalitionskompromiss.",
-      "url": "https://www.bild.de/politik/inland/nicht-mehrheitsfaehig-spitze-der-cdu-rebelliert-gegen-rentenplaene-der-spd-6b16cc39b7d040826c9238ac",
-      "publishedAt": "2026-12-08T03:11:14.897Z",
+      "title": "Im zweiten Wahlgang - Ulrich Siegmund erhält 44 Stimmen",
+      "excerpt": "Ulrich Siegmund (36) ist im zweiten Wahlgang im Landtag von Sachsen-Anhalt gewählt worden. Mit 44 Stimmen.",
+      "url": "https://www.bild.de/politik/inland/im-zweiten-wahlgang-ulrich-siegmund-erhaelt-44-stimmen-6b17ecfd31270324766e4741",
+      "publishedAt": "2026-12-08T14:26:23.943Z",
       "category": "POLITIK"
     },
     {
       "source": "BILD.DE",
-      "title": "Zum ersten Mal im INSA-Politikerranking - Ulrich Siegmund gelingt Beliebtheits-Coup!",
-      "excerpt": "AfD-Politiker landet im INSA-Ranking auf Anhieb vor Friedrich Merz und Alice Weidel.",
-      "url": "https://www.bild.de/politik/inland/ulrich-siegmund-afd-neuling-ist-laut-insa-umfrage-beliebter-als-merz-und-weidel-6b16bb8fb7d040826c923531",
-      "publishedAt": "2026-12-08T03:11:14.897Z",
+      "title": "Knallharter Linnemann-Vorstoß - Wer auf eigene Faust zum Facharzt geht, soll zahlen",
+      "excerpt": "Geplante Überweisungspflicht: Gesetzlich Versicherte müssen zuerst den Hausarzt aufsuchen.",
+      "url": "https://www.bild.de/politik/inland/linnemann-plant-facharztbesuch-ohne-ueberweisung-auf-eigene-kosten-6b17cb787dc4abf2161df17c",
+      "publishedAt": "2026-12-08T14:26:23.943Z",
       "category": "POLITIK"
     },
     {
-      "source": "BILD.DE",
-      "title": "Kommentar von BILD-Politikchef - Die SPD demonstriert gegen ihr eigenes Versagen",
-      "excerpt": "Sollte Ulrich Siegmund Ministerpräsident werden, muss die AfD Probleme lösen.",
-      "url": "https://www.bild.de/politik/meinung-kommentare-kolumnen/kommentar-von-bild-politikchef-jan-w-schaefer-die-spd-demonstriert-gegen-ihr-eigenes-versagen-6b16dfb6b7d040826c923bac",
-      "publishedAt": "2026-12-08T03:11:14.897Z",
+      "source": "TAGESSCHAU.DE",
+      "title": "Steinmeier mahnt Siegmund zur Verfassungstreue",
+      "excerpt": "Bundespräsident Steinmeier hat den neuen AfD-Ministerpräsidenten zur Achtung des Grundgesetzes aufgefordert. Kanzler Merz sprach von einer \"tiefen Zäsur\". In Politik und Zivilgesellschaft überwiegen Sorge und Entsetzen.",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/reaktionen-wahl-siegmund-100.html",
+      "publishedAt": "2026-12-08T14:25:37.000Z",
+      "category": "INNENPOLITIK"
+    },
+    {
+      "source": "DLF",
+      "title": "Newsblog zur Ministerpräsidentenwahl in Sachsen-Anhalt - Bundeskanzler Merz: \"Unsere freiheitliche Demokratie ist stark\"",
+      "excerpt": "Bundespräsident Steinmeier fordert vom neuen Ministerpräsidenten Siegmund Verfassungstreue. Kanzler Merz versucht die Menschen angesichts der ersten Landesregierung unter AfD-Führung zu beruhigen. Und Siegmund selbst kün",
+      "url": "https://www.deutschlandfunk.de/bundeskanzler-merz-unsere-freiheitliche-demokratie-ist-stark-100.html",
+      "publishedAt": "2026-12-08T14:23:07.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Reaktionen auf Siegmund-Wahl - \"Historische Zäsur\"",
+      "excerpt": "Die Wahl des AfD-Politikers Ulrich Siegmund zum Ministerpräsidenten von Sachsen-Anhalt hat in Politik und Gesellschaft heftige Reaktionen ausgelöst. Die AfD sprach von einem \"historischen Tag\" für Sachsen-Anhalt und Deut",
+      "url": "https://www.deutschlandfunk.de/historische-zaesur-100.html",
+      "publishedAt": "2026-12-08T14:23:07.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Proteste - Rangeleien nach AfD-Wahl in Magdeburg, Polizei greift ein",
+      "excerpt": "In der Magdeburger Innenstadt haben während der Landtagssitzung über 2.000 Menschen weitgehend friedlich demonstriert. Nach der Wahl des AfD-Politikers Siegmund zum sachsen-anhaltischen Ministerpräsidenten kam es am Mitt",
+      "url": "https://www.deutschlandfunk.de/rangeleien-nach-afd-wahl-in-magdeburg-polizei-greift-ein-100.html",
+      "publishedAt": "2026-12-08T14:23:07.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Hintergrund - Was die AfD in Sachsen-Anhalt ändern will",
+      "excerpt": "Kostenlose Kitas, Führerscheinförderung, Abschiebungen: Die AfD hat große Vorhaben angekündigt. Welche Versprechen könnten gelingen, bei welchen wird es schwierig?",
+      "url": "https://www.deutschlandfunk.de/was-die-afd-in-sachsen-anhalt-aendern-will-100.html",
+      "publishedAt": "2026-12-08T14:23:07.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Frankreich - Präsident Macron kündigt acht neue Atomreaktoren an",
+      "excerpt": "In Frankreich hat Präsident Macron den Bau acht weiterer Atomreaktoren angekündigt.",
+      "url": "https://www.deutschlandfunk.de/praesident-macron-kuendigt-acht-neue-atomreaktoren-an-102.html",
+      "publishedAt": "2026-12-08T14:23:07.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Ermittlungsergebnisse - Rechtsradikaler Schüler im Sauerland plante, bei Anschlag auf Moschee mindestens 16 Menschen zu töten",
+      "excerpt": "Ein im Sommer festgenommener rechtsradikaler Schüler aus dem Sauerland wollte laut den bisherigen Ermittlungen bei einem Anschlag auf eine Moschee mindestens 16 Menschen töten.",
+      "url": "https://www.deutschlandfunk.de/rechtsradikaler-schueler-im-sauerland-plante-bei-anschlag-auf-moschee-mindestens-16-menschen-zu-toet-100.html",
+      "publishedAt": "2026-12-08T14:23:07.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Rechtsextremismus - Mehrere Bundesländer wollen Aussichten für AfD-Verbot prüfen",
+      "excerpt": "Mehrere Bundesländer wollen die Erfolgsaussichten eines AfD-Verbotsverfahrens prüfen. Hamburg will im Bundesrat beantragen, dass die Sicherheitsbehörden von Bund und Ländern ihre Informationen zusammentragen und prüfen, ",
+      "url": "https://www.deutschlandfunk.de/mehrere-bundeslaender-wollen-aussichten-fuer-afd-verbot-pruefen-102.html",
+      "publishedAt": "2026-12-08T14:23:07.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Sozialpolitik - SPD-Fraktionschef Miersch bestätigt: Rentenreform wird verschoben und kommt erst nächstes Jahr ins Kabinett",
+      "excerpt": "Die Koalition aus Union und SPD verschiebt den Kabinettsbeschluss zur Rentenreform ins nächste Jahr. SPD-Fraktionschef Miersch bestätigte entsprechende Medienberichte. Er sagte heute früh im ZDF, gerade von CDU-Abgeordne",
+      "url": "https://www.deutschlandfunk.de/spd-fraktionschef-miersch-bestaetigt-rentenreform-wird-verschoben-und-kommt-erst-naechstes-jahr-ins--100.html",
+      "publishedAt": "2026-12-08T14:23:07.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Berlin - Koalition steuert auf Einigung bei Reform der Ökostrom-Förderung zu - kleinere Änderungen am ursprünglichen Kompromiss",
+      "excerpt": "Nach langen Verhandlungen könnten die Reformen von Union und SPD bei der Förderung der erneuerbaren Energien doch noch in dieser Woche zur Abstimmung in den Bundestag kommen.",
+      "url": "https://www.deutschlandfunk.de/koalition-steuert-auf-einigung-bei-reform-der-oekostrom-foerderung-zu-kleinere-aenderungen-am-urspru-100.html",
+      "publishedAt": "2026-12-08T14:23:07.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Neuer EZB-Präsident - Volkswirt Heinemann begrüßt Berufung von Hernandez de Cos",
+      "excerpt": "Der Volkswirt Friedrich Heinemann vom Leibniz-Zentrum für Europäische Wirtschaftsforschung hat die Personalentscheidung für den Spanier Hernandez de Cos als neuen EZB-Präsidenten begrüßt. Hernandez de Cos sei Eigengewäch",
+      "url": "https://www.deutschlandfunk.de/volkswirt-heinemann-begruesst-berufung-von-hernandez-de-cos-100.html",
+      "publishedAt": "2026-12-08T14:23:07.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Verband VCI - Umsatz der deutschen Chemie- und Pharmaindustrie in diesem Jahr deutlich gesteigert",
+      "excerpt": "Die deutsche Chemie- und Pharmaindustrie hat im ablaufenden Jahr ihre Umsätze deutlich gesteigert.",
+      "url": "https://www.deutschlandfunk.de/umsatz-der-deutschen-chemie-und-pharmaindustrie-in-diesem-jahr-deutlich-gesteigert-102.html",
+      "publishedAt": "2026-12-08T14:23:07.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Unternehmen - Thyssenkrupp steigert Betriebsergebnis - Dividende soll gleich bleiben",
+      "excerpt": "Der ⁠Industriekonzern Thyssenkrupp hat im abgelaufenen Geschäftsjahr sein Betriebsergebnis um 26 Prozent auf 804 Millionen Euro gesteigert.",
+      "url": "https://www.deutschlandfunk.de/thyssenkrupp-steigert-betriebsergebnis-dividende-soll-gleich-bleiben-100.html",
+      "publishedAt": "2026-12-08T14:23:07.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Autobranche - Özdemir begrüßt Beschluss zu Audi-Werk in Neckarsulm",
+      "excerpt": "Der baden-württembergische Ministerpräsident Özdemir hat die Pläne des Autobauers Audi begrüßt, das Werk in Neckarsulm zu erhalten. Der Grünen-Politiker sagte, der Standort stehe für industrielle Stärke und hochqualifizi",
+      "url": "https://www.deutschlandfunk.de/oezdemir-begruesst-beschluss-zu-audi-werk-in-neckarsulm-100.html",
+      "publishedAt": "2026-12-08T14:23:07.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Feiertage am Wochenende - Zweithöchster Wert seit 1991 - viele Arbeitstage im Jahr 2027",
+      "excerpt": "Die Beschäftigten in Deutschland erwarten 2027 Jahr so viele Arbeitstage wie seit mehr als 20 Jahren nicht. Bundesweit müssen sie im Schnitt an 251,8 Tagen arbeiten und damit 1,3 mehr als im laufenden Jahr, wie das Stati",
+      "url": "https://www.deutschlandfunk.de/zweithoechster-wert-seit-1991-viele-arbeitstage-im-jahr-102.html",
+      "publishedAt": "2026-12-08T14:23:07.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Abu Dhabi - UNO-Wasserkonferenz: Entwicklungsministerin Alabali Radovan bringt Initiative für Wassersicherheit ein",
+      "excerpt": "Bundesentwicklungsministerin Alabali Radovan will auf der UNO-Wasserkonferenz in Abu Dhabi eine Initiative für weltweite Wassersicherheit einbringen.",
+      "url": "https://www.deutschlandfunk.de/uno-wasserkonferenz-entwicklungsministerin-alabali-radovan-bringt-initiative-fuer-wassersicherheit-e-100.html",
+      "publishedAt": "2026-12-08T14:23:07.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Erhöhungen geplant - New Yorker Bürgermeister präsentiert Steuerpläne für Wohlhabende",
+      "excerpt": "New Yorks Bürgermeister Mamdani hat seine Pläne für eine höhere Besteuerung wohlhabender Einwohnerinnen und Einwohner präsentiert. Er stellte ein umfangreiches Vorhaben vor, das er als Möglichkeit darstellte, mehrere Mil",
+      "url": "https://www.deutschlandfunk.de/new-yorker-buergermeister-praesentiert-steuerplaene-fuer-wohlhabende-100.html",
+      "publishedAt": "2026-12-08T14:23:07.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "China - Handelsüberschuss erreicht Rekordwert",
+      "excerpt": "Chinas Handelsüberschuss ist in den ersten ‌elf Monaten ⁠des Jahres auf ⁠einen Rekordwert von 1,16 Billionen Dollar gestiegen.",
+      "url": "https://www.deutschlandfunk.de/handelsueberschuss-erreicht-rekordwert-102.html",
+      "publishedAt": "2026-12-08T14:23:07.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Grenzregion - Afghanistan meldet drei Tote nach pakistanischem Luftangriff",
+      "excerpt": "Bei pakistanischen Luftangriffen in Afghanistan sind nach Angaben der Regierung ⁠in Kabul ⁠drei Sicherheitskräfte getötet worden.",
+      "url": "https://www.deutschlandfunk.de/afghanistan-meldet-drei-tote-nach-pakistanischem-luftangriff-102.html",
+      "publishedAt": "2026-12-08T14:23:07.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Gericht kippt Vorschrift: Steuerregelung zu Aktienverlusten verfassungswidrig",
+      "excerpt": "Wer mit Aktien Verluste macht, kann das steuerlich nur eingeschränkt verrechnen. Das Bundesverfassungsgericht verlangt in 12 Monaten eine Neuregelung. mehr...",
+      "url": "https://taz.de/Gericht-kippt-Steuerregel/!6237116/",
+      "publishedAt": "2026-12-08T14:07:00.000Z",
       "category": "POLITIK"
     },
     {
-      "source": "BILD.DE",
-      "title": "Ministerpräsidenten-Wahl in Sachsen-Anhalt - SPD und Grüne unterstützen CDU-Kandidatin",
-      "excerpt": "Petra Grimm-Benne zieht vor der Wahl in Sachsen-Anhalt ihre Kandidatur zurück.",
-      "url": "https://www.bild.de/politik/ministerpraesidenten-wahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-cdu-kandidatin-6b16edeab7d040826c923cb7",
-      "publishedAt": "2026-12-08T03:11:14.897Z",
+      "source": "TAZ.DE",
+      "title": "Kernkraft in Frankreich: Macron kündigt acht neue Atomreaktoren an",
+      "excerpt": "Atomkraftwerke liefern in Frankreich 68 Prozent des Stroms. Präsident Macron will ihre Bedeutung noch weiter ausbauen. mehr...",
+      "url": "https://taz.de/Kernkraft-in-Frankreich/!6237112/",
+      "publishedAt": "2026-12-08T14:04:00.000Z",
       "category": "POLITIK"
     },
     {
-      "source": "BILD.DE",
-      "title": "Ukraine wendet neue Taktik an - Mit dem Panzer-Igel gegen Putin",
-      "excerpt": "Die Ukraine durchbricht russische Stellungen mit neuer Panzer- und Drohnentaktik.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/ukraine-wendet-neue-taktik-an-mit-dem-panzer-igel-gegen-putin-6b16bb5685c5a949b450c2d5",
-      "publishedAt": "2026-12-08T03:11:14.897Z",
+      "source": "SPIEGEL.DE",
+      "title": "AfD in Sachsen-Anhalt: Grüne fordern bundesweites Demokratie-Notfallprogramm",
+      "excerpt": "Die Bundestagsfraktion der Grünen fordert von der Bundesregierung, die Menschen in Sachsen-Anhalt mit Geld und Gesetzen zu schützen. Zudem sollen Vorkehrungen für den Fall weiterer AfD-Regierungsbeteiligungen getroffen w",
+      "url": "https://www.spiegel.de/politik/deutschland/afd-in-sachsen-anhalt-gruene-fordern-bundesweites-demokratie-notfallprogramm-a-5e019a92-9e2d-4d6f-b13a-4d7e60a8793f#ref=rss",
+      "publishedAt": "2026-12-08T13:52:00.000Z",
       "category": "POLITIK"
     },
     {
-      "source": "BILD.DE",
-      "title": "Bericht über Geheimplan gegen Putin - BND plant Ukraine-Einsatz mit Bundeswehr-Soldaten",
-      "excerpt": "Deutsche Agenten könnten künftig Ziele in Russland für Kiew markieren.",
-      "url": "https://www.bild.de/politik/inland/geheimplan-gegen-putin-bnd-bereitet-ukraine-einsatz-vor-6b166e2878b8fe1a6fcb211c",
-      "publishedAt": "2026-12-08T03:11:14.897Z",
+      "source": "SPIEGEL.DE",
+      "title": "Sachsen-Anhalt: Vier Lehren aus der Wahl des Rechstextremisten Siegmund zum Ministerpräsidenten",
+      "excerpt": "Fünf Abgeordnete sind übergelaufen, womöglich aus der CDU-Fraktion: Aus eigener Kraft hat es AfD-Mann Siegmund nicht zum Ministerpräsidenten geschafft. Was daraus folgt.",
+      "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-vier-lehren-aus-der-wahl-des-rechstextremisten-siegmund-zum-ministerpraesidenten-a-3319bac5-2889-49d7-abe1-5a76a6327653#ref=rss",
+      "publishedAt": "2026-12-08T13:40:00.000Z",
       "category": "POLITIK"
     },
     {
-      "source": "BILD.DE",
-      "title": "Selenskyj rechnet ab - Putin ist „ein sehr schlechter Schauspieler“",
-      "excerpt": "Ukrainischer Präsident wirft Washington einseitigen Druck zugunsten Russlands vor.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/ukraine-selenskyj-rechnet-knallhart-mit-trump-ab-und-spottet-ueber-putin-6b169d8d85c5a949b450be8b",
-      "publishedAt": "2026-12-08T03:11:14.897Z",
+      "source": "TAZ.DE",
+      "title": "Vergewaltigungsvorwurf gegen Houellebecq: Sexueller Missbrauch auf Video",
+      "excerpt": "Gegen Schauspieler Gérard Depardieu und Autor Michel Houellebecq wird wegen des Vorwurfs gemeinsamer Vergewaltigung ermittelt. Houellebecqs Verlag sagt sein neues Buch ab. mehr...",
+      "url": "https://taz.de/Vergewaltigungsvorwurf-gegen-Houellebecq/!6237056/",
+      "publishedAt": "2026-12-08T13:37:00.000Z",
       "category": "POLITIK"
     },
     {
-      "source": "BILD.DE",
-      "title": "Routinearbeit endet mit Absturz - Rotor trifft Kabel – Heli kracht auf Landstraße",
-      "excerpt": "Drei Insassen überlebten den Hubschrauberabsturz in São Paulo leicht verletzt.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/sao-paulo-hubschrauberabsturz-nach-kollision-mit-stromleitungen-6b166fed5dd56e60f2c90789",
-      "publishedAt": "2026-12-08T03:11:14.897Z",
+      "source": "TAZ.DE",
+      "title": "Horrorkomödie „Bloody Tennis“ im Kino: Außer Aussicht auf Erfolg bleibt ihnen nicht viel",
+      "excerpt": "Regisseur Nikias Chryssos erzählt in der Horrorkomödie „Bloody Tennis“ von Konkurrenz im Sport. Realismus steht dabei nicht im Vordergrund, Allegorisches umso mehr. mehr...",
+      "url": "https://taz.de/Horrorkomoedie-Bloody-Tennis-im-Kino/!6236912/",
+      "publishedAt": "2026-12-08T13:30:00.000Z",
       "category": "POLITIK"
     },
     {
-      "source": "BILD.DE",
-      "title": "Ministerpräsidentenwahl in Sachsen-Anhalt - Wahlzettel werden während der Sitzung gedruckt",
-      "excerpt": "Zur Ministerpräsidentenwahl starten die Druckmaschinen erst nach Sitzungsbeginn.",
-      "url": "https://www.bild.de/politik/inland/ministerpraesidentenwahl-sachsen-anhalt-stimmzettel-aus-dem-keller-6b16ab8585c5a949b450c03e",
-      "publishedAt": "2026-12-08T03:11:14.897Z",
+      "source": "TAGESSCHAU.DE",
+      "title": "Zwei Jahre nach Assad-Sturz: Syrien richtet sich langsam wieder auf",
+      "excerpt": "Groß waren Jubel und Erleichterung, als das Assad-Regime in Syrien gestürzt wurde - verbunden mit viel Hoffnung auf eine bessere Zukunft. Zwei Jahre später zeigt sich: Der Wiederaufbau Syriens geht nur langsam voran. Von",
+      "url": "https://www.tagesschau.de/ausland/asien/syrien-zwei-jahre-nach-assad-100.html",
+      "publishedAt": "2026-12-08T13:26:32.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Fehlende Investitionen in die Zukunft: Land ohne Geld",
+      "excerpt": "Manchmal ist es die AfD, manchmal die Karte eines Bundesinstituts: In Brandenburg leiden innovative Projekte unter dem Rückzug von Geldgebern und Banken. mehr...",
+      "url": "https://taz.de/Fehlende-Investitionen-in-die-Zukunft/!6231953/",
+      "publishedAt": "2026-12-08T12:48:00.000Z",
       "category": "POLITIK"
     },
     {
-      "source": "BILD.DE",
-      "title": "Gerichtserfolg für Grüne - Wird das „Nein“ auf dem Stimmzettel zur Siegmund-Falle?",
-      "excerpt": "Der AfD-Politiker könnte im dritten Wahlgang mit 39 Stimmen gewinnen.",
-      "url": "https://www.bild.de/politik/inland/ministerpraesidentenwahl-kann-ein-nein-ulrich-siegmund-stoppen-6b16c92785c5a949b450c6db",
-      "publishedAt": "2026-12-08T03:11:14.897Z",
+      "source": "TAGESSCHAU.DE",
+      "title": "Steuerregelung bei Aktienverkäufen verfassungswidrig",
+      "excerpt": "Wer Aktien mit Verlust verkauft, kann diesen steuerlich nur eingeschränkt verrechnen. Das Bundesverfassungsgericht hält dies für grundgesetzwidrig und verlangt Nachbesserungen. Von Klaus Hempel.",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/aktiengewinne-versteuern-bundesverfassungsgericht-100.html",
+      "publishedAt": "2026-12-08T12:38:02.000Z",
+      "category": "WIRTSCHAFT & PREISE"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Ministerpräsident in Sachsen-Anhalt: Der Sündenfall",
+      "excerpt": "Sachsen-Anhalt hat seinen ersten AfD-Ministerpräsidenten. Fünf Abgeordnete anderer Fraktionen stimmten für die Scharfmacher mit radikaler Agenda. mehr...",
+      "url": "https://taz.de/Ministerpraesident-in-Sachsen-Anhalt/!6236957/",
+      "publishedAt": "2026-12-08T12:38:00.000Z",
       "category": "POLITIK"
     },
     {
-      "source": "BILD.DE",
-      "title": "Siegmunds Regierungsplan - Was die AfD sofort durchziehen kann",
-      "excerpt": "Siegmunds Wahlversprechen brauchen Mehrheiten und Milliarden im Landeshaushalt.",
-      "url": "https://www.bild.de/politik/inland/siegmunds-plaene-was-allein-geht-und-was-mehrheiten-braucht-6b16d0b9b7d040826c923985",
-      "publishedAt": "2026-12-08T03:11:14.897Z",
+      "source": "SPIEGEL.DE",
+      "title": "AfD: Mehrere Bundesländer wollen Arbeitsgruppe zu Umgang mit Rechtsextremen einsetzen",
+      "excerpt": "Man mache jetzt »Nägel mit Köpfen«: Mehrere Bundesländer wollen eine Bund-Länder-Arbeitsgruppe zum Umgang mit der AfD einsetzen. Auf dem Prüfstand steht dabei auch ein mögliches Verbot der Partei.",
+      "url": "https://www.spiegel.de/politik/deutschland/afd-mehrere-bundeslaender-wollen-arbeitsgruppe-zu-umgang-mit-rechtsextremen-einsetzen-a-3696cf6a-2e25-4931-b6a9-5f11d3fe8f6e#ref=rss",
+      "publishedAt": "2026-12-08T12:30:00.000Z",
       "category": "POLITIK"
     },
     {
-      "source": "DLF",
-      "title": "Ministerpräsidentenwahl in Sachsen-Anhalt - SPD und Grüne unterstützen CDU-Kandidatin Zieschang - AfD-Politiker Siegmund braucht drei Stimmen aus anderen Fraktionen",
-      "excerpt": "Der Landtag in Sachsen-Anhalt kommt heute zur Wahl eines Ministerpräsidenten zusammen. Gegen AfD-Kandidat Siegmund treten Landesinnenministerin Zieschang, CDU, und Linken-Fraktionschefin von Angern an. Zieschang wird auc",
-      "url": "https://www.deutschlandfunk.de/spd-und-gruene-unterstuetzen-cdu-kandidatin-zieschang-afd-politiker-siegmund-braucht-drei-stimmen-au-100.html",
-      "publishedAt": "2026-12-08T03:00:33.000Z",
-      "category": "NACHRICHTEN"
+      "source": "SPIEGEL.DE",
+      "title": "AfD in Sachsen-Anhalt: Ulrich Siegmund und das Ende eines deutschen Versprechens",
+      "excerpt": "»Nie wieder« war das Gründungsversprechen der Bundesrepublik. Die Wahl des Rechtsextremen Ulrich Siegmund zum Ministerpräsidenten zeigt, dass sich die Welt darauf nicht mehr verlassen kann.",
+      "url": "https://www.spiegel.de/politik/deutschland/afd-in-sachsen-anhalt-ulrich-siegmund-und-das-ende-eines-deutschen-versprechens-a-429625ed-eae2-48f8-8529-cfacdda30027#ref=rss",
+      "publishedAt": "2026-12-08T12:09:00.000Z",
+      "category": "POLITIK"
     },
     {
-      "source": "DLF",
-      "title": "Gemeinsames Video - Miersch und Frei zu Sachsen-Anhalt: \"Es gibt die Möglichkeit, einen AfD-Ministerpräsidenten zu verhindern\"",
-      "excerpt": "Die Fraktionschefs von Union und SPD im Bundestag, Frei und Miersch, haben vor einer Wahl des AfD-Politikers Siegmund zum Ministerpräsidenten von Sachsen-Anhalt gewarnt.",
-      "url": "https://www.deutschlandfunk.de/miersch-und-frei-zu-sachsen-anhalt-es-gibt-die-moeglichkeit-einen-afd-ministerpraesidenten-zu-verhin-100.html",
-      "publishedAt": "2026-12-08T03:00:33.000Z",
-      "category": "NACHRICHTEN"
+      "source": "TAZ.DE",
+      "title": "Integrationsbarometer: Arbeit verbindet, Schule trennt",
+      "excerpt": "Integration wird weiterhin überwiegend positiv gesehen. Doch das Klima hat sich eingetrübt, vor allem in den Schulen. mehr...",
+      "url": "https://taz.de/Integrationsbarometer/!6236990/",
+      "publishedAt": "2026-12-08T11:40:00.000Z",
+      "category": "POLITIK"
     },
     {
-      "source": "DLF",
-      "title": "Magdeburg - So läuft die Ministerpräsidentenwahl in Sachsen-Anhalt ab",
-      "excerpt": "Der AfD-Politiker Siegmund will der deutschlandweit erste Ministerpräsident seiner Partei werden. Ob er bereits im ersten oder zweiten Wahlgang die nötige absolute Mehrheit erhält, ist fraglich. Ein Überblick über die Au",
-      "url": "https://www.deutschlandfunk.de/so-laeuft-die-ministerpraesidentenwahl-in-sachsen-anhalt-ab-104.html",
-      "publishedAt": "2026-12-08T03:00:33.000Z",
-      "category": "NACHRICHTEN"
+      "source": "TAZ.DE",
+      "title": "Debatte über Kolonial-Gedenken: Erinnerung braucht keine Hauptstadt",
+      "excerpt": "Kulturstaatsminister Weimer hat Pläne, wie des Kolonialismus zu gedenken ist. Am Feintuning dürfen dann Kuratoren aus einst annektierten Ländern mitwirken. mehr...",
+      "url": "https://taz.de/Debatte-ueber-Kolonial-Gedenken/!6234738/",
+      "publishedAt": "2026-12-08T11:28:00.000Z",
+      "category": "POLITIK"
     },
     {
-      "source": "DLF",
-      "title": "Übereinstimmende Medienberichte - Rentenreform wird verschoben und kommt erst nächstes Jahr ins Kabinett",
-      "excerpt": "Die Koalition aus Union und SPD verschiebt den Kabinettsbeschluss zur Rentenreform nach übereinstimmenden Berichten ins nächste Jahr.",
-      "url": "https://www.deutschlandfunk.de/rentenreform-wird-verschoben-und-kommt-erst-naechstes-jahr-ins-kabinett-100.html",
-      "publishedAt": "2026-12-08T03:00:33.000Z",
-      "category": "NACHRICHTEN"
+      "source": "TAZ.DE",
+      "title": "Schiffe mit Atomantrieb: Eine Seefahrt, die ist schmutzig",
+      "excerpt": "Die maritime Wirtschaft hat ein massives CO₂-Problem. Dadurch sind plötzlich auch Containerschiffe mit Atomantrieb ein Thema. Chance oder Scheindebatte? mehr...",
+      "url": "https://taz.de/Schiffe-mit-Atomantrieb/!6231885/",
+      "publishedAt": "2026-12-08T11:24:00.000Z",
+      "category": "POLITIK"
     },
     {
-      "source": "DLF",
-      "title": "Berlin - Merz entzündet viertes Chanukka-Licht am Brandenburger Tor",
-      "excerpt": "Bundeskanzler Merz hat anlässlich des jüdischen Lichterfestes die vierte Kerze am Chanukka-Leuchter am Brandenburger Tor in Berlin entzündet.",
-      "url": "https://www.deutschlandfunk.de/merz-entzuendet-viertes-chanukka-licht-am-brandenburger-tor-102.html",
-      "publishedAt": "2026-12-08T03:00:33.000Z",
-      "category": "NACHRICHTEN"
+      "source": "TAZ.DE",
+      "title": "Regierungsbildung in Israel: Das einzig Richtige",
+      "excerpt": "Oppositionsführer Gadi Eisenkot will in Israel eine Minderheitsregierung bilden. Letztlich bleibt ihm gar nichts anderes übrig. mehr...",
+      "url": "https://taz.de/Regierungsbildung-in-Israel/!6236968/",
+      "publishedAt": "2026-12-08T11:03:00.000Z",
+      "category": "POLITIK"
     },
     {
-      "source": "DLF",
-      "title": "Frankreich - Premierminister Lecornu stellt mehr Studienplätze in Aussicht",
-      "excerpt": "Der französische Premierminister Lecornu hat vor dem Hintergrund der Proteste von Schülern und Studenten weitere Reformen im Bildungswesen angekündigt.",
-      "url": "https://www.deutschlandfunk.de/premierminister-lecornu-stellt-mehr-studienplaetze-in-aussicht-102.html",
-      "publishedAt": "2026-12-08T03:00:33.000Z",
-      "category": "NACHRICHTEN"
+      "source": "TAGESSCHAU.DE",
+      "title": "Keine absolute Mehrheit im ersten Wahlgang für AfD-Kandidat Siegmund",
+      "excerpt": "Bei der Ministerpräsidentenwahl in Sachsen-Anhalt hat es im ersten Wahlgang noch keine Entscheidung gegeben. AfD-Kandidat Siegmund erhielt 41 Stimmen - zwei mehr, als die AfD Abgeordnete stellt.",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-erster-wahlgang-100.html",
+      "publishedAt": "2026-12-08T10:54:04.000Z",
+      "category": "INNENPOLITIK"
     },
     {
-      "source": "DLF",
-      "title": "Mitteilung der Regierung - Großbritannien verbietet soziale Medien ab Mai 2027 für Jugendliche unter 16",
-      "excerpt": "In Großbritannien soll im Mai 2027 ein Verbot der meisten sozialen Medien für Jugendliche unter 16 Jahren in Kraft treten.",
-      "url": "https://www.deutschlandfunk.de/grossbritannien-verbietet-soziale-medien-ab-mai-2027-fuer-jugendliche-unter-106.html",
-      "publishedAt": "2026-12-08T03:00:33.000Z",
-      "category": "NACHRICHTEN"
+      "source": "SPIEGEL.DE",
+      "title": "Rente: Thorsten Frei rechtfertigt Verschiebung des Rentenpakets auf 2027",
+      "excerpt": "Anders als von Kanzler Merz angekündigt, kommt die Rentenreform nicht mehr vor Weihnachten. SPD und Union wollen mehr Zeit. Unionsfraktionschef Frei gibt zu: »Wir waren schon mal näher am Ziel.«",
+      "url": "https://www.spiegel.de/politik/deutschland/rente-thorsten-frei-rechtfertigt-verschiebung-des-rentenpakets-auf-2027-a-0e0a187c-a477-4107-b594-281f56f36e0c#ref=rss",
+      "publishedAt": "2026-12-08T10:44:00.000Z",
+      "category": "POLITIK"
     },
     {
-      "source": "DLF",
-      "title": "Energiepolitik - Wirtschaftsministerin Reiche bekräftigt ihre Forderung nach Kürzungen bei der Ökostromforderung",
-      "excerpt": "Bundeswirtschaftsministerin Reiche hat trotz der Einigung zwischen Union und SPD bei der Ökostromförderung erneut Kürzungen gefordert.",
-      "url": "https://www.deutschlandfunk.de/wirtschaftsministerin-reiche-bekraeftigt-ihre-forderung-nach-kuerzungen-bei-der-oekostromforderung-106.html",
-      "publishedAt": "2026-12-08T03:00:33.000Z",
-      "category": "NACHRICHTEN"
+      "source": "TAZ.DE",
+      "title": "Kriegs-Theater in Schwerin: Unverschorfte Wunden",
+      "excerpt": "Ein böser, bitterer, trauriger und warmherziger Abend über den Krieg als universale Erfahrung: „Lichter in der Nacht“ am Theater Schwerin. mehr...",
+      "url": "https://taz.de/Kriegs-Theater-in-Schwerin/!6232091/",
+      "publishedAt": "2026-12-08T10:40:00.000Z",
+      "category": "POLITIK"
     },
     {
-      "source": "DLF",
-      "title": "US-Raumfahrtbehörde - Aufnahmen des Carinanebels: NASA veröffentlicht erste Bilder von neuem Weltraumteleskop \"Nancy Grace Roman\"",
-      "excerpt": "Die US-Raumfahrtbehörde NASA hat drei Monate nach dem Start des Weltraumteleskops \"Nancy Grace Roman\" erste Aufnahmen veröffentlicht.",
-      "url": "https://www.deutschlandfunk.de/aufnahmen-des-carinanebels-nasa-veroeffentlicht-erste-bilder-von-neuem-weltraumteleskop-nancy-grace--102.html",
-      "publishedAt": "2026-12-08T03:00:33.000Z",
-      "category": "NACHRICHTEN"
+      "source": "TAGESSCHAU.DE",
+      "title": "Schwarz-rote Koalition kippt Zeitplan für Rentenpaket",
+      "excerpt": "Bis Weihnachten sollte das Rentenpaket vom Kabinett auf den Weg gebracht werden - so der Plan von Kanzler Merz. Doch das Ganze verschiebt sich. Eine Einigung gibt es aber: Die Kapitalrente soll ab 2028 kommen.",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html",
+      "publishedAt": "2026-12-08T10:31:47.000Z",
+      "category": "INNENPOLITIK"
     },
     {
-      "source": "DLF",
-      "title": "Krieg - Großbritannien liefert weitere Marschflugkörper mit großer Reichweite an die Ukraine",
-      "excerpt": "Großbritannien will weitere Marschflugkörper mit großer Reichweite an die Ukraine liefern.",
-      "url": "https://www.deutschlandfunk.de/grossbritannien-liefert-weitere-marschflugkoerper-mit-grosser-reichweite-an-die-ukraine-108.html",
-      "publishedAt": "2026-12-08T03:00:33.000Z",
-      "category": "NACHRICHTEN"
+      "source": "TAGESSCHAU.DE",
+      "title": "Ein Jahr Regierung Babis: Der rechtspopulistische Umbau Tschechiens",
+      "excerpt": "Ukraine-Hilfen gestrichen, Medien und Kulturschaffende unter Druck gesetzt: Seit knapp einem Jahr regiert in Tschechien wieder der Rechtspopulist Babis. Kritiker werfen seiner Koalition vor, ein illiberales System aufzub",
+      "url": "https://www.tagesschau.de/ausland/europa/tschechien-regierung-babis-100.html",
+      "publishedAt": "2026-12-08T10:18:52.000Z",
+      "category": "AUSLANDSPOLITIK"
     },
     {
-      "source": "DLF",
-      "title": "UNO-Wasserkonferenz in Abu Dhabi - Deutschland startet Initiative für mehr Wassersicherheit",
-      "excerpt": "Anlässlich der heute beginnenden UNO-Wasserkonferenz in Abu Dhabi stellt Deutschland eine internationale Sicherheitsinitiative vor.",
-      "url": "https://www.deutschlandfunk.de/deutschland-startet-initiative-fuer-mehr-wassersicherheit-102.html",
-      "publishedAt": "2026-12-08T03:00:33.000Z",
-      "category": "NACHRICHTEN"
+      "source": "TAZ.DE",
+      "title": "US-Kongress im Haushaltskrach: Trump droht mit Truppenabzug aus Europa",
+      "excerpt": "Im Streit um den US-Haushalt droht wieder ein Shutdown. Trump stellt die Unterstützung für die Ukraine infrage, die Demokraten wollen den Irankrieg stoppen. mehr...",
+      "url": "https://taz.de/Trump-droht-mit-Truppenabzug-aus-Europa/!6236942/",
+      "publishedAt": "2026-12-08T10:15:00.000Z",
+      "category": "POLITIK"
     },
     {
-      "source": "DLF",
-      "title": "Niedersachsen - AfD-Politiker Moriße scheitert mit Einspruch gegen Ausschluss von Oberbürgermeisterwahl in Wilhelmshaven",
-      "excerpt": "Der niedersächsische AfD-Politiker Moriße ist mit seinem Einspruch gegen den Ausschluss von der Oberbürgermeisterwahl in Wilhelmshaven gescheitert.",
-      "url": "https://www.deutschlandfunk.de/afd-politiker-morisse-scheitert-mit-einspruch-gegen-ausschluss-von-oberbuergermeisterwahl-in-wilhelm-104.html",
-      "publishedAt": "2026-12-08T03:00:33.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Justiz - BGH bestätigt Urteil in Berliner Stasi-Mordprozess",
-      "excerpt": "Die erstmalige Verurteilung eines früheren Offiziers der DDR-Staatssicherheit wegen Mordes ist rechtskräftig.",
-      "url": "https://www.deutschlandfunk.de/bgh-bestaetigt-urteil-in-berliner-stasi-mordprozess-108.html",
-      "publishedAt": "2026-12-08T03:00:33.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Finanzen - Designierter EZB-Chef Hernández de Cos will Preis- und Finanzstabilität bewahren",
-      "excerpt": "Der designierte Präsident der Europäischen Zentralbank, Hernández de Cos, will sich gegen die Inflation und für die Stabilität des Bankensystems einsetzen.",
-      "url": "https://www.deutschlandfunk.de/designierter-ezb-chef-hern-ndez-de-cos-will-preis-und-finanzstabilitaet-bewahren-108.html",
-      "publishedAt": "2026-12-08T03:00:33.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Altersvorsorge - CDU-Generalsekretärin: Rentenkompromiss so nicht mehrheitsfähig",
-      "excerpt": "​CDU-Generalsekretärin Hoppermann hat Änderungen am Koalitions-Kompromiss zur Rentenreform gefordert. Der bisherige Entwurf bleibe hinter den Verabredungen zurück ⁠und ⁠sei ⁠so nicht mehrheitsfähig, sagte Hoppermann.",
-      "url": "https://www.deutschlandfunk.de/cdu-generalsekretaerin-rentenkompromiss-so-nicht-mehrheitsfaehig-106.html",
-      "publishedAt": "2026-12-08T03:00:33.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Autobranche - Audi-Werk in Neckarsulm soll bleiben, auch Beschluss für geplanten US-Standort",
-      "excerpt": "Das Audi-Werk in Neckarsulm soll auch nach dem Jahr 2031 bestehen bleiben.",
-      "url": "https://www.deutschlandfunk.de/audi-werk-in-neckarsulm-soll-bleiben-auch-beschluss-fuer-geplanten-us-standort-106.html",
-      "publishedAt": "2026-12-08T03:00:33.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Sudan - HRW-Bericht: Emirate bildeten Söldner für Krieg aus",
-      "excerpt": "Die Vereinigten Arabischen Emirate sollen durch die Ausbildung von Drohnen-Piloten aktiv in den Krieg im Sudan eingegriffen haben.",
-      "url": "https://www.deutschlandfunk.de/hrw-bericht-emirate-bildeten-soeldner-fuer-krieg-aus-104.html",
-      "publishedAt": "2026-12-08T03:00:33.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Myanmar - UNO-Menschenrechtskommisar Türk: Attacken auf Rohingya gehen nach Völkermord-Urteil weiter",
-      "excerpt": "In Myanmar gibt es nach UNO-Angaben nach dem Völkermord-Urteil des Internationalen Gerichtshofs weiterhin Attacken gegen die Minderheit der Rohingya.",
-      "url": "https://www.deutschlandfunk.de/uno-menschenrechtskommisar-tuerk-attacken-auf-rohingya-gehen-nach-voelkermord-urteil-weiter-108.html",
-      "publishedAt": "2026-12-08T03:00:33.000Z",
-      "category": "NACHRICHTEN"
+      "source": "TAZ.DE",
+      "title": "Kinderkuren in der DDR: Traumatische Kindheitserinnerung",
+      "excerpt": "Der Deutschlandfunk-Podcast „The Kids Are Alright“ beschäftigt sich mit den unbeleuchteten DDR-Kinderkuren, spricht mit Betroffenen und Ex­per­t:in­nen. mehr...",
+      "url": "https://taz.de/Kinderkuren-in-der-DDR/!6231906/",
+      "publishedAt": "2026-12-08T10:04:00.000Z",
+      "category": "POLITIK"
     },
     {
       "source": "TAGESSCHAU.DE",
       "title": "So läuft die Ministerpräsidentenwahl in Sachsen-Anhalt ab",
-      "excerpt": "Heute wird im Landtag von Sachsen-Anhalt ein neuer Ministerpräsident gewählt. Wie läuft die Wahl ab? Welche Mehrheiten sind erforderlich? Und was passiert, falls kein Kandidat gewählt wird? Von Kolja Schwartz und Frank B",
+      "excerpt": "Der Landtag von Sachsen-Anhalt ist zur Ministerpräsidentenwahl zusammengekommen. Wie läuft die Wahl ab? Welche Mehrheiten sind erforderlich? Und was passiert, falls kein Kandidat gewählt wird? Von Kolja Schwartz und Fran",
       "url": "https://www.tagesschau.de/inland/innenpolitik/minsterpraesident-sachsen-anhalt-wahl-100.html",
-      "publishedAt": "2026-12-08T03:00:21.000Z",
+      "publishedAt": "2026-12-08T08:24:07.000Z",
       "category": "INNENPOLITIK"
     },
     {
       "source": "TAGESSCHAU.DE",
-      "title": "Medienberichte: Rentenpaket offenbar verschoben",
-      "excerpt": "Anders als von Kanzler Merz gewünscht, soll der Beschluss zur Reform erst im kommenden Jahr vom Kabinett abgesegnet werden. Regierungskreise haben entsprechende Medienberichte dazu bestätigt.",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html",
-      "publishedAt": "2026-12-08T02:47:30.000Z",
-      "category": "INNENPOLITIK"
+      "title": "Großbritannien plant Social-Verbot für unter 16-Jährige ab Mai",
+      "excerpt": "Pläne gibt es schon länger, nun will die britische Regierung ein Gesetz für ein Social-Media-Verbot für unter 16-Jährige einbringen. Es soll ab Mai 2027 gelten - mit Ausnahmen.",
+      "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-social-media-verbot-100.html",
+      "publishedAt": "2026-12-08T08:06:21.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Wadephul in China - Putin, Handel und viel Schnee",
+      "excerpt": "Kurzbesuch in Peking: Bei Gesprächen von Außenminister Wadephul ging es um Chinas Einfluss auf Russland im Krieg gegen die Ukraine. Themen außerdem: Das Ungleichgewicht im Handel - und der Schnee. Von Nicole Markwald.",
+      "url": "https://www.tagesschau.de/ausland/asien/china-deutschland-wadephul-100.html",
+      "publishedAt": "2026-12-08T07:55:55.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "SPIEGEL.DE",
+      "title": "Frank-Walter Steinmeier ist der »Lieblingsmensch« seiner Flugzeugbesatzung",
+      "excerpt": "Auf dem Rückflug von seiner letzten großen Auslandsreise erreichte ein Abschiedsgruß aus dem Cockpit den scheidenden Bundespräsidenten: »Vielen Dank für die schönen Reisen, die wir mit Ihnen machen durften.«",
+      "url": "https://www.spiegel.de/politik/deutschland/frank-walter-steinmeier-ist-der-lieblingsmensch-seiner-flugzeugbesatzung-a-4c93c9cf-0f9f-4b06-8606-43dd33313e5f#ref=rss",
+      "publishedAt": "2026-12-08T07:55:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Laut NATO 700.000 gefallene russische Soldaten seit Kriegsbeginn",
+      "excerpt": "Weder Russland noch die Ukraine machen Angaben zu gefallenen Soldaten. NATO-Generalsekretär Rutte geht davon aus, dass bislang 700.000 russische Soldaten starben. Chancen für baldige Friedensverhandlungen sieht er aber n",
+      "url": "https://www.tagesschau.de/ausland/europa/russland-krieg-verluste-100.html",
+      "publishedAt": "2026-12-08T07:17:33.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Albaniens schwieriger Kampf gegen die Mafia",
+      "excerpt": "In Albanien kommt es zu einem großen Prozess gegen die Kokain-Mafia - ein Erfolg für die Sonderstaatsanwaltschaft. Doch der Kampf gegen die Mafia ist schwierig. Sie ist gut in Gesellschaft und Politik vernetzt. Von O. So",
+      "url": "https://www.tagesschau.de/ausland/europa/albanien-mafia-100.html",
+      "publishedAt": "2026-12-08T06:53:42.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "SPIEGEL.DE",
+      "title": "Ministerpräsidenten-Wahl: Vier Lehren aus dem AfD-Siegmund-Votum – Newsblog",
+      "excerpt": "Der Rechtsextreme Ulrich Siegmund ist zum Ministerpräsidenten gewählt, die Erschütterung bei Demokraten ist groß. Kanzler Merz spricht von einer Zäsur. Und steht selbst unter Druck. Wer waren die Überläufer? Analysen, En",
+      "url": "https://www.spiegel.de/politik/deutschland/ministerpraesidenten-wahl-vier-lehren-aus-dem-afd-siegmund-votum-newsblog-a-f1a93ae4-96f2-4eb8-87b5-6d18edfa0fc6#ref=rss",
+      "publishedAt": "2026-12-08T06:33:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Peter Wächtler im Haus am Waldsee: Alle hadern mit irgendwas",
+      "excerpt": "Peter Wächtlers Kunst erzählt von menschlichen Seins- und Gefühlszuständen. Das Haus am Waldsee zeigt seine erste umfassende Einzelausstellung. mehr...",
+      "url": "https://taz.de/Peter-Waechtler-im-Haus-am-Waldsee/!6230974/",
+      "publishedAt": "2026-12-08T06:23:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Die Wahrheit: Hannelore für Magdeburg",
+      "excerpt": "Die politische Sensation des Jahres: Heino wird Ministerpräsident von Sachsen-Anhalt. mehr...",
+      "url": "https://taz.de/Die-Wahrheit/!6236653/",
+      "publishedAt": "2026-12-08T06:13:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa",
+      "excerpt": "In den USA verhandeln Republikaner und Demokraten über einen neuen Haushalt. Sollte bis Freitag keine Einigung gefunden werden, könnten US-Truppen aus Europa abgezogen werden, droht Präsident Trump.",
+      "url": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html",
+      "publishedAt": "2026-12-08T06:03:14.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Wahl in Sachsen-Anhalt: Siegmund mit 44 Stimmen gewählt",
+      "excerpt": "In Magdeburg ist der erste rechtsextreme Ministerpräsident gewählt worden, mit 5 Stimmen mehr, als die AfD Sitze hat. Länder wollen Chancen für AfD-Verbot prüfen. Merz sagt wenig. mehr...",
+      "url": "https://taz.de/Wahl-in-Sachsen-Anhalt/!6236811/",
+      "publishedAt": "2026-12-08T06:01:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "SPIEGEL.DE",
+      "title": "News: Sachsen-Anhalt, Chinas Übermacht wächst, künftiger Kita-Personalbedarf",
+      "excerpt": "In Magdeburg wird die deutsche Demokratie getestet. China wird stärker, als uns lieb sein kann. Und in den Kitas gibt es mehr Platz, aber nicht überall ausreichend Personal. Das ist die Lage am Dienstagmorgen.",
+      "url": "https://www.spiegel.de/politik/deutschland/news-ministerpraesidentenwahl-in-sachsen-anhalt-chinas-uebermacht-waechst-kuenftiger-kita-personalbedarf-a-b46d9dcc-c713-4fe6-8edd-a1638204a9b5#ref=rss",
+      "publishedAt": "2026-12-08T04:28:00.000Z",
+      "category": "POLITIK"
     },
     {
       "source": "SPIEGEL.DE",
       "title": "Elke Büdenbender: Zeiten für Frauen »einfach schlechter geworden«",
       "excerpt": "Weniger Gleichberechtigung, mehr Hass im Netz: Zuletzt habe sich die Lage für Frauen deutlich verschlechtert, sagt Elke Büdenbender. Sie hat zudem einen Rat für die designierte Nachfolgerin ihres Mannes im Schloss Bellev",
-      "url": "https://www.spiegel.de/politik/elke-buedenbender-zeiten-fuer-frauen-einfach-schlechter-geworden-a-bbebb81b-24f1-46d6-8a54-58b2fa83a735#ref=rss",
+      "url": "https://www.spiegel.de/politik/deutschland/elke-buedenbender-zeiten-fuer-frauen-einfach-schlechter-geworden-a-bbebb81b-24f1-46d6-8a54-58b2fa83a735#ref=rss",
       "publishedAt": "2026-12-08T01:51:00.000Z",
       "category": "POLITIK"
     },
     {
       "source": "SPIEGEL.DE",
-      "title": "Rentenpaket soll auf 2027 verschoben werden",
-      "excerpt": "Die schwarz-rote Regierung wähnte sich bei ihrem wohl wichtigsten Reformprojekt schon auf der Zielgeraden. Doch jetzt wird der Zeitplan für die Verabschiedung der Rentenreform Berichten zufolge gekippt. Gegen den klaren ",
-      "url": "https://www.spiegel.de/politik/rentenpaket-soll-auf-2027-verschoben-werden-a-f11332bb-3e69-4097-bb01-b426e6801879#ref=rss",
+      "title": "Rente: Rentenpaket soll auf 2027 verschoben werden",
+      "excerpt": "Die schwarz-rote Regierung wähnte sich bei ihrem wohl wichtigsten Reformprojekt schon auf der Zielgeraden. Doch jetzt wird der Zeitplan für die Verabschiedung der Rentenreform gekippt. Gegen den klaren Wunsch des Kanzler",
+      "url": "https://www.spiegel.de/politik/deutschland/rentenpaket-soll-auf-2027-verschoben-werden-a-f11332bb-3e69-4097-bb01-b426e6801879#ref=rss",
       "publishedAt": "2026-12-08T00:59:00.000Z",
       "category": "POLITIK"
     },
@@ -357,56 +629,8 @@
       "source": "SPIEGEL.DE",
       "title": "Sachsen-Anhalt: AfD-Regierung könnte Gesundheitsversorgung gefährden",
       "excerpt": "Die AfD will die Zahl ausländischer Ärzte in Sachsen-Anhalt reduzieren. Der Präsident der Ärztekammer warnt vor einer massiven Gefährdung der Versorgung – und wirft der rechtsextremen Partei Widersprüchlichkeit vor.",
-      "url": "https://www.spiegel.de/politik/sachsen-anhalt-afd-regierung-koennte-gesundheitsversorgung-gefaehrden-a-4021b5c4-99c4-43fc-bd25-2351f849ee17#ref=rss",
+      "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-afd-regierung-koennte-gesundheitsversorgung-gefaehrden-a-4021b5c4-99c4-43fc-bd25-2351f849ee17#ref=rss",
       "publishedAt": "2026-12-07T18:48:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Sachsen-Anhalt: Der „überparteiliche Ministerpräsident“ war immer ein Bluff",
-      "excerpt": "Der Wagenknecht-Vorschlag war von Beginn an unrealistisch. Die endlosen Personaldebatten haben von der zentralen Frage nur abgelenkt. mehr...",
-      "url": "https://taz.de/Sachsen-Anhalt/!6236721/",
-      "publishedAt": "2026-12-07T18:47:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Regierungsbildung in Israel: Minderheitskoalition sucht Freunde",
-      "excerpt": "Der israelische Oppositionspolitiker Gadi Eisenkot will in der Knesset über eine Minderheitskoalition abstimmen lassen. Ist Premier Netanjahu damit am Ende? mehr...",
-      "url": "https://taz.de/Regierungsbildung-in-Israel/!6236650/",
-      "publishedAt": "2026-12-07T18:46:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Parlamentswahl in Nordzypern: Gestärkte Europa-Fraktion",
-      "excerpt": "Die Europa zugewandte Sila Usar Incirli von der oppositionellen CTP wird Ministerpräsidentin. Den türkischen Präsidenten Erdogan dürfte das ärgern. mehr...",
-      "url": "https://taz.de/Parlamentswahl-in-Nordzypern/!6236706/",
-      "publishedAt": "2026-12-07T18:46:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Alternative zu umstrittenen Auskunfteien: Wie eine Wirtschaft ohne Schufa möglich wäre",
-      "excerpt": "Eine neue Studie zeigt, wie Kredit-Scoring in Deutschland fairer werden könnte. Kern des Vorschlags: eine öffentliche Kontrolle der Daten. mehr...",
-      "url": "https://taz.de/Alternative-zu-umstrittenen-Auskunfteien/!6236651/",
-      "publishedAt": "2026-12-07T18:45:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Die Mitte ist zurück: Der gemeinsame Nenner",
-      "excerpt": "Ob bei den Grünen, im „Wetten, dass..?“-Publikum oder beim Ladendiebstahl: „Die Mitte“ macht mit. Ein Ex-Schimpfwort für Normalos feiert sein Comeback. mehr...",
-      "url": "https://taz.de/Die-Mitte-ist-zurueck/!6236694/",
-      "publishedAt": "2026-12-07T18:45:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "WHO-Experte über Ebola in der DR Kongo: „Ja, wir sind sehr besorgt“",
-      "excerpt": "Ebola wütet in der DR Kongo ungebremst, die Unsicherheit erschwert die Bekämpfung. Dr. Chikwe Ihekweazu von der WHO sieht trotzdem Hoffnungszeichen. mehr...",
-      "url": "https://taz.de/WHO-Experte-ueber-Ebola-in-der-DR-Kongo/!6236695/",
-      "publishedAt": "2026-12-07T18:44:00.000Z",
       "category": "POLITIK"
     },
     {
@@ -419,14 +643,6 @@
     },
     {
       "source": "TAZ.DE",
-      "title": "Sport und KI: Das Boxen im Zeitalter seiner technischen Reproduzierbarkeit",
-      "excerpt": "Um die Veränderungen zu verstehen, die künstliche Intelligenz im Boxsport und bei seinen Punktrichtern bewirkt, lohnt die Lektüre Walter Benjamins. mehr...",
-      "url": "https://taz.de/Sport-und-KI/!6236435/",
-      "publishedAt": "2026-12-07T18:43:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
       "title": "Dreist durchs Leben: Vorteil oder Hausverbot",
       "excerpt": "Wer sich vordrängelt oder breitschultrig ins Gehaltsgespräch geht, scheint besser durchs Leben zu kommen. Ein Selbstversuch. mehr...",
       "url": "https://taz.de/Dreist-durchs-Leben/!6231856/",
@@ -434,88 +650,24 @@
       "category": "POLITIK"
     },
     {
-      "source": "TAZ.DE",
-      "title": "Ministerpräsidentenwahl Sachsen-Anhalt: SPD und Grüne hinter CDU-Kandidatin",
-      "excerpt": "SPD und Grüne stützen bei der Wahl zum Ministerpräsidenten die CDU-Kandidatin Tamara Zieschang. Petra Grimm-Benne (SPD) zog ihre Kandidatur zurück. mehr...",
-      "url": "https://taz.de/Ministerpraesidentenwahl-Sachsen-Anhalt/!6236936/",
-      "publishedAt": "2026-12-07T18:29:00.000Z",
-      "category": "POLITIK"
-    },
-    {
       "source": "SPIEGEL.DE",
-      "title": "Ministerpräsidentenwahl in Sachsen-Anhalt: SPD und Grüne unterstützen Tamara Zieschang",
+      "title": "Sachsen-Anhalt: SPD und Grüne unterstützen CDU-Kandidatin Tamara Zieschang",
       "excerpt": "Sachsen-Anhalts Landtag steht vor der Wahl eines Regierungschefs. Ulrich Siegmund von der AfD benötigt drei Stimmen mehr, als seine Fraktion hat. Nun gibt es eine neue Aufstellung der Gegenkandidatinnen.",
       "url": "https://www.spiegel.de/politik/deutschland/ministerpraesidentenwahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-zieschang-a-acdab98b-e5d0-407a-b2c6-c63b5e7d29da#ref=rss",
       "publishedAt": "2026-12-07T17:51:00.000Z",
       "category": "POLITIK"
     },
     {
-      "source": "TAGESSCHAU.DE",
-      "title": "Bangladesch: Kehrt Ex-Premier Hasina zurück aus dem Exil?",
-      "excerpt": "2024 floh Bangladeschs autokratische Premierministerin Hasina nach Indien. Nun will sie bis Jahresende in ihre Heimat zurückkehren, was bereits zu Protesten führt. Setzt sie ihre Pläne um, obwohl sie zum Tode verurteilt ",
-      "url": "https://www.tagesschau.de/ausland/asien/bangladesch-hasina-rueckkehr-100.html",
-      "publishedAt": "2026-12-07T17:25:58.000Z",
-      "category": "AUSLANDSPOLITIK"
-    },
-    {
       "source": "SPIEGEL.DE",
-      "title": "Johann Wadephul: Wie der Außenminister die Chinesen auf einen härteren Kurs beim Handel einstimmt",
+      "title": "Wie Johann Wadephul China auf einen härteren Kurs beim Handel einstimmt",
       "excerpt": "Außenminister Johann Wadephul mahnt bei seinem Chinabesuch zu Fairness in den Wirtschaftsbeziehungen. Viel Hoffnung machen ihm seine Gesprächspartner aber nicht. Für eines sind sie ihm immerhin dankbar.",
       "url": "https://www.spiegel.de/politik/deutschland/johann-wadephul-wie-der-aussenminister-die-chinesen-auf-einen-haerteren-kurs-beim-handel-einstimmt-a-7c5dc378-97b1-46d3-b520-d635f0f2cc29#ref=rss",
       "publishedAt": "2026-12-07T17:22:00.000Z",
       "category": "POLITIK"
     },
     {
-      "source": "TAZ.DE",
-      "title": "Wahl in Sachsen-Anhalt: Frauen oder Faschismus",
-      "excerpt": "Im letzten Moment zaubert die CDU mit Tamara Zieschang eine Kandidatin aus dem Hut. Auch SPD und Grüne wollen für sie stimmen, um Ulrich Siegmund zu verhindern. mehr...",
-      "url": "https://taz.de/Wahl-in-Sachsen-Anhalt/!6236700/",
-      "publishedAt": "2026-12-07T17:21:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Stasi-Mord am Tränenpalast: „Es war eine Liquidierung“",
-      "excerpt": "Vor 52 Jahren erschoss ein Stasi-Offizier einen Polen am Berliner Grenzübergang. Nun ist das Mordurteil gegen den inzwischen 83-Jährigen rechtskräftig. mehr...",
-      "url": "https://taz.de/Stasi-Mord-am-Traenenpalast/!6236762/",
-      "publishedAt": "2026-12-07T17:09:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Jurist zur Wahl in Sachsen-Anhalt: „Die Verfassung will, dass es schnell eine Regierung gibt“",
-      "excerpt": "Nein-Stimmen, Wahlgänge, Neuwahl: Die Regeln für die Ministerpräsidentenwahl sind kompliziert. Experte Janos Richter bringt Licht ins Dunkel. mehr...",
-      "url": "https://taz.de/Jurist-zur-Wahl-in-Sachsen-Anhalt/!6236703/",
-      "publishedAt": "2026-12-07T17:03:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "10 Jahre Jüdische Studierendenunion: „Universitäten versagen gerade auf ganzer Linie“",
-      "excerpt": "JSUD-Präsident Ron Dekel wünscht sich eine Zeit, in der es seine Interessenvertretung nicht mehr braucht. Aktuell werde Antisemitismus eher zur Gewohnheit. mehr...",
-      "url": "https://taz.de/10-Jahre-Juedische-Studierendenunion/!6236106/",
-      "publishedAt": "2026-12-07T16:57:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Verzögerung bei Energiegesetzen: Erneuerbaren-Branche zittert vor Förderlücke",
-      "excerpt": "Die Reform des Erneuerbaren-Energien-Gesetzes könnte sich noch mal verzögern. Die Branche leidet enorm unter der Unsicherheit, warnt ein Investor. mehr...",
-      "url": "https://taz.de/Verzoegerung-bei-Energiegesetzen/!6236662/",
-      "publishedAt": "2026-12-07T16:56:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Abschiebung des Aktivisten Andreas Malm: Beschnittene Meinungsfreiheit",
-      "excerpt": "Der propalästinensische Aktivist Andreas Malm wurde in Paris verhaftet und abgeschoben. Ihm war an der Uni eine Veranstaltung gewidmet. mehr...",
-      "url": "https://taz.de/Abschiebung-des-Aktivisten-Andreas-Malm/!6236785/",
-      "publishedAt": "2026-12-07T16:45:00.000Z",
-      "category": "POLITIK"
-    },
-    {
       "source": "TAGESSCHAU.DE",
-      "title": "Sachsen-Anhalt: Einigt sich die demokratische Mitte noch?",
+      "title": "Sachsen-Anhalt: Einigen sich CDU, SPD, Grüne und Linke noch?",
       "excerpt": "Am Dienstagvormittag steht die Ministerpräsidentenwahl in Sachsen-Anhalt an. Unionsfraktionschef Frei ist überzeugt: Kein CDU-Abgeordneter wird für den AfD-Kandidaten Siegmund stimmen. Bislang ist aber noch nicht klar, w",
       "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-afd-wahl-reaktionen-bundespolitik-100.html",
       "publishedAt": "2026-12-07T16:38:47.000Z",
@@ -538,43 +690,11 @@
       "category": "POLITIK"
     },
     {
-      "source": "TAZ.DE",
-      "title": "Austrittswelle beim BSW: Wagenknecht allein zu Haus",
-      "excerpt": "Nach dem Ranwanzen des BSW an die AfD in Sachsen-Anhalt gehen der Wagenknecht-Partei die Führungsleute von der Fahne. Auch wichtige Finanziers treten aus. mehr...",
-      "url": "https://taz.de/Austrittswelle-beim-BSW/!6236763/",
-      "publishedAt": "2026-12-07T15:48:00.000Z",
-      "category": "POLITIK"
-    },
-    {
       "source": "SPIEGEL.DE",
       "title": "Sachsen-Anhalt: Ulrich Siegmund hat keine Mehrheit. Die Demokraten dürfen ihm keine verschaffen",
       "excerpt": "Nie wieder sollten Rechtsextreme an die Macht kommen, das war Gründungskonsens dieser Republik. Bis zu diesem Dienstag? In Sachsen-Anhalt haben es die demokratischen Parteien in der Hand.",
       "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ulrich-siegmund-hat-keine-mehrheit-die-demokraten-duerfen-ihm-keine-verschaffen-a-19c71c65-2b1d-4ec5-b128-0442aab1374d#ref=rss",
       "publishedAt": "2026-12-07T15:27:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "SPIEGEL.DE",
-      "title": "Sachsen-Anhalt: Was hinter dem Last-minute-Manöver der CDU steckt",
-      "excerpt": "Kurz vor der Abstimmung stellt die CDU eine Kandidatin für das Ministerpräsidentenamt in Sachsen-Anhalt vor. Was aus Sicht einiger in der Partei für Tamara Zieschang spricht und wie ihre Chancen gegen AfD-Mann Ulrich Sie",
-      "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-praesentiert-kurzfristig-kandidatin-fuer-ministerpraesidentenamt-a-31b85a5b-8448-4007-b470-777b2854ffd2#ref=rss",
-      "publishedAt": "2026-12-07T14:44:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "Israel: Eisenkots wackeliges Regierungskonstrukt",
-      "excerpt": "Er hat nach wie vor keine Mehrheit im israelischen Parlament, glaubt aber, dass er eine Vertrauensabstimmung übersteht: Ex-General Eisenkot will Premier Netanjahu mit einer Minderheitsregierung ablösen. Gelingt das Manöv",
-      "url": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-regierungsbildung-108.html",
-      "publishedAt": "2026-12-07T14:12:47.000Z",
-      "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Besuch bei Meloni: Marine Le Pen träumt von der antideutschen Mittelmeerallianz",
-      "excerpt": "Die Rechtspopulistin Marine Le Pen will der deutsch-französischen Freundschaft eine rechte Achse Rom–Paris–Madrid entgegensetzen. Dass das gelingt, ist unwahrscheinlich. mehr...",
-      "url": "https://taz.de/Besuch-bei-Meloni/!6236726/",
-      "publishedAt": "2026-12-07T14:00:00.000Z",
       "category": "POLITIK"
     },
     {
@@ -584,14 +704,6 @@
       "url": "https://www.tagesschau.de/ausland/europa/hafen-rotterdam-brand-100.html",
       "publishedAt": "2026-12-07T13:57:08.000Z",
       "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "SPIEGEL.DE",
-      "title": "AfD in Sachsen-Anhalt: Warum die Demokratie auch radikal Rechte aushält",
-      "excerpt": "Was macht rechte Parteien groß – und was lässt sie schrumpfen? Der Politikwissenschaftler Achim Goerres sagt: Entzaubern wird sich die AfD an der Macht nicht. Trotzdem blickt er gelassen auf Sachsen-Anhalt.",
-      "url": "https://www.spiegel.de/politik/deutschland/afd-in-sachsen-anhalt-eine-liberale-demokratie-kann-viel-aushalten-auch-radikal-rechte-parteien-a-5762b13c-864b-429b-a78e-6a677c393deb#ref=rss",
-      "publishedAt": "2026-12-07T13:21:00.000Z",
-      "category": "POLITIK"
     },
     {
       "source": "TAGESSCHAU.DE",
@@ -611,51 +723,11 @@
     },
     {
       "source": "TAGESSCHAU.DE",
-      "title": "Verschollenes Passagierflugzeug: Neue Suche nach Flug MH370",
-      "excerpt": "Es ist eines der größten Mysterien der Luftfahrt: Im März 2014 verschwand Flug MH370 mit 239 Menschen an Bord vom Radar - bis heute sind nur wenige Wrackteile des Flugzeugs gefunden worden. Jetzt haben Experten eine neue",
-      "url": "https://www.tagesschau.de/ausland/asien/mh370-flugzeug-suche-100.html",
-      "publishedAt": "2026-12-07T10:04:58.000Z",
-      "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
       "title": "Ab heute sind FlixTrain-Tickets bei der Deutschen Bahn buchbar",
       "excerpt": "Ab heute können Bahnreisende auch auf Plattformen der Deutschen Bahn Tickets von FlixTrain kaufen. Außerdem lassen sich Verbindungen beider Anbieter künftig miteinander kombinieren.",
       "url": "https://www.tagesschau.de/wirtschaft/verbraucher/flixtrain-deutsche-bahn-tickets-100.html",
       "publishedAt": "2026-12-07T09:57:42.000Z",
       "category": "WIRTSCHAFT & PREISE"
-    },
-    {
-      "source": "SPIEGEL.DE",
-      "title": "Sachsen-Anhalt: Landesverfassungsgericht erklärt Stimmzettel für dritten Wahlgang für ungültig",
-      "excerpt": "Morgen wählt das Landesparlament in Sachsen-Anhalt einen neuen Ministerpräsidenten. Kommt es zum dritten Wahlgang, waren bisher nur Jastimmen und Enthaltungen möglich. Nun muss die Auswahl erweitert werden.",
-      "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-landesverfassungsgericht-erklaert-stimmzettel-fuer-dritten-wahlgang-fuer-ungueltig-a-f712a12b-6e96-4b15-bfe6-2ecbcb275ac3#ref=rss",
-      "publishedAt": "2026-12-07T07:58:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "Gipfel in Montevideo: Mercosur-Staaten ringen um gemeinsamen Takt",
-      "excerpt": "Staaten wie Argentinien und Uruguay setzen auf individuelle Handelsabkommen - Brasilien hingegen will gemeinsame Lösungen: Auf dem Mercosur-Gipfel zeigte sich ein Richtungsstreit innerhalb des Bündnisses. Von Kai Laufen.",
-      "url": "https://www.tagesschau.de/ausland/amerika/mercosur-gipfel-montevideo-100.html",
-      "publishedAt": "2026-12-07T07:46:13.000Z",
-      "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "Arkansas: Tornado verwüstet US-Kleinstadt",
-      "excerpt": "Zerstörte Häuser und zahlreiche Verletzte: Durch die US-Kleinstadt Siloam Springs im US-Bundesstaat Arkansas ist ein starker Tornado gezogen. In wenigen Sekunden sorgte der Sturm für massive Schäden.",
-      "url": "https://www.tagesschau.de/ausland/amerika/tornado-arkansas-100.html",
-      "publishedAt": "2026-12-07T06:11:24.000Z",
-      "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "SPIEGEL.DE",
-      "title": "News: Israel, CDU in Sachsen-Anhalt, Urteil im Prozess gegen »White Tiger«",
-      "excerpt": "Gadi Eisenkot will Benjamin Netanyahu mit einer Minderheitsregierung ablösen. Die CDU in Sachsen-Anhalt findet eine Siegmund-Gegenkandidatin. Und in Hamburg urteilt das Landgericht über einen mutmaßlichen Onlinemörder. D",
-      "url": "https://www.spiegel.de/politik/deutschland/news-gadi-eisenkot-will-minderheitsregierung-bilden-cdu-in-sachsen-anhalt-nominiert-tamara-zieschang-urteil-im-prozess-gegen-white-tiger-a-7c9466a9-9026-4f91-b860-816cf7066ded#ref=rss",
-      "publishedAt": "2026-12-07T04:26:00.000Z",
-      "category": "POLITIK"
     },
     {
       "source": "TAGESSCHAU.DE",
@@ -666,28 +738,12 @@
       "category": "INNENPOLITIK"
     },
     {
-      "source": "SPIEGEL.DE",
-      "title": "Sachsen-Anhalt: CDU benennt eigene Kandidatin für Ministerpräsidentenwahl",
-      "excerpt": "Kann sie die Wahl eines AfD-Ministerpräsidenten verhindern? Die CDU schickt bei der Abstimmung in Sachsen-Anhalt nach SPIEGEL-Informationen die bisherige Innenministerin Tamara Zieschang ins Rennen.",
-      "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-benennt-eigene-kandidatin-fuer-ministerpraesidentenwahl-innenministerin-tamara-zieschang-tritt-an-a-ae4b78c4-b331-4a7e-8f9e-5787c605c245#ref=rss",
-      "publishedAt": "2026-12-06T20:35:00.000Z",
-      "category": "POLITIK"
-    },
-    {
       "source": "TAGESSCHAU.DE",
       "title": "Treffen in Rom: Le Pen und Meloni suchen Schulterschluss",
       "excerpt": "Freundinnen waren die französische Rechtspopulistin Le Pen und Italiens Ministerpräsidentin Meloni bisher nicht. Doch jetzt soll die Zusammenarbeit vertieft werden. Bei einem Kongress in Rom forderte Le Pen ein neues Bün",
       "url": "https://www.tagesschau.de/ausland/europa/treffen-rechte-italien-100.html",
       "publishedAt": "2026-12-06T19:40:24.000Z",
       "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "SPIEGEL.DE",
-      "title": "BSW: Frühere Vertraute legen gegen Sahra Wagenknecht nach - weitere Austritte",
-      "excerpt": "Das BSW kommt nach der Annäherung an die AfD nicht zur Ruhe. Frühere Spitzenfunktionäre melden sich mit neuer Kritik an Sahra Wagenknecht zu Wort. Weitere Mitglieder verlassen die Partei.",
-      "url": "https://www.spiegel.de/politik/deutschland/bsw-fruehere-vertraute-legen-gegen-wagenknecht-nach-weitere-austritte-a-0524c79c-f3f1-41b9-971b-32845473688b#ref=rss",
-      "publishedAt": "2026-12-06T16:22:00.000Z",
-      "category": "POLITIK"
     },
     {
       "source": "TAGESSCHAU.DE",
@@ -704,22 +760,6 @@
       "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-austritte-104.html",
       "publishedAt": "2026-12-06T14:50:07.000Z",
       "category": "INNENPOLITIK"
-    },
-    {
-      "source": "SPIEGEL.DE",
-      "title": "Sachsen-Anhalt: Überraschende Wendung – CDU bleibt im Saal und kandidiert",
-      "excerpt": "Eigentlich wollten die meisten CDU-Abgeordneten bei der Ministerpräsidentenwahl in Sachsen-Anhalt den Saal verlassen. Jetzt gibt es eine überraschende Wendung.",
-      "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ueberraschende-wendung-cdu-bleibt-im-saal-und-kandidiert-a-ed6e983c-176d-44e1-90ef-1e4be7348ca0#ref=rss",
-      "publishedAt": "2026-12-06T14:39:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "SPIEGEL.DE",
-      "title": "Franziska Brantner bezeichnet FDP-Video als Verzweiflungstat",
-      "excerpt": "Die Grünen seien gegen Wirtschaftswachstum, hat FDP-Generalsekretär Martin Hagen behauptet und einen kurzen Ausschnitt der Parteitagsrede von Grünenchefin Franziska Brantner veröffentlicht. Jetzt reagiert die Grüne.",
-      "url": "https://www.spiegel.de/politik/deutschland/franziska-brantner-gruenenchefin-reagiert-auf-videoschnipsel-von-fdp-generalsekretaer-hagen-a-7e1c0c95-1734-4821-8b46-bb73a03efb96#ref=rss",
-      "publishedAt": "2026-12-06T13:45:00.000Z",
-      "category": "POLITIK"
     },
     {
       "source": "TAGESSCHAU.DE",
@@ -808,22 +848,6 @@
       "url": "https://www.tagesschau.de/ausland/nordmazedonien-kuehe-100.html",
       "publishedAt": "2026-12-04T18:51:08.000Z",
       "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "Innenminister fassen Beschlüsse zu Drohnenabwehr und Schutzräumen",
-      "excerpt": "Bund und Länder sollen künftig bei der Drohnenabwehr zusammenarbeiten. Das beschlossen die Innenminister auf ihrer Herbsttagung. Uneinig blieben sie hingegen beim Thema Böllerverbot.",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/beschluesse-innenministerkonferenz-hamburg-100.html",
-      "publishedAt": "2026-12-04T14:41:17.000Z",
-      "category": "INNENPOLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "Grimm-Benne in Sachsen-Anhalt: \"AfD-Ministerpräsident ist verhinderbar\"",
-      "excerpt": "Ihr Ziel: eine AfD-Regierung stoppen. Petra Grimm-Benne will Ministerpräsidentin in Sachsen-Anhalt werden. Die gemeinsame Kandidatin von SPD und Grünen wirbt eindringlich um die demokratische Mitte - doch BSW und Teile d",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-grimm-benne-100.html",
-      "publishedAt": "2026-12-04T13:55:14.000Z",
-      "category": "INNENPOLITIK"
     },
     {
       "source": "TAGESSCHAU.DE",
@@ -947,22 +971,6 @@
     },
     {
       "source": "TAGESSCHAU.DE",
-      "title": "Nach Anschlägen: Estland schließt die Grenze zu Russland",
-      "excerpt": "Geschlossene Tore und neue Absperrungen - ab sofort sind alle Grenzübergänge zwischen Estland und Russland geschlossen. Die Maßnahme soll in sechs Monaten überprüft werden. Hintergrund sind mutmaßlich russische Anschläge",
-      "url": "https://www.tagesschau.de/ausland/europa/estland-russland-grenzschliessung-100.html",
-      "publishedAt": "2026-12-01T04:09:12.000Z",
-      "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "Polens Präsident Nawrocki stoppt Lockerung des Abtreibungsrechts",
-      "excerpt": "Die Abtreibungsgesetze in Polen zählen zu den strengsten in Europa. Die Tusk-Regierung hatte zuletzt eine Lockerung durch das Parlament gebracht. Doch Präsident Nawrocki legte sein Veto gegen die Liberalisierung ein.",
-      "url": "https://www.tagesschau.de/ausland/europa/polen-abtreibungsrecht-lockerung-veto-100.html",
-      "publishedAt": "2026-11-30T20:15:22.000Z",
-      "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
       "title": "Preise und Steuern steigen - der Frust auch",
       "excerpt": "Die sehr hohen Inflationsraten scheinen erstmal vorbei. Dennoch ist die Teuerung immer noch da - und bleibt auf erhöhtem Niveau. Das stellt immer mehr Menschen vor ernsthafte Probleme. Von Axel John.",
       "url": "https://www.tagesschau.de/wirtschaft/verbraucher/preisentwicklung-inflation-102.html",
@@ -1079,14 +1087,6 @@
       "excerpt": "Ab Ende November sollten Autofahrer in Deutschland eigentlich den digitalen Führerschein nutzen können. Doch der Start verzögert sich. Nun soll es Mitte Dezember losgehen.",
       "url": "https://www.tagesschau.de/wirtschaft/verbraucher/digitaler-fuehrerschein-verspaetung-start-mitte-dezember-100.html",
       "publishedAt": "2026-11-26T07:10:45.000Z",
-      "category": "WIRTSCHAFT & PREISE"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "Discounter senken Butterpreis unter einen Euro",
-      "excerpt": "Die Discounter Lidl und Aldi haben den Preis für ein Stück Butter unter einen Euro gesenkt. Das liege an gesunkenen Einkaufspreisen. Der Bauernverband kritisiert die Senkung als \"Ohrfeige für Milchbauern\".",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/butter-preis-preiskampf-discounter-bauern-100.html",
-      "publishedAt": "2026-11-25T14:01:31.000Z",
       "category": "WIRTSCHAFT & PREISE"
     },
     {
