@@ -1,28 +1,132 @@
 {
-  "updatedAt": "2026-12-13T07:34:23.587Z",
+  "updatedAt": "2026-12-13T23:09:19.193Z",
   "messages": [
     {
       "source": "BILD.DE",
-      "title": "Allein wegen einer Sendung - Über 1000 Beschwerden! ZDF hat Ärger wegen Böhmermann",
-      "excerpt": "Intendant Himmler sieht im umstrittenen Simson-Clip keinen Regelverstoß.",
-      "url": "https://www.bild.de/politik/inland/zdf-hat-aerger-wegen-boehmermann-mehr-als-1000-beschwerden-wegen-einer-sendung-6b1d4905c406446a2f003fff",
-      "publishedAt": "2026-12-13T07:34:22.998Z",
+      "title": "Von BILD gekürt - Gewinner & Verlierer",
+      "excerpt": "Hier gibt es die aktuellen Gewinner und Verlierer des Tages.",
+      "url": "https://www.bild.de/gewinner-verlierer-5c374fa54ae86300019b6bd4",
+      "publishedAt": "2026-12-13T23:09:19.006Z",
       "category": "POLITIK"
     },
     {
       "source": "BILD.DE",
-      "title": "Islamisten in Deutschland - Legale Geschäfte für radikale Ziele",
-      "excerpt": "Eine Studie zeigt das Finanz- und Missionierungssystem radikaler Moslems bei uns.",
-      "url": "https://www.bild.de/politik/inland/islamisten-in-deutschland-so-finanziert-sich-die-radikalisierung-6b1bce3fdada07c247d81817",
-      "publishedAt": "2026-12-13T07:34:22.998Z",
+      "title": "160 Jobs auf der Kippe - Müllermilch-Werk macht trotz Siegmund-Gipfel dicht",
+      "excerpt": "Rettungsversuch gescheitert! AfD-Ministerpräsident Siegmund konnte Molkerei-Milliardär Müller (86) nicht umstimmen,",
+      "url": "https://www.bild.de/politik/muellermilch-werk-macht-trotz-siegmund-gipfel-dicht-160-jobs-auf-der-kippe-6b1eeea3d86eb1fbaaa19701",
+      "publishedAt": "2026-12-13T23:09:19.006Z",
       "category": "POLITIK"
     },
     {
       "source": "BILD.DE",
-      "title": "Preise für Öl und Gas explodieren - Kosten-Schock! Heizen um bis zu 70 Prozent teurer",
-      "excerpt": "Ölheizungen werden deutlich teurer, Wärmepumpen dagegen günstiger.",
-      "url": "https://www.bild.de/politik/inland/preise-fuer-oel-und-gas-explodieren-heizen-um-bis-zu-70-prozent-teurer-6b1e37bc8324fcf23b74271a",
-      "publishedAt": "2026-12-13T07:34:22.997Z",
+      "title": "AfD will Unterricht verändern - Streit um Siegmunds Neutralitätsgebot für Lehrer",
+      "excerpt": "AfD plant striktes Neutralitätsgebot und mehr Kaiserreich statt NS-Geschichte.",
+      "url": "https://www.bild.de/politik/inland/aufstand-gegen-plan-der-afd-will-siegmund-den-lehrern-die-meinung-verbieten-6b1e7249d86eb1fbaaa18bac",
+      "publishedAt": "2026-12-13T23:09:19.006Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "V-Leute in der Partei - Agenten-Poker um die AfD!",
+      "excerpt": "Hessens Ministerpräsident Boris Rhein warnt vor einem Blindflug des Verfassungsschutzes. Der Streit um die V-Leute in der AfD spitzt sich zu.",
+      "url": "https://www.bild.de/politik/inland/afd-verbotsverfahren-was-passiert-mit-den-v-leuten-des-geheimdiensts-6b1e6e71f3313e1952cca45a",
+      "publishedAt": "2026-12-13T23:09:19.006Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Kommentar - Wir haben unsere Gesundheit auch selbst in der Hand!",
+      "excerpt": "Endlich gute Nachrichten für Millionen Arbeitnehmer.",
+      "url": "https://www.bild.de/politik/meinung-kommentare-kolumnen/kommentar-wir-haben-unsere-gesundheit-auch-selbst-in-der-hand-6b1e8934f3313e1952cca71d",
+      "publishedAt": "2026-12-13T23:09:19.006Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Gute Nachricht für Millionen Kassenpatienten - Diese Krankenkassen senken die Beiträge",
+      "excerpt": "Jahrelang mussten gesetzlich Versicherte für ihre Krankenkassenbeiträge immer mehr zahlen.",
+      "url": "https://www.bild.de/politik/inland/krankenkassen-2027-diese-11-kassen-senken-beitraege-6b1aeae0d2b3fb4def1845f5",
+      "publishedAt": "2026-12-13T23:09:19.006Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Von Notz attackiert AfD - Siegmund hat sich „an die Macht gegaunert“",
+      "excerpt": "Heftige Attacke: Von Notz wirft der AfD in Sachsen-Anhalt Gaunerei vor, Belege fehlen.",
+      "url": "https://www.bild.de/politik/inland/konstantin-von-notz-gaunerei-vorwurf-gegen-afd-und-siegmund-aber-ohne-belege-6b1e5b48ab23a283f86b3eb0",
+      "publishedAt": "2026-12-13T23:09:19.006Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Werk soll dichtmachen ++ Es geht um 160 Jobs - Siegmund trifft den Müllermilch-Milliardär",
+      "excerpt": "Der AfD-Ministerpräsident Siegmund hat einen prominenten Gast: Milliardär Theo Müller.",
+      "url": "https://www.bild.de/politik/inland/es-geht-um-160-jobs-hier-trifft-siegmund-milch-milliardaer-theo-mueller-6b1ea03f474072c725050d67",
+      "publishedAt": "2026-12-13T23:09:19.006Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Trotz Mangel bei der Luftabwehr - Rheinmetall-Boss: Bundeswehr lehnt Drohnen-Killer ab",
+      "excerpt": "Rheinmetall hätte Soldaten sofort vor Drohnen schützen können. Die Abwehr verzögert sich.",
+      "url": "https://www.bild.de/politik/inland/luftabwehr-bundeswehr-wollte-zehn-fertige-skyranger-nicht-haben-6b1d6df48324fcf23b741e07",
+      "publishedAt": "2026-12-13T23:09:19.006Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Öffentlicher Rundfunk - Erstes Bundesland verbietet Gendersternchen",
+      "excerpt": "Hessen verpflichtet den HR per Gesetz dazu, sich am Regelwerk des Rechtschreibrats zu orientieren.",
+      "url": "https://www.bild.de/politik/inland/oeffentlicher-rundfunk-hessen-macht-schluss-mit-gendersternchen-6b1e9d83474072c725050d39",
+      "publishedAt": "2026-12-13T23:09:19.006Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Kanzlerpaar reist zu G20-Gipfel - Erst Schneegestöber, dann Gipfel-Gewitter!",
+      "excerpt": "Friedrich Merz reist mit seiner Frau zum G20-Treffen nach Miami.",
+      "url": "https://www.bild.de/politik/inland/friedrich-merz-mit-charlotte-vor-weihnachten-zum-g20-gipfel-in-miami-6b1e5c3dab23a283f86b3ec1",
+      "publishedAt": "2026-12-13T23:09:19.006Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Medwedew als Film-Gangster - Putin-Freund erschießt Selenskyj in KI-Video",
+      "excerpt": "Dmitri Medwedew attackiert zwei Präsidenten virtuell nach Tarantinos Vorbild.",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/ki-video-inszeniert-putin-freund-als-film-gangster-medwedew-erschiesst-macron-und-selenskyj-6b1e8d68474072c725050c14",
+      "publishedAt": "2026-12-13T23:09:19.006Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Geht das nur mir so? - Weihnachtsgeld für Rentner? Krass, die Schweizer!",
+      "excerpt": "Diese gute Renten-Nachricht aus der Schweiz macht mich nachdenklich …",
+      "url": "https://www.bild.de/politik/meinung-kommentare-kolumnen/schweizer-rentner-bekommen-weihnachtsgeld-bei-uns-stockt-die-reform-6b1d55c8c7eb3296e00ebe43",
+      "publishedAt": "2026-12-13T23:09:19.006Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Schwesig will SPD-Chefin werden - „Ich mache das als Zeichen an andere Frauen“",
+      "excerpt": "Manuela Schwesig soll künftig die SPD in einer Doppelspitze führen.",
+      "url": "https://www.bild.de/politik/inland/schwesig-will-chefin-der-spd-werden-in-bild-erklaert-sie-warum-sie-jetzt-kandidiert-6b1e7c74d86eb1fbaaa18cc7",
+      "publishedAt": "2026-12-13T23:09:19.006Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Jetzt will er eine eigene Konferenz - Neuer Zoff! Siegmund von Gipfel ausgeschlossen",
+      "excerpt": "Sachsen, Sachsen-Anhalt und Thüringen könnten eine neue Runde der Ost-Länder bilden.",
+      "url": "https://www.bild.de/politik/inland/sachsen-anhalt-siegmund-schlaegt-ost-gipfel-ohne-schwesig-und-woidke-vor-6b1e7c9c474072c725050aa8",
+      "publishedAt": "2026-12-13T23:09:19.006Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Merz muss zuschauen - Medwedew richtet Macron in KI-Video hin",
+      "excerpt": "Russlands Ex-Präsident verbreitet Clip, in dem Macron und Selenskyj erschossen werden.",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/kanzler-friedrich-merz-muss-zuschauen-medwedew-richtet-macron-in-ki-video-hin-6b1e3a8cd86eb1fbaaa18743",
+      "publishedAt": "2026-12-13T23:09:19.006Z",
       "category": "POLITIK"
     },
     {
@@ -30,268 +134,420 @@
       "title": "Hessens Ministerpräsident im Interview - Für Boris Rhein sind die V-Männer in der AfD das wahre Problem",
       "excerpt": "Boris Rhein ist skeptisch gegenüber einem AfD-Verbot und will die Partei bekämpfen.",
       "url": "https://www.bild.de/politik/inland/cdu-mann-boris-rhein-ueber-merz-markus-soeder-und-ein-afd-verbot-6b1c0bd3c7eb3296e00ea95a",
-      "publishedAt": "2026-12-13T07:34:22.997Z",
+      "publishedAt": "2026-12-13T23:09:19.006Z",
       "category": "POLITIK"
     },
     {
       "source": "BILD.DE",
-      "title": "Boris Rhein warnt vor AfD-Verbotsverfahren - „Wir wären fünf Jahre im Blindflug“",
-      "excerpt": "Die AfD stellt erstmals einen Ministerpräsidenten, die Union steckt im Umfragetief und in der Bundesregierung kracht es immer wieder...",
-      "url": "https://www.bild.de/politik/boris-rhein-warnt-vor-afd-verbotsverfahren-wir-waeren-fuenf-jahre-im-blindflug-6b1c0f35496b28e5683f2667",
-      "publishedAt": "2026-12-13T07:34:22.997Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Nach Chaos-Woche - Klöckner rechnet mit den Bundestags-Pöblern ab",
-      "excerpt": "Die Präsidentin: „Wir sind ein Parlament des Wortes, nicht der Schilder, nicht des Rumgebrülls“.",
-      "url": "https://www.bild.de/politik/inland/kein-parlament-des-rumgebruells-kloeckner-rechnet-mit-bundestags-poeblern-ab-6b1d04a4c7eb3296e00eb884",
-      "publishedAt": "2026-12-13T07:34:22.997Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Ab heute - Neuer Fahrplan, doch es droht Bahn-Chaos",
-      "excerpt": "Neue Verbindungen und schnellere Züge stehen IT-Problemen und Baustellen gegenüber.",
-      "url": "https://www.bild.de/politik/inland/neuer-bahn-fahrplan-schnellere-sprinter-und-it-chaos-6b1e1aec8324fcf23b74264b",
-      "publishedAt": "2026-12-13T07:34:22.997Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Neuer Sonntagstrend - AfD zweistellig vor der Union",
-      "excerpt": "Nach der Wahl in Sachsen-Anhalt verschieben sich die Kräfte auch im Bund.",
-      "url": "https://www.bild.de/politik/inland/neuer-sonntagstrend-afd-10-punkte-vor-der-union-6b1c129768370b80b09821e4",
-      "publishedAt": "2026-12-13T07:34:22.997Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "G20-Gipfel bei Trump - Putin schaltet sich nur per Video zu",
-      "excerpt": "Russland schickt Außenminister Lawrow zum G20-Gipfel, Trump drängt Kiew zu Verhandlungen.",
-      "url": "https://www.bild.de/politik/g20-gipfel-in-miami-putin-schaltet-sich-per-video-zu-6b1e03e08324fcf23b7425a3",
-      "publishedAt": "2026-12-13T07:34:22.997Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Das erwartet Versicherte 2027 - Was die Gesundheitsreform für Sie bedeutet",
-      "excerpt": "2027 wird sich für Millionen Patienten und Versicherte vieles ändern!",
-      "url": "https://www.bild.de/politik/inland/gesundheitsreform-2027-das-wird-fuer-patienten-teurer-und-was-sinkt-6b1aaa38cb5b5040a94f41f4",
-      "publishedAt": "2026-12-13T07:34:22.997Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Ukraines Ex-Verteidigungsminister - „Dann ist Putins letzter Vorteil dahin“",
-      "excerpt": "Ex-Verteidigungsminister Fedorow im Interview über den Krieg, Drohnen, Putin und Musk.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/ukraines-ex-verteidigungsminister-wenn-uns-das-gelingt-ist-putins-letzter-vorteil-dahin-6b1d08788f56426ff6a19357",
-      "publishedAt": "2026-12-13T07:34:22.997Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Fedorow bei RONZHEIMER - „Wenn uns das gelingt, ist Putins letzter Vorteil dahin“",
-      "excerpt": "Drohnen, Roboter und künstliche Intelligenz verändern den Krieg in der Ukraine. Doch wie lange kann das Land noch gegen Putins Armee...",
-      "url": "https://www.bild.de/politik/fedorow-bei-ronzheimer-wenn-uns-das-gelingt-ist-putins-letzter-vorteil-dahin-6b1da8916aa962f0630d9ab8",
-      "publishedAt": "2026-12-13T07:34:22.997Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Suche nach Schwesigs Co-Chef - Mächtiger SPD-Verband bringt Lauterbach ins Spiel",
-      "excerpt": "NRW sucht Gegenkandidaten zu Hubertus Heil für den Parteivorsitz.",
-      "url": "https://www.bild.de/politik/inland/suche-nach-schwesigs-co-chef-maechtiger-spd-verband-will-lauterbach-oder-leipzig-buergermeister-6b1d8b798324fcf23b74208e",
-      "publishedAt": "2026-12-13T07:34:22.997Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Trump telefoniert mit Xi - Ein getöteter Koch bewegt zwei Weltmächte",
-      "excerpt": "Am 25. November wird ein chinesischer Restaurantkoch in der New Yorker U-Bahn ...",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/trump-telefoniert-mit-xi-ein-getoeteter-koch-bewegt-zwei-weltmaechte-6b1d96c21430456d72de97e0",
-      "publishedAt": "2026-12-13T07:34:22.997Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Geld stinkt nicht - Wie sich die AfD ihr gebrochenes Versprechen schönredet",
-      "excerpt": "Sachsen-Anhalt nimmt 2,6 Milliarden Euro aus dem Bundes-Sondervermögen.",
-      "url": "https://www.bild.de/politik/inland/afd-in-sachsen-anhalt-geld-der-schande-ploetzlich-willkommen-6b1be5a3a7d2b2399fb9d20f",
-      "publishedAt": "2026-12-13T07:34:22.997Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Bundeswehr setzt auf KI - Entscheidet Bundeswehr bald mit KI über Leben und Tod?",
-      "excerpt": "Ab 2027 liefert „Uranos KI“ der Bundeswehr Lagebilder; Soldaten entscheiden Angriffe.",
-      "url": "https://www.bild.de/politik/inland/bundeswehr-setzt-auf-kuenstliche-intelligenz-entscheidet-ein-computer-bald-ueber-leben-und-tod-6b1944c3d74bc3c36a9613a1",
-      "publishedAt": "2026-12-13T07:34:22.997Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Er sitzt im Kreistag - CDU will nächsten Siegmund-Überläufer rauswerfen",
-      "excerpt": "Als wäre der Höhenflug der AfD für die CDU nicht schon schlimm genug. Weitere Problem-Personalie!",
-      "url": "https://www.bild.de/politik/inland/maik-planert-cdu-fordert-mandatsverzicht-von-ex-mitglied-6b1d62c31430456d72de932b",
-      "publishedAt": "2026-12-13T07:34:22.997Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Geheime US-Militärpläne enthüllt - Greift Trump noch vor Silvester Kuba an?",
-      "excerpt": "Washington erwägt eine Militäroperation gegen das kommunistische Regime in Havanna.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/geheime-us-militaerplaene-enthuellt-greift-trump-noch-vor-silvester-kuba-an-6b1d6599c406446a2f0042ed",
-      "publishedAt": "2026-12-13T07:34:22.997Z",
+      "title": "Kommentar von BILD-Chefin Marion Horn - Merz braucht jetzt Kühnheit und klare Kante gegen die SPD",
+      "excerpt": "Der Kanzler muss die SPD mit einer Rentenreform zum Handeln zwingen.",
+      "url": "https://www.bild.de/politik/meinung-kommentare-kolumnen/marion-horn-ueber-merz-so-treibt-man-eigene-waehler-in-die-verzweiflung-und-zur-afd-6b1d834ac406446a2f004598",
+      "publishedAt": "2026-12-13T23:09:19.006Z",
       "category": "POLITIK"
     },
     {
       "source": "DLF",
-      "title": "Israel - Tausende Gegner und Unterstützer der neuen Regierung demonstrieren in Tel Aviv, Festnahmen nach Ausschreitungen",
-      "excerpt": "In Tel Aviv haben Tausende Menschen für und gegen Israels neuen Ministerpräsidenten Eisenkot demonstriert. Unterstützer feierten das Ende der in Teilen rechtsextremen Regierung von Vorgänger Netanjahu. Zugleich protestie",
-      "url": "https://www.deutschlandfunk.de/tausende-gegner-und-unterstuetzer-der-neuen-regierung-demonstrieren-in-tel-aviv-festnahmen-nach-auss-102.html",
-      "publishedAt": "2026-12-13T07:08:32.000Z",
+      "title": "Israel - Neuer Außenminister Lapid kündigt Kehrtwende in der Diplomatie an",
+      "excerpt": "Der neue israelische Außenminister Lapid hat eine Verbesserung der diplomatischen Beziehungen zu vielen Ländern in Aussicht gestellt. Er sagte bei seiner offiziellen Amtsübernahme, die neue Regierung wolle die internatio",
+      "url": "https://www.deutschlandfunk.de/neuer-aussenminister-lapid-kuendigt-kehrtwende-in-der-diplomatie-an-108.html",
+      "publishedAt": "2026-12-13T22:42:54.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "In mehr als 40 Städten - Zehntausende bei bundesweiten Protesten gegen AfD-Regierung in Sachsen-Anhalt",
-      "excerpt": "Nach der Wahl des ersten Ministerpräsidenten der AfD in Sachsen-Anhalt haben bundesweit zehntausende Menschen gegen die Partei demonstriert. Ein breites Bündnis aus Politik, Initiativen und Religionsgemeinschaften hatte ",
-      "url": "https://www.deutschlandfunk.de/zehntausende-bei-bundesweiten-protesten-gegen-afd-regierung-in-sachsen-anhalt-100.html",
-      "publishedAt": "2026-12-13T07:08:32.000Z",
+      "title": "Serbien - Explosionen in Sprengstofffabrik: Zahl der Toten steigt auf 14 - Sicherheitsvorkehrungen werden verstärkt",
+      "excerpt": "Nach den verheerenden Explosionen in einer Sprengstofffabrik in Serbien hat der Nationale Sicherheitsrat des Landes getagt. Der geschäftsführende Staatspräsident Cupic erklärte im Anschluss, die Sicherheitsvorkehrungen s",
+      "url": "https://www.deutschlandfunk.de/explosionen-in-sprengstofffabrik-zahl-der-toten-steigt-auf-14-sicherheitsvorkehrungen-werden-verstae-108.html",
+      "publishedAt": "2026-12-13T22:42:54.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "Verkehr - Neuer Bahn-Fahrplan gilt ab heute: Mehr Sprinter, mehr Verbindungen - aber auch Streichungen und neue Baustellen",
-      "excerpt": "Bei der Deutschen Bahn gilt von heute an ein neuer Fahrplan – mit mehr schnellen Fernzügen, aber auch mit Streichungen und neuen Dauerbaustellen.",
-      "url": "https://www.deutschlandfunk.de/neuer-bahn-fahrplan-gilt-ab-heute-mehr-sprinter-mehr-verbindungen-aber-auch-streichungen-und-neue-ba-100.html",
-      "publishedAt": "2026-12-13T07:08:32.000Z",
+      "title": "Miami - Merz trifft Xi und Modi vor G20-Gipfel",
+      "excerpt": "Bundeskanzler Merz und Finanzminister Klingbeil sind zum G20-Gipfel in Miami eingetroffen.",
+      "url": "https://www.deutschlandfunk.de/merz-trifft-xi-und-modi-vor-g20-gipfel-106.html",
+      "publishedAt": "2026-12-13T22:42:54.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "Bahnverkehr - Flixtrain baut sein Angebot aus",
-      "excerpt": "Das Bahnunternehmen FlixTrain baut sein Angebot für Zugreisen aus.",
-      "url": "https://www.deutschlandfunk.de/flixtrain-baut-sein-angebot-aus-100.html",
-      "publishedAt": "2026-12-13T07:08:32.000Z",
+      "title": "Bundesjustizministerium - Expertenkommission legt Empfehlungen zum Mietrecht vor",
+      "excerpt": "Die von der Bundesregierung eingesetzte Expertenkommission zum Mietrecht legt heute ihren Abschlussbericht vor.",
+      "url": "https://www.deutschlandfunk.de/expertenkommission-legt-empfehlungen-zum-mietrecht-vor-102.html",
+      "publishedAt": "2026-12-13T22:42:54.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "New York - Fall des getöteten chinesischen Koch: US-Präsident Trump telefoniert mit Chinas Staatschef Xi",
-      "excerpt": "US-Präsident Trump und Chinas Staatschef Xi haben über das Schicksal eines in New York getöteten chinesischen Kochs gesprochen.",
-      "url": "https://www.deutschlandfunk.de/fall-des-getoeteten-chinesischen-koch-us-praesident-trump-telefoniert-mit-chinas-staatschef-xi-100.html",
-      "publishedAt": "2026-12-13T07:08:32.000Z",
+      "title": "Suche nach SPD-Vorsitz - SPD-Arbeitnehmerflügel stellt sich hinter Kandidatur von Hubertus Heil",
+      "excerpt": "In der Debatte um die künftige SPD-Bundesspitze hat sich der Arbeitnehmerflügel der Partei für den ehemaligen Bundesarbeitsminister Heil als Co-Vorsitzenden ausgesprochen.",
+      "url": "https://www.deutschlandfunk.de/spd-arbeitnehmerfluegel-stellt-sich-hinter-kandidatur-von-hubertus-heil-108.html",
+      "publishedAt": "2026-12-13T22:42:54.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "Vor G20-Gipfel - US-Vizepräsident Vance ruft \"Ende des Globalismus\" aus",
-      "excerpt": "Kurz vor Beginn des G20-Gipfels hat US-Vizepräsident Vance erneut die Position seiner Regierung für eine Rückholung industrieller Produktion in die Vereinigten Staaten bekräftigt.",
-      "url": "https://www.deutschlandfunk.de/us-vizepraesident-vance-ruft-ende-des-globalismus-aus-102.html",
-      "publishedAt": "2026-12-13T07:08:32.000Z",
+      "title": "DGB - Fahimi kündigt Widerstand gegen AfD-Politik in Sachsen-Anhalt an",
+      "excerpt": "Der Deutsche Gewerkschaftsbund will Beschäftigte in Sachsen-Anhalt unterstützen, die sich möglichen rechtlich problematischen Vorhaben der neuen AfD-Regierung widersetzen.",
+      "url": "https://www.deutschlandfunk.de/fahimi-kuendigt-widerstand-gegen-afd-politik-in-sachsen-anhalt-an-110.html",
+      "publishedAt": "2026-12-13T22:42:54.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "Massaker vor 89 Jahren - Eines der schwersten Kriegsverbrechen Japans: China gedenkt Nanjing-Opfer",
-      "excerpt": "China erinnert an das Nanjing-Massaker vor 89 Jahren.",
-      "url": "https://www.deutschlandfunk.de/eines-der-schwersten-kriegsverbrechen-japans-china-gedenkt-nanjing-opfer-100.html",
-      "publishedAt": "2026-12-13T07:08:32.000Z",
+      "title": "Haiti - Große Evakuierungsaktion in Bandenhochburg",
+      "excerpt": "In Haiti sind nach schweren Gefechten zwischen Banden und Sicherheitskräften Tausende Menschen aus der Großstadt Carrefour in Sicherheit gebracht worden.",
+      "url": "https://www.deutschlandfunk.de/grosse-evakuierungsaktion-in-bandenhochburg-104.html",
+      "publishedAt": "2026-12-13T22:42:54.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "Fieber und Hautausschlag - Zahl der bestätigten Mpox-Fälle in Deutschland gestiegen",
-      "excerpt": "In Deutschland sind in diesem Jahr bislang mehr Fälle von Mpox-Infektionen nachgewiesen worden als in den Vorjahren. 2023 gab es laut Daten des Robert-Koch-Instituts (RKI) 130 Fälle, in diesem Jahr wurden demnach bislang",
-      "url": "https://www.deutschlandfunk.de/zahl-der-bestaetigten-mpox-faelle-in-deutschland-gestiegen-102.html",
-      "publishedAt": "2026-12-13T07:08:32.000Z",
+      "title": "Nahost - Drei Tote bei israelischem Angriff im Gazastreifen",
+      "excerpt": "Bei einem israelischen Drohnenangriff auf das Zentrum des Gazastreifens sind nach palästinensischen Angaben drei Menschen getötet worden.",
+      "url": "https://www.deutschlandfunk.de/drei-tote-bei-israelischem-angriff-im-gazastreifen-106.html",
+      "publishedAt": "2026-12-13T22:42:54.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "Worldwide Candle Lighting Day - Familien gedenken verstorbener Kinder: Kerzen im Fenster gegen das Vergessen",
-      "excerpt": "Weltweit gedenken heute Eltern ihrer verstorbenen Kinder. Zum sogenannten \"Worldwide Candle Lighting Day\" zünden sie, aber auch trauernde Geschwister, Großeltern und andere Angehörige um 19 Uhr Ortszeit für eine Stunde K",
-      "url": "https://www.deutschlandfunk.de/familien-gedenken-verstorbener-kinder-kerzen-im-fenster-gegen-das-vergessen-100.html",
-      "publishedAt": "2026-12-13T07:08:32.000Z",
+      "title": "Frankreich - Präsidentschaftskandidat Lisnard verspricht Politikwandel",
+      "excerpt": "In Frankreich hat der rechtsliberale Präsidentschaftskandidat Lisnard bei seinem ersten größeren Wahlkampfauftritt einen politischen Kurswechsel versprochen.",
+      "url": "https://www.deutschlandfunk.de/praesidentschaftskandidat-lisnard-verspricht-politikwandel-104.html",
+      "publishedAt": "2026-12-13T22:42:54.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "Astronomie - Bis zu 80 Sternschnuppen pro Stunde: Geminiden erreichen heute Nacht ihren Höhepunkt",
-      "excerpt": "In der kommenden Nacht erreicht der Sternschnuppenstrom der Geminiden seinen Höhepunkt.",
-      "url": "https://www.deutschlandfunk.de/bis-zu-80-sternschnuppen-pro-stunde-geminiden-erreichen-heute-nacht-ihren-hoehepunkt-100.html",
-      "publishedAt": "2026-12-13T07:08:32.000Z",
+      "title": "Bundeswehr - Erstes neues Musterungszentrum wird eröffnet",
+      "excerpt": "Bundesverteidigungsminister Pistorius eröffnet heute in Schwerin das erste neue Musterungszentrum der Bundeswehr.",
+      "url": "https://www.deutschlandfunk.de/erstes-neues-musterungszentrum-wird-eroeffnet-102.html",
+      "publishedAt": "2026-12-13T22:42:54.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "Nigeria - Westafrikanische Gemeinschaftswährung \"Eco\" soll 2027 starten: ECOWAS-Staaten beraten konkreten Fahrplan bei 70. Gipfeltreffen",
-      "excerpt": "Die westafrikanische Wirtschaftsgemeinschaft ECOWAS treibt die Einführung einer gemeinsamen Währung voran.",
-      "url": "https://www.deutschlandfunk.de/westafrikanische-gemeinschaftswaehrung-eco-soll-2027-starten-ecowas-staaten-beraten-konkreten-fahrpl-100.html",
-      "publishedAt": "2026-12-13T07:08:32.000Z",
+      "title": "Bargeld - Vögel oder Künstler? EZB entscheidet über neues Design der Euro-Scheine",
+      "excerpt": "Die Europäische Zentralbank will heute über das künftige Aussehen der Euro-Geldscheine entscheiden.",
+      "url": "https://www.deutschlandfunk.de/voegel-oder-kuenstler-ezb-entscheidet-ueber-neues-design-der-euro-scheine-106.html",
+      "publishedAt": "2026-12-13T22:42:54.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "Diplomatie - Israels Botschafter Prosor wechselt von Berlin nach Washington",
-      "excerpt": "Israels Botschafter in Deutschland, Prosor, wechselt seinen Posten.",
-      "url": "https://www.deutschlandfunk.de/israels-botschafter-prosor-wechselt-von-berlin-nach-washington-104.html",
-      "publishedAt": "2026-12-13T07:08:32.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Nach Moschee-Anschlag - KRM kritisiert Relativierung von Islamfeindlichkeit selbst auf Regierungsebene",
-      "excerpt": "Muslimische Verbände konstatieren ein mangelndes Problembewusstsein der deutschen Politik im Umgang mit Islamfeindlichkeit.",
-      "url": "https://www.deutschlandfunk.de/krm-kritisiert-relativierung-von-islamfeindlichkeit-selbst-auf-regierungsebene-100.html",
-      "publishedAt": "2026-12-13T07:08:32.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Neue Führung - Leipzigs OB Jung als neuer SPD-Ko-Vorsitzender vorgeschlagen",
-      "excerpt": "In der Debatte um die künftige SPD-Bundesspitze werben mehrere Kommunalpolitiker für Leipzigs Oberbürgermeister Jung als Ko-Vorsitzenden. Die Gelsenkirchener OB Henze sagte dem Nachrichtenportal \"Politico\", die SPD brauc",
-      "url": "https://www.deutschlandfunk.de/leipzigs-ob-jung-als-neuer-spd-ko-vorsitzender-vorgeschlagen-100.html",
-      "publishedAt": "2026-12-13T07:08:32.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Politische Debatte - Ministerpräsident Rhein (CDU) warnt vor \"jahrelangem Blindflug\" bei AfD-Verbotsverfahren wegen V-Leute-Abzug",
-      "excerpt": "Hessens Ministerpräsident Rhein befürchtet im Falle eines AfD-Verbotsverfahrens einen - Zitat - \"jahrelangen \"Blindflug\" der Sicherheitsbehörden.",
-      "url": "https://www.deutschlandfunk.de/ministerpraesident-rhein-cdu-warnt-vor-jahrelangem-blindflug-bei-afd-verbotsverfahren-wegen-v-leute--100.html",
-      "publishedAt": "2026-12-13T07:08:32.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "\"Haltelinie\" - Linke-Vorstand beschließt Positionspapier zu Umgang mit AfD",
-      "excerpt": "Die Führung der Partei Die Linke fordert ein Umdenken im Umgang mit der AfD.",
-      "url": "https://www.deutschlandfunk.de/linke-vorstand-beschliesst-positionspapier-zu-umgang-mit-afd-102.html",
-      "publishedAt": "2026-12-13T07:08:32.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Serbien - Staatstrauer nach Explosions-Katastrophe",
-      "excerpt": "In Serbien gilt ab heute eine dreitägige Staatstrauer.",
-      "url": "https://www.deutschlandfunk.de/staatstrauer-nach-explosions-katastrophe-100.html",
-      "publishedAt": "2026-12-13T07:08:32.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Jemen - Mindestens 51 Tote bei Angriff auf Gefängnis - Huthi-Miliz macht Saudi-Arabien verantwortlich",
-      "excerpt": "Nach einem Luftangriff auf ein Gefängnis im Jemen ist die Zahl der Todesopfer nach Angaben der Huthi-Miliz auf mindestens 51 gestiegen.",
-      "url": "https://www.deutschlandfunk.de/mindestens-51-tote-bei-angriff-auf-gefaengnis-huthi-miliz-macht-saudi-arabien-verantwortlich-102.html",
-      "publishedAt": "2026-12-13T07:08:32.000Z",
+      "title": "Wetter - In der Nacht Regen, im Nordosten, Osten und im Süden Schneefall",
+      "excerpt": "Das Wetter: In der Nacht wechselnd bewölkt, gebietsweise Regen. Im Nordosten und Osten sowie im bayerischen Bergland Schneefall. Tiefstwerte zwischen 7 Grad im Westen und bis -3 Grad in Vorpommern. Tagsüber verbreitet Re",
+      "url": "https://www.deutschlandfunk.de/in-der-nacht-regen-im-nordosten-osten-und-im-sueden-schneefall-116.html",
+      "publishedAt": "2026-12-13T22:42:54.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "SPIEGEL.DE",
-      "title": "News: Ministerpräsidentenwahl in Sachen-Anhalt",
+      "title": "Schlacht-Reform von Alois Rainer: SPD wirft Agrarminister vor, Tierwohl zu gefährden",
+      "excerpt": "CSU-Agrarminister Alois Rainer will Vorgaben für die Betäubung und Verarbeitung von Schlachttieren lockern. SPD und Grüne warnen vor den Folgen für das Tierwohl und fordern Änderungen.",
+      "url": "https://www.spiegel.de/politik/deutschland/schlacht-reform-von-alois-rainer-spd-wirft-agrarminister-vor-tierwohl-zu-gefaehrden-a-c16e09f7-2b19-4498-bec3-a2258339e3aa#ref=rss",
+      "publishedAt": "2026-12-13T19:17:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "SPIEGEL.DE",
+      "title": "Künstliche Intelligenz: Wovor wir uns wirklich fürchten sollten",
+      "excerpt": "Es braucht keine Superintelligenz, die alles Leben auslöschen könnte, damit einem angst und bange wird vor der Zukunft.",
+      "url": "https://www.spiegel.de/politik/deutschland/die-apokalypse-ist-unser-geringstes-problem-a-843b35e3-fa57-4e43-b9d7-d1adc2008c2f#ref=rss",
+      "publishedAt": "2026-12-13T19:15:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Serbien verstärkt Sicherheitsvorkehrungen an Militäreinrichtungen",
+      "excerpt": "Schock und Trauer nach der Explosion in einer Sprengstofffabrik in Serbien. Inzwischen wurden die Sicherheitsvorkehrungen für militärische und industrielle Einrichtungen erhöht. Die Ursache für das Unglück ist aber weite",
+      "url": "https://www.tagesschau.de/ausland/europa/serbien-sicherheitsvorkehrungen-sprengstofffabrik-explosionen-100.html",
+      "publishedAt": "2026-12-13T18:45:19.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Zwangsräumung in Köln: Großaufgebot für eine 91-Jährige",
+      "excerpt": "Katharina Bolte wurde aus ihrem Zuhause zwangsgeräumt, weil dort Luxuswohnungen entstehen sollen. Interessiert hat das in Deutschland viel zu wenige. mehr...",
+      "url": "https://taz.de/Zwangsraeumung-in-Koeln/!6238091/",
+      "publishedAt": "2026-12-13T18:36:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Linkspartei nach Sachsen-Anhalt: „Die Antworten aus der Mitte reichen schon lange nicht mehr“",
+      "excerpt": "Die CDU sei am ersten AfD-Ministerpräsidenten mitschuldig, sagt der Linken-Co-Vorsitzende Luigi Pantisano. Seine Partei wolle nun vor Ort Hilfe anbieten. mehr...",
+      "url": "https://taz.de/Linkspartei-nach-Sachsen-Anhalt/!6237950/",
+      "publishedAt": "2026-12-13T18:35:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Gewalt in Israel: Proteste von der anderen Seite",
+      "excerpt": "Jüdische Israelis skandieren „Tod den Arabern“, auch als Statement gegen die neue Regierung. Mit demokratischer Protestkultur hat das nichts zu tun. mehr...",
+      "url": "https://taz.de/Gewalt-in-Israel/!6238106/",
+      "publishedAt": "2026-12-13T18:34:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Israels neue Regierung: Neuer Premier, neues Israel?",
+      "excerpt": "Mit Gadi Eisenkot beginnt in Israel eine neue politische Ära. Was sich nach Netanjahu ändern soll und was bleibt. Die wichtigsten Fragen und Antworten. mehr...",
+      "url": "https://taz.de/Israels-neue-Regierung/!6237960/",
+      "publishedAt": "2026-12-13T18:34:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Gipfel-Treffen in Miami: G20 oder G2? Auf jeden Fall America first",
+      "excerpt": "Die Vertreter der G20 treffen sich in Miami, US-Präsident Trump will vor allem seine Beziehung zu Chinas Staatschef Xi pflegen. Auf dem Golfplatz. mehr...",
+      "url": "https://taz.de/Gipfel-Treffen-in-Miami/!6238094/",
+      "publishedAt": "2026-12-13T18:33:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Dramaturg über Transformation: „Die meisten Filme erzählen eine Welt ohne Klimakrise“",
+      "excerpt": "Erfolg gleich Besitz, Status, Konsum? Der Dramaturg und Drehbuchberater Ron Kellermann hat die fossilen Erzählmuster in Spielfilmen und Serien satt. mehr...",
+      "url": "https://taz.de/Dramaturg-ueber-Transformation/!6238096/",
+      "publishedAt": "2026-12-13T18:33:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Polio-Bekämpfung in Afghanistan: Frauen müssen draußen bleiben",
+      "excerpt": "Das Taliban-Regime verbannt Frauen aus der Durchführung der landesweiten Polio-Impfkapagne der WHO. Das belastet die neue Impfrunde ab Montag. mehr...",
+      "url": "https://taz.de/Polio-Bekaempfung-in-Afghanistan/!6238120/",
+      "publishedAt": "2026-12-13T18:32:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Wolfram Höll am Schauspiel Leipzig: Ohne tanzende Wanzen wäre die Geschichte nicht zu ertragen",
+      "excerpt": "„OST/UA“ nach Wolfram Höll am Schauspiel Leipzig beschäftigt sich mit Erinnerungskultur aus ostdeutscher Perspektive. Hunger fungiert als roter Faden. mehr...",
+      "url": "https://taz.de/Wolfram-Hoell-am-Schauspiel-Leipzig/!6238102/",
+      "publishedAt": "2026-12-13T18:32:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Undav und der Rolls-Royce-Streit: Klima? Kabinenklima!",
+      "excerpt": "Matthäus und Undav streiten skurril um Sponsorenautos und einen Rolls-Royce. Kapital, Männlichkeit, Heimat – Fußball verhandelt Politisches am Auto. mehr...",
+      "url": "https://taz.de/Undav-und-der-Rolls-Royce-Streit/!6238100/",
+      "publishedAt": "2026-12-13T18:31:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "SPIEGEL.DE",
+      "title": "Hubertus Heil: SPD-Arbeitnehmerflügel will Ex-Arbeitsminister als Parteivorsitzenden",
+      "excerpt": "In der SPD ist ein Kampf darum entbrannt, wer künftig neben Manuela Schwesig die Partei führen soll. Nun stellt sich eine wichtige Gruppe nach SPIEGEL-Informationen hinter Hubertus Heil.",
+      "url": "https://www.spiegel.de/politik/deutschland/hubertus-heil-spd-arbeitnehmerfluegel-will-ex-arbeitsminister-als-parteivorsitzenden-a-21ce3409-fbf8-43ca-84a1-d9ff832feed2#ref=rss",
+      "publishedAt": "2026-12-13T17:30:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Räumung der Rigaer94: Nordkiez im Belagerungszustand",
+      "excerpt": "Überraschend sperrt die Polizei den halben Nordkiez um die Rigaer Straße ab. Un­ter­stüt­ze­r:in­nen mobilisieren gegen die Räumung mehr...",
+      "url": "https://taz.de/Raeumung-der-Rigaer94/!6238212/",
+      "publishedAt": "2026-12-13T17:00:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Sind die Migrationspläne der AfD in Sachsen-Anhalt rechtlich zulässig?",
+      "excerpt": "Eine \"migrationspolitische Kehrtwende\" und eine Vielzahl von Einzelmaßnahmen kündigt die AfD in Sachsen-Anhalt an. Doch zwei Drittel davon wären rechtlich überhaupt nicht umsetzbar. Von Max Bauer und Nikolai Vack.",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-migration-102.html",
+      "publishedAt": "2026-12-13T16:29:04.000Z",
+      "category": "INNENPOLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Krise der deutschen Skispringer: Am Material liegt's, am Sprungstil und die Talente fehlen",
+      "excerpt": "Das Skisprung-Team des neuen Männer-Bundestrainers Andreas Mitter ist mit großen Erwartungen in die Saison gestartet. Doch Erfolge fehlen völlig. mehr...",
+      "url": "https://taz.de/Krise-der-deutschen-Skispringer/!6238075/",
+      "publishedAt": "2026-12-13T15:59:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "SPIEGEL.DE",
+      "title": "AfD-Proteste: Jetzt müssen alle auf die Straße – auch die CDU",
+      "excerpt": "Am Samstag sind vergleichsweise wenig Menschen auf die Straße gegangen, um gegen die rechtsextreme Regierung in Magdeburg zu demonstrieren. Die Linken sollten aufhören, die CDU zu beschimpfen. Es braucht jetzt alle Demok",
+      "url": "https://www.spiegel.de/politik/deutschland/afd-proteste-jetzt-muessen-alle-auf-die-strasse-auch-die-cdu-a-e02000f5-b52c-4c71-be74-5783bc90c6c2#ref=rss",
+      "publishedAt": "2026-12-13T15:59:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Papst will sieben neue Kardinäle ernennen",
+      "excerpt": "Seit seiner Wahl hat Papst Leo XIV. noch keine neuen Kardinäle ernannt. Nun kündigt er seine erste Personalentscheidung an. Deutsche sind nicht unter den Auserwählten.",
+      "url": "https://www.tagesschau.de/ausland/europa/papst-kardinaele-100.html",
+      "publishedAt": "2026-12-13T15:14:51.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Vertagter EU-Gipfel: Nichts mit Warten aufs Christkind",
+      "excerpt": "Trotz Sondertreffen und Verhandlungen im Hintergrund einigt sich die EU nicht auf ein mehrjähriges Budget. Der Termin für den Showdown ist geplatzt. mehr...",
+      "url": "https://taz.de/Vertagter-EU-Gipfel/!6238107/",
+      "publishedAt": "2026-12-13T15:04:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Neuer Fahrplan der Deutschen Bahn: Mehr Sprinter-Linien zwischen Nord und Süd",
+      "excerpt": "Die Bahn baut ihren Fernverkehr aus, leidet aber weiter unter ihrem maroden Schienennetz. Die Fernzüge sind derzeit so unpünktlich wie noch nie. mehr...",
+      "url": "https://taz.de/Neuer-Fahrplan-der-Deutschen-Bahn/!6238274/",
+      "publishedAt": "2026-12-13T14:51:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "McAdenville: Eine ganze Stadt leuchtet für Weihnachten",
+      "excerpt": "Der kleine Ort McAdenville in North Carolina wird jedes Jahr zur Adventszeit ein Weihnachtslichtermeer aus Kitsch und Klimbim. Hunderttausende kommen, wenn die Stadt sich verwandelt. Von Samuel Jackisch",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-weihnachten-christmas-town-100.html",
+      "publishedAt": "2026-12-13T14:50:43.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Siegmund, Merz, Söder: Ein Kotzstrahl ins offene Grab",
+      "excerpt": "Diese Woche: Ein pensionsnaher Lehrer, die zukünftige Verkäuferin der AfD-Landesregierung und ein Raumbeduftungsexperte. mehr...",
+      "url": "https://taz.de/Siegmund-Merz-Soeder/!6238252/",
+      "publishedAt": "2026-12-13T14:42:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Pressefreiheit in Russland: Fast 6 Jahre Haft für den Journalisten Oleg Roldugin",
+      "excerpt": "Der Investigativjournalist soll illegal personenbezogene Daten beschafft, gespeichert und genutzt haben. Er arbeitete für die „Nowaja Gazeta“. mehr...",
+      "url": "https://taz.de/Pressefreiheit-in-Russland/!6238199/",
+      "publishedAt": "2026-12-13T14:38:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Pressefreiheit in Nahost: Journalistenvereinigung fordert Zugang zum Gazastreifen",
+      "excerpt": "Israels Journalistenvereinigung begrüßt das Pressefreiheitsbekenntnis der neuen Regierung. Sie fordert nun Zugang zum Gazastreifen für ihre Mitglieder. mehr...",
+      "url": "https://taz.de/Pressefreiheit-in-Nahost/!6238283/",
+      "publishedAt": "2026-12-13T14:11:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Gen Z regelt Hamburg: Jugendliche gekesselt",
+      "excerpt": "In Hamburg demonstrierten am dritten bundesweiten Aktionstag von „Gen Z regelt“ rund 2.000 Menschen, bis die Polizei die Demo auflöste – und noch danach. mehr...",
+      "url": "https://taz.de/Gen-Z-regelt-Hamburg/!6238222/",
+      "publishedAt": "2026-12-13T13:50:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Neuer Machthaber in der Republik Srpska: Väter und Söhne",
+      "excerpt": "So wie oft in autokratischen Regimen übergibt auch in der Republik Srpska der Vater die Macht an seinen Sohn. So bleibt Milorad Dodik indirekt im Amt. mehr...",
+      "url": "https://taz.de/Neuer-Machthaber-in-der-Republik-Srpska/!6238135/",
+      "publishedAt": "2026-12-13T13:44:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Israels Regierung plant Untersuchung des 7. Oktobers",
+      "excerpt": "Israels neue Regierung will die Hintergründe des Hamas-Überfalls vom 7. Oktober 2023 untersuchen lassen - eine Forderung, die Hinterbliebene der Opfer lange vergeblich hatten. Auch ins Ausland gehen Signale der Versöhnun",
+      "url": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-untersuchungskommission-7-oktober-100.html",
+      "publishedAt": "2026-12-13T13:43:08.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Wegen AfD-Ministerpräsident Siegmund: Zukunft von MPK-Ost unklar",
+      "excerpt": "Die Regierungschefs der ostdeutschen Bundesländer treffen sich regelmäßig. Doch wegen AfD-Ministerpräsident Siegmund in Sachsen-Anhalt gibt es nun eine Diskussion um die Zukunft des Formats. Der reagiert verärgert.",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/mpk-ost-siegmund-streit-100.html",
+      "publishedAt": "2026-12-13T13:33:45.000Z",
+      "category": "INNENPOLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "G20-Gipfel: Viele Schwerpunkte - aber der Ukraine-Krieg fehlt offiziell",
+      "excerpt": "Der Kanzler reist heute zum G20-Gipfel in Miami. Wachstum, Energiesicherheit und Deregulierung sind aus US-Sicht die Themen. Der Ukraine-Krieg fehlt zumindest auf der offiziellen Themenliste - noch? Von Tim Aßmann.",
+      "url": "https://www.tagesschau.de/ausland/amerika/g20-deutsche-erwartungen-100.html",
+      "publishedAt": "2026-12-13T13:19:14.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Sammelklagen als Geschäftsmodell: Wenn Mandate zur Ware werden",
+      "excerpt": "Sammelklagen versprechen Verbrauchern Recht ohne Kostenrisiko. Doch im Diesel-Skandal warten einige Kläger und Prozessfinanzierer noch immer auf ihr Geld. Experten sehen ein Modell mit Schwächen. Von E. Verheyen.",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/sammelklagen-100.html",
+      "publishedAt": "2026-12-13T13:08:20.000Z",
+      "category": "WIRTSCHAFT & PREISE"
+    },
+    {
+      "source": "SPIEGEL.DE",
+      "title": "Soziologe Steffen Mau: »Jetzt zeigen sich die Grenzen unserer liberalen Demokratie«",
+      "excerpt": "Krisenstimmung im Land und die AfD eilt von Erfolg zu Erfolg: Stehen die Deutschen auch dann noch zu ihrer Demokratie, wenn es wirtschaftlich schlecht läuft? Der Soziologe Steffen Mau über die Handlungsfähigkeit der Poli",
+      "url": "https://www.spiegel.de/politik/deutschland/soziologe-steffen-mau-jetzt-zeigen-sich-die-grenzen-unserer-liberalen-demokratie-a-1d719164-c99a-4fc6-82c9-adc8b089fa74#ref=rss",
+      "publishedAt": "2026-12-13T13:08:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "SPIEGEL.DE",
+      "title": "Nordrhein-Westfalen: Herbert Reul kandidiert erneut für die CDU",
+      "excerpt": "74 Jahre und eine gebrochene Hüfte können Herbert Reul nicht davon abhalten, noch einmal für Nordrhein-Westfalens Landtag zu kandidieren. Es gehe um wahnsinnig viel.",
+      "url": "https://www.spiegel.de/politik/deutschland/nordrhein-westfalen-nrw-herbert-reul-kandidiert-erneut-fuer-die-cdu-a-18605d70-2b2c-4711-892e-b785871b0ef7#ref=rss",
+      "publishedAt": "2026-12-13T11:55:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Explosionen in serbischer Sprengstofffabrik: Staatstrauer und Spurensuche",
+      "excerpt": "Mindestens 13 Tote, fast 1.800 Verletzte, zerstörte Häuser und Autos: Die Explosionen in einer Sprengstofffabrik nahe Belgrad waren verheerend. Nun beginnen die Ermittlungen - und im Land gilt ab heute eine dreitägige St",
+      "url": "https://www.tagesschau.de/ausland/europa/staatstrauer-nach-explosionen-serbien-100.html",
+      "publishedAt": "2026-12-13T10:50:07.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Heizen für viele Haushalte deutlich teurer als 2025",
+      "excerpt": "Heizen ist in diesem Herbst deutlich teurer als vor einem Jahr: Besonders Haushalte mit Ölheizung müssen laut einer Verbraucheranalyse mehr bezahlen. Wärmepumpenbesitzer zahlen dagegen weniger.",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/heizen-haushalte-teurer-100.html",
+      "publishedAt": "2026-12-13T10:36:14.000Z",
+      "category": "WIRTSCHAFT & PREISE"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Frankreich: Wie Lisnard zum ernsthaften Le-Pen-Konkurrenten wurde",
+      "excerpt": "Bis vor Kurzem galt der Präsidentschaftskandidat Lisnard als chancenlos. Jetzt ist der sich als ultraliberal inszenierende Bürgermeister von Cannes aber zum ernsthaften Konkurrenten für Le Pen geworden. Von Cai Rienäcker",
+      "url": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaft-kandidat-lisnard-100.html",
+      "publishedAt": "2026-12-13T09:54:43.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Zahl der Dengue-Toten in Peru mehr als verdreifacht",
+      "excerpt": "In Peru breitet sich das Dengue-Fieber stark aus. Ein Grund dafür ist auch das Klimaphänomen El Niño, das für große Hitze und starke Regenfälle sorgt - ideal für die Vermehrung der übertragenden Mücken.",
+      "url": "https://www.tagesschau.de/ausland/amerika/dengue-fieber-todesopfer-peru-100.html",
+      "publishedAt": "2026-12-13T09:39:46.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Spendenaktion: Bedürftige Polen freuen sich über ein \"edles Paket\"",
+      "excerpt": "\"Szlachetna Paczka\", das \"edle Paket\" ist eine der größten Spendenaktionen Polens. Dabei werden Bedürftigen vor Weihnachten Pakete überreicht - und viele Polen machen mit. An diesem Wochenende werden die Geschenke überge",
+      "url": "https://www.tagesschau.de/ausland/europa/polen-weihnachsaktion-spende-edles-paket-100.html",
+      "publishedAt": "2026-12-13T08:38:31.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Putin soll laut Trump virtuell am G20-Gipfel in Florida teilnehmen",
+      "excerpt": "Zum G20-Gipfel in Florida in der kommenden Woche hat der US-Präsident auch Kremlchef Putin eingeladen. Der russische Präsident wird nicht persönlich dabei sein - wohl aber virtuell, wie Trump nun bekannt gab.",
+      "url": "https://www.tagesschau.de/ausland/amerika/trump-putin-virtuelle-teilnahme-g20-100.html",
+      "publishedAt": "2026-12-13T08:28:25.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "SPIEGEL.DE",
+      "title": "News: Ministerpräsidentenwahl in Sachen-Anhalt und die Folgen",
       "excerpt": "Gegen die AfD hilft kein vorauseilendes Einknicken. Die Opposition muss ihre Lähmung überwinden, Kirchen, Museen und Universitäten müssen ihre Autonomie klug und hartnäckig verteidigen. Das ist die Lage am Sonntag.",
       "url": "https://www.spiegel.de/politik/deutschland/news-ministerpraesidentenwahl-in-sachen-anhalt-a-06f42e27-492e-47b2-92b5-80b128fbb887#ref=rss",
       "publishedAt": "2026-12-13T06:16:00.000Z",
@@ -314,24 +570,8 @@
       "category": "INNENPOLITIK"
     },
     {
-      "source": "TAGESSCHAU.DE",
-      "title": "Explosionen in serbischer Sprengstofffabrik: Staatstrauer und Spurensuche",
-      "excerpt": "Elf Tote, fast 1.800 Verletzte, zerstörte Häuser und Autos: Die Explosionen in einer Sprengstofffabrik nahe Belgrad waren verheerend. Nun beginnen die Ermittlungen - und im Land gilt ab heute eine dreitägige Staatstrauer",
-      "url": "https://www.tagesschau.de/ausland/europa/staatstrauer-nach-explosionen-serbien-100.html",
-      "publishedAt": "2026-12-13T03:12:04.000Z",
-      "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "Nach Amtsantritt von Eisenkot: Zusammenstöße bei Protesten in Tel Aviv",
-      "excerpt": "Der Machtwechsel in Israel polarisiert: Am Abend gingen in Tel Aviv Unterstützer und Gegner des neuen Premierministers Eisenkot auf die Straße. Die Kundgebungen schlugen in Gewalt um. Die Polizei nahm mehrere Menschen fe",
-      "url": "https://www.tagesschau.de/ausland/asien/proteste-israel-nach-machtwechsel-100.html",
-      "publishedAt": "2026-12-13T00:47:44.000Z",
-      "category": "AUSLANDSPOLITIK"
-    },
-    {
       "source": "SPIEGEL.DE",
-      "title": "SPD-Politiker werben für Burkhard Jung als Co-Parteichef",
+      "title": "SPD-Vorsitz: Politiker werben für Burkhard Jung als Co-Parteichef",
       "excerpt": "Manuela Schwesig hat für den SPD-Vorsitz die Rückendeckung der engeren Parteiführung. Wer Co-Chef wird, ist unklar. Von SPD-Kommunalpolitikern kommt ein neuer Vorschlag: Leipzigs Oberbürgermeister Burkhard Jung.",
       "url": "https://www.spiegel.de/politik/spd-politiker-werben-fuer-burkhard-jung-als-co-parteichef-a-a6d49d88-3791-494a-8dff-16e307f5ee50#ref=rss",
       "publishedAt": "2026-12-12T23:26:00.000Z",
@@ -354,62 +594,6 @@
       "category": "AUSLANDSPOLITIK"
     },
     {
-      "source": "TAZ.DE",
-      "title": "Nach der Wahl von Ulrich Siegmund: Alles im Playbook eingespeist",
-      "excerpt": "Was zu hören war, was schiefgelaufen ist und was folgen wird: Drei Anmerkungen zum Schauerspiel des 8. Dezember aus dem Magdeburger Landtag. mehr...",
-      "url": "https://taz.de/Nach-der-Wahl-von-Ulrich-Siegmund/!6234409/",
-      "publishedAt": "2026-12-12T18:47:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Nach Siegmund-Wahl in Sachsen-Anhalt: Singen und stören, bis die Saalordner kommen",
-      "excerpt": "Nach den Szenen im Magdeburger Landtag bei der Ministerpräsidentenwahl stellt sich die Frage: Wer protestiert demnächst in Berlin, und wie? mehr...",
-      "url": "https://taz.de/Nach-Siegmund-Wahl-in-Sachsen-Anhalt/!6234371/",
-      "publishedAt": "2026-12-12T18:46:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Völkerrechtlerin über Verschleppungen: „Es gilt, die Würde dieser Kinder wiederherzustellen“",
-      "excerpt": "Kateryna Rashevska beschäftigt sich seit Jahren mit Fällen entführter ukrainischer Kinder. Um sie wieder einzugliedern, müsse man individuell auf ihre Bedürfnisse eingehen. mehr...",
-      "url": "https://taz.de/Voelkerrechtlerin-ueber-Verschleppungen/!6234432/",
-      "publishedAt": "2026-12-12T18:45:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Pressefreiheit in Syrien: Radio an der einstigen Front",
-      "excerpt": "Vor zwei Jahren endete die Assad-Diktatur in Syrien. Das war auch für die Pressefreiheit eine große Chance. Wie geht es unabhängigen Sendern heute? mehr...",
-      "url": "https://taz.de/Pressefreiheit-in-Syrien/!6234443/",
-      "publishedAt": "2026-12-12T18:42:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Trend zum Multi-Klub-Imperium: Frauen kaufen Frauenfußball",
-      "excerpt": "Immer mehr Investorinnen stecken ihr Geld in reine Frauenklubs in Europa. Der Anstieg ist rasant. Dem Wettbewerb tut das nicht immer gut. mehr...",
-      "url": "https://taz.de/Trend-zum-Multi-Klub-Imperium/!6234397/",
-      "publishedAt": "2026-12-12T18:40:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Trauerspiel Hamburg Hauptbahnhof: Eingequetscht am Fernbahnsteig",
-      "excerpt": "In Hamburgs Hauptbahnhof ist zu wenig Platz, die Fahrgäste stehen sich auf den Füßen. Eine echte Lösung ist nicht in Sicht. mehr...",
-      "url": "https://taz.de/Trauerspiel-Hamburg-Hauptbahnhof/!6234334/",
-      "publishedAt": "2026-12-12T18:39:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Wüsten-Musikfestival Zamane: Utopien in Sand und Sound",
-      "excerpt": "Im marokkanischen M’Hamid versammelt das Festival Zamane MusikerInnen, die Traditionelles mit Blues, Jazz und Rock verbinden. In der Oasenstadt ist die Klima­krise bereits angekommen. mehr...",
-      "url": "https://taz.de/Wuesten-Musikfestival-Zamane/!6234330/",
-      "publishedAt": "2026-12-12T18:39:00.000Z",
-      "category": "POLITIK"
-    },
-    {
       "source": "TAGESSCHAU.DE",
       "title": "Puigdemont will weiter für Unabhängigkeit Kataloniens kämpfen",
       "excerpt": "Als Regionalpräsident rief er 2017 die Unabhängigkeit Kataloniens aus, wurde dafür seines Amtes enthoben und floh nach Belgien. Jetzt ist Carles Puigdemont zurück in Spanien. Dort wurde er von Tausenden jubelnden Anhänge",
@@ -426,16 +610,8 @@
       "category": "POLITIK"
     },
     {
-      "source": "TAZ.DE",
-      "title": "Lars Klingbeil: Es wurde höchste Zeit",
-      "excerpt": "Der bisherige Parteivorsitzende macht den Weg frei, damit sich die SPD neu aufstellen kann. Nun muss auch die Union die richtigen Schlüsse daraus ziehen. mehr...",
-      "url": "https://taz.de/Lars-Klingbeil/!6238067/",
-      "publishedAt": "2026-12-12T17:42:00.000Z",
-      "category": "POLITIK"
-    },
-    {
       "source": "SPIEGEL.DE",
-      "title": "Rechtsextremismus: Zehntausende demonstrieren gegen AfD-Regierung",
+      "title": "AfD-Proteste: Zehntausende demonstrieren gegen die Wahl von Ulrich Siegmund",
       "excerpt": "Bundesweit kamen Menschen zusammen, um gegen die Wahl von Ulrich Siegmund in Sachsen-Anhalt zu protestieren, die Demonstrationen forderten ein Parteiverbotsverfahren. Auch Friedrich Merz bekam Kritik ab.",
       "url": "https://www.spiegel.de/politik/deutschland/rechtsextremismus-zehntausende-demonstrieren-gegen-afd-regierung-a-e01410dd-844b-4347-beae-b7aa329122a1#ref=rss",
       "publishedAt": "2026-12-12T17:00:00.000Z",
@@ -447,22 +623,6 @@
       "excerpt": "Tausende haben in Berlin gegen die AfD demonstriert. Sie fordern ein Verbotsverfahren – und machen sich Sorgen um die Menschen in Sachsen-Anhalt.",
       "url": "https://www.spiegel.de/politik/afd-demonstranten-in-berlkin-fordern-ein-verbot-der-partei-a-8697ca2f-3c42-4313-b964-7bcd9953ecd5#ref=rss",
       "publishedAt": "2026-12-12T16:36:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Performance Secret Sun: Gottesdienst ohne Gott",
-      "excerpt": "Das Performance-Kollektiv Sounding Situations versucht, ein Gemeinschaftserlebnis zu generieren. Dazu lädt es in die Hamburger Kirche St. Gertrud. mehr...",
-      "url": "https://taz.de/Performance-Secret-Sun/!6234440/",
-      "publishedAt": "2026-12-12T16:33:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Survival-Thriller „Above the Below“: Ohnmacht, ganz tief unten",
-      "excerpt": "Idris Elba schickt sich als Hauptdarsteller und Ko-Regisseur aus dem All in die Tiefsee. In „Above the Below“ geht es vor allem ums Überleben. mehr...",
-      "url": "https://taz.de/Survival-Thriller-Above-the-Below/!6237765/",
-      "publishedAt": "2026-12-12T16:33:00.000Z",
       "category": "POLITIK"
     },
     {
@@ -482,22 +642,6 @@
       "category": "POLITIK"
     },
     {
-      "source": "TAZ.DE",
-      "title": "5 Jahre Freiheitsfonds: Siegfried und Joy zaubern Menschen aus dem Knast",
-      "excerpt": "Die Initiative Freiheitsfonds hat an ihrem 5. Jahrestag bundesweit 99 Menschen freigekauft. Vor der JVA Plötzensee in Berlin wurden sie dabei von dem Magierduo unterstützt. mehr...",
-      "url": "https://taz.de/5-Jahre-Freiheitsfonds/!6238015/",
-      "publishedAt": "2026-12-12T15:13:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Nach der Bootskatastrophe vor Senegal: Irrfahrt ins Nichts",
-      "excerpt": "Aus dem Fischerort Bargny legten im November zwei Boote Richtung Kanarische Inseln ab. Über 200 Menschen starben auf See. Jetzt trauert der Ort. mehr...",
-      "url": "https://taz.de/Nach-der-Bootskatastrophe-vor-Senegal/!6234366/",
-      "publishedAt": "2026-12-12T15:00:00.000Z",
-      "category": "POLITIK"
-    },
-    {
       "source": "TAGESSCHAU.DE",
       "title": "Ist die Unabhängigkeit der Gerichte in Sachsen-Anhalt in Gefahr?",
       "excerpt": "Sachsen-Anhalts Justizministerium wird künftig von der AfD geführt. Bundeskanzler Merz spricht von wehrhaften Institutionen. Was heißt das in Bezug auf Justiz und Staatsanwaltschaft? Von Nikolai Vack.",
@@ -506,35 +650,11 @@
       "category": "INNENPOLITIK"
     },
     {
-      "source": "TAZ.DE",
-      "title": "Linke in Großbritannien: Zarah Sultana verlässt „Your Party“ im Streit",
-      "excerpt": "Die Ex-Labourpolitikerin und Mitgründerin tritt aus der linken „Your Party“ aus. Hintergrund ist anhaltender Zwist mit Jeremy Corbyn, bei dem es auch ums Geld ging. mehr...",
-      "url": "https://taz.de/Your-Party-in-Grossbritannien/!6238065/",
-      "publishedAt": "2026-12-12T14:22:00.000Z",
-      "category": "POLITIK"
-    },
-    {
       "source": "SPIEGEL.DE",
-      "title": "Ulrich Siegmund: Woidke stellt Ost-Bündnisinfrage",
+      "title": "Ulrich Siegmund: Dietmar Woidke (SPD) stellt Ost-Bündnis infrage",
       "excerpt": "Bisher haben die Regierungschefs der östlichen Bundesländer ihre Interessen gemeinsam vertreten. Doch Brandenburgs Ministerpräsident glaubt nicht an eine Gesprächsgrundlage mit AfD-Ministerpräsident Siegmund.",
-      "url": "https://www.spiegel.de/politik/deutschland/ulrich-siegmund-woidke-stellt-ost-buendnisinfrage-a-36cffba5-e52d-4563-9e15-6f082fb50f5f#ref=rss",
+      "url": "https://www.spiegel.de/politik/deutschland/ulrich-siegmund-dietmar-woidke-spd-stellt-ost-buendnis-infrage-a-36cffba5-e52d-4563-9e15-6f082fb50f5f#ref=rss",
       "publishedAt": "2026-12-12T13:34:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "Blockade im Schwarzen Meer: Ukrainischen Landwirten droht die Pleite",
-      "excerpt": "Wegen der russischen Angriffe auf Frachtschiffe kann die Ukraine kaum noch Getreide exportieren. Viele Landwirte drohen pleitezugehen. Die EU will helfen - doch alternative Handelswege sind teuer. Von Florian Kellermann.",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-getreideexporte-100.html",
-      "publishedAt": "2026-12-12T13:05:49.000Z",
-      "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "AfD-Verbot und politischer Protest: Überfällige Eingriffe ins Schmierentheater",
-      "excerpt": "Nach der Wahl der AfD-Landesregierung wird gestritten, welcher Protest erlaubt ist und wann sich ein Parteiverbot schickt. Die Sitte wird gewahrt bis zum Untergang. mehr...",
-      "url": "https://taz.de/AfD-Verbot-und-politischer-Protest/!6237977/",
-      "publishedAt": "2026-12-12T13:03:00.000Z",
       "category": "POLITIK"
     },
     {
@@ -551,14 +671,6 @@
       "excerpt": "Hessens Ministerpräsident Boris Rhein wird immer wieder für höchste politische Ämter ins Gespräch gebracht. Was hat der CDU-Politiker vor? Zwei Theorien machen die Runde.",
       "url": "https://www.spiegel.de/politik/deutschland/boris-rhein-wenn-markus-soeder-und-hendrik-wuest-einander-blockieren-schlaegt-seine-stunde-a-ca133c3a-5f74-4f0c-b8c4-d0612dcb1e0c#ref=rss",
       "publishedAt": "2026-12-12T12:24:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Zehntausende bei Anti-AfD-Demos: „Dann muss man seinen Arsch hochheben“",
-      "excerpt": "In mehreren Städten sind Menschen gegen die neue AfD-Regierung in Sachsen-Anhalt auf die Straße gegangen. Grünen-Chef Banaszak kritisiert die Union für ihr Fernbleiben. mehr...",
-      "url": "https://taz.de/Demonstrationen-am-Samstag/!6238061/",
-      "publishedAt": "2026-12-12T12:13:00.000Z",
       "category": "POLITIK"
     },
     {
@@ -580,7 +692,7 @@
     {
       "source": "TAGESSCHAU.DE",
       "title": "SPD-Präsidium: Schwesig darf ihren Co-Chef selbst vorschlagen",
-      "excerpt": "Die Chefsuche in der SPD geht weiter. Auch eine Sitzung des SPD-Präsidium brachte keine komplette Lösung. Allerdings wurde Manuela Schwesig nominiert und soll nun einen Vorschlag machen.",
+      "excerpt": "Die Chefsuche in der SPD geht weiter. Auch eine Sitzung des SPD-Präsidiums brachte keine komplette Lösung. Allerdings wurde Manuela Schwesig nominiert und soll nun einen Vorschlag machen.",
       "url": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-suche-100.html",
       "publishedAt": "2026-12-12T11:59:49.000Z",
       "category": "INNENPOLITIK"
@@ -602,30 +714,6 @@
       "category": "AUSLANDSPOLITIK"
     },
     {
-      "source": "TAZ.DE",
-      "title": "+++ Nachrichten im Ukraine-Krieg +++: Hoffnung auf Feuerpause an den Festtagen",
-      "excerpt": "Nach einem Telefonat von Trump und Putin zeichnet sich eine Feuerpause in der Ukraine für insgesamt 9 Tage ab. Angriffe gehen vorerst weiter. mehr...",
-      "url": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6238042/",
-      "publishedAt": "2026-12-12T08:47:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Unglück in Serbien: Über 1.600 Verletzte nach Explosionen in einer Sprengstofffabrik",
-      "excerpt": "In der Nacht zu Samstag gab es Explosionen in einer Waffenfabrik nahe Belgrad. Katastrophenschützer melden mindestens 11 Todesopfer. Sabotage ist nicht ausgeschlossen. mehr...",
-      "url": "https://taz.de/Unglueck-in-Serbien/!6238040/",
-      "publishedAt": "2026-12-12T08:11:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "Israel: Die USA setzen auf Eisenkot - selbst Trump lobt ihn",
-      "excerpt": "US-Präsident Trump hatte im israelischen Wahlkampf noch Netanjahu unterstützt. Dessen Nachfolger Eisenkot hat Trump jetzt in die USA eingeladen. Wie gut verstehen sich die beiden? Von Anne Schneider.",
-      "url": "https://www.tagesschau.de/ausland/amerika/usa-israel-beziehungen-trump-eisenkot-100.html",
-      "publishedAt": "2026-12-12T07:30:06.000Z",
-      "category": "AUSLANDSPOLITIK"
-    },
-    {
       "source": "TAGESSCHAU.DE",
       "title": "Retouren werden zu \"Mystery Boxes\"",
       "excerpt": "Ein Smartphone, Parfum - oder Ramsch? Retouren-Automaten mit sogenannten Mystery Boxes versprechen Überraschungen zum kleinen Preis. Das Geschäft mit den geheimnisvollen Paketen boomt. Von Anke Heinhaus.",
@@ -635,7 +723,7 @@
     },
     {
       "source": "SPIEGEL.DE",
-      "title": "Die AfD gewinnt, weil sie klüger agiert als ihre Gegner - Kolumne",
+      "title": "AfD: Die Partei gewinnt, weil sie klüger agiert als ihre Gegner - Meinung",
       "excerpt": "Fast so deprimierend wie die Wahl des ersten rechtsradikalen Ministerpräsidenten ist die penetrante Selbstgewissheit des linken Lagers.",
       "url": "https://www.spiegel.de/politik/deutschland/die-afd-gewinnt-weil-sie-klueger-agiert-als-ihre-gegner-kolumne-a-14c779a9-240e-4955-9c1a-6a157d655006#ref=rss",
       "publishedAt": "2026-12-12T05:41:00.000Z",
@@ -650,52 +738,12 @@
       "category": "POLITIK"
     },
     {
-      "source": "SPIEGEL.DE",
-      "title": "News: AfD-Verbot, Regierungswechsel in Israel, Vormarsch der Huthis",
-      "excerpt": "Die Siegmund-Wahl entfacht die Debatte über ein AfD-Verbot neu. Benjamin Netanyahu stachelt die Israelis gegen seinen Nachfolger auf. Und die Huthi-Miliz ist auf dem Vormarsch im Jemen. Das ist die Lage am Samstagmorgen.",
-      "url": "https://www.spiegel.de/politik/deutschland/news-afd-verbot-regierungswechsel-in-israel-vormarsch-der-huthis-a-9b063c71-3c2f-46b3-a060-4a1ef287549b#ref=rss",
-      "publishedAt": "2026-12-12T05:34:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "SPIEGEL.DE",
-      "title": "AfD-Regierung in Sachsen-Anhalt: DGB kündigt Widerstand gegen Politik an",
-      "excerpt": "Die AfD-Regierung in Magdeburg macht Tempo bei ihren Vorhaben. Was kommt auf Beschäftigte und Bürger zu? DGB-Chefin Yasmin Fahimi will bei problematischen Anweisungen direkte Hilfe leisten.",
-      "url": "https://www.spiegel.de/politik/afd-regierung-in-sachsen-anhalt-dgb-kuendigt-widerstand-gegen-afd-politik-an-a-706e0368-3404-435e-bff3-400afbfea94f#ref=rss",
-      "publishedAt": "2026-12-12T04:24:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "US-Kongress verabschiedet Haushaltsgesetz und wendet Shutdown ab",
-      "excerpt": "In letzter Sekunde ein Haushaltsgesetz verabschiedet: Der von Republikanern geführte US-Senat hat einen drohenden Stillstand der Regierungsgeschäfte verhindert. Von Präsident Trump gibt es schon eine Reaktion.",
-      "url": "https://www.tagesschau.de/ausland/amerika/usa-kein-shutdown-100.html",
-      "publishedAt": "2026-12-12T03:46:39.000Z",
-      "category": "AUSLANDSPOLITIK"
-    },
-    {
       "source": "TAGESSCHAU.DE",
       "title": "In Pakistans größter Stadt wird das Wasser knapp",
       "excerpt": "Der Klimawandel verschärft vielerorts den Wassermangel. In Pakistans größter Stadt Karatischi kommen viele Probleme zusammen und das Wasser wird knapp.",
       "url": "https://www.tagesschau.de/video/video-1699824.html",
       "publishedAt": "2026-12-11T20:29:35.000Z",
       "category": "KLIMA & UMWELT"
-    },
-    {
-      "source": "SPIEGEL.DE",
-      "title": "Sachsen-Anhalt: Staatssekretärin Flora Höner zu Altenschildesche tritt Amt nicht an",
-      "excerpt": "Flora Höner zu Altenschildesche sollte in der AfD-Regierung zur Staatssekretärin ernannt werden. Doch sie tritt ihr Amt nicht an. Auch bei der Kündigung der Rundfunkstaatsverträge holpert es.",
-      "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-staatssekretaerin-flora-hoener-zu-altenschildesche-tritt-amt-nicht-an-a-66ef0cc8-17b4-4c34-b483-1118426391ff#ref=rss",
-      "publishedAt": "2026-12-11T19:26:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Polizeigewalt in Essen: Ein Fiebertraum",
-      "excerpt": "Bei seiner Festnahme in Essen wird Robert L. schwer verletzt. Trotzdem landet er auf der Anklagebank. Die Beamten gehören einer berüchtigten Polizeiwache an. mehr...",
-      "url": "https://taz.de/Polizeigewalt-in-Essen/!6234357/",
-      "publishedAt": "2026-12-11T19:05:00.000Z",
-      "category": "POLITIK"
     },
     {
       "source": "TAGESSCHAU.DE",
@@ -712,30 +760,6 @@
       "url": "https://www.tagesschau.de/ausland/europa/russland-sportler-eu-sanktionen-100.html",
       "publishedAt": "2026-12-11T18:47:14.000Z",
       "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "SPIEGEL.DE",
-      "title": "AfD: Zentralrat der Juden kritisiert antisemitische Äußerungen",
-      "excerpt": "Der AfD-Chef attackiert den jüdischen Publizisten Michel Friedman, andere in der AfD lästern über »Berufsjuden«. Unter Jüdinnen und Juden wächst die Sorge.",
-      "url": "https://www.spiegel.de/politik/deutschland/zentralrat-der-juden-praesident-schuster-kritisiert-antisemitische-aeusserungen-der-afd-a-8754e320-4973-4ae3-b3ce-82b4cf4307dc#ref=rss",
-      "publishedAt": "2026-12-11T18:15:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "SPIEGEL.DE",
-      "title": "Israel: Friedrich Merz setzt auf enge Beziehungen zu Gadi Eisenkot",
-      "excerpt": "Nach dem Machtwechsel in Israel sucht die Bundesregierung schnell den Draht nach Jerusalem. Kanzler Merz will mit Gadi Eisenkot ein »neues Kapitel« aufschlagen.",
-      "url": "https://www.spiegel.de/politik/israel-friedrich-merz-setzt-auf-enge-beziehungen-zu-gadi-eisenkot-a-99675859-ad74-41c4-a1ff-77dec2865228#ref=rss",
-      "publishedAt": "2026-12-11T17:08:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "SPIEGEL.DE",
-      "title": "News des Tages: Autobombe in Kyjiw, Bundestag beschließt Pflegeneuordnungsgesetz, Affe Punch ist tot",
-      "excerpt": "In der Hauptstadt der Ukraine explodiert eine Autobombe. Der Bundestag beschließt eine Neuordnung der Pflege. Und was das »Wort des Jahres« mit dem Tod eines einsamen Äffchens zu tun hat? Steht in der Lage am Freitagaben",
-      "url": "https://www.spiegel.de/politik/deutschland/news-des-tages-autobombe-in-kyjiw-bundestag-beschliesst-pflegeneuordnungsgesetz-affe-punch-ist-tot-a-b6a5b634-a11d-4ce1-b8d7-cfb721a6601c#ref=rss",
-      "publishedAt": "2026-12-11T16:47:00.000Z",
-      "category": "POLITIK"
     },
     {
       "source": "TAGESSCHAU.DE",
@@ -867,35 +891,11 @@
     },
     {
       "source": "TAGESSCHAU.DE",
-      "title": "Sachsen-Anhalt : AfD will Medienstaatsverträge kündigen",
-      "excerpt": "Der Landtag in Magdeburg befasst sich kommende Woche mit der Kündigung der Medienstaatsverträge. Dazu hat die AfD jetzt wie angekündigt einen Antrag eingereicht. MDR und DJV kritisierten den Schritt scharf.",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/kuendigung-medienstaatsvertraege-sachsen-anhalt-100.html",
-      "publishedAt": "2026-12-10T16:11:44.000Z",
-      "category": "INNENPOLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "Neue AfD-Regierung: Sachsen-Anhalts Finanzminister erlässt Haushaltssperre",
-      "excerpt": "Der neue Finanzminister bezeichnete die Lage des Haushalts als \"ernst\" - und will sämtliche Ausgaben stoppen, die nicht \"aus rechtlichen Gründen zwingend\" seien. Das betrifft auch die Übernahme von Anwärtern und Auszubil",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/kurth-haushaltssperre-100.html",
-      "publishedAt": "2026-12-10T15:24:56.000Z",
-      "category": "INNENPOLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
       "title": "Bauern leiden unter geringen Preisen und hohen Kosten",
       "excerpt": "Harte Arbeit, bei der immer weniger rumkommt: Die deutschen Landwirte haben im vergangenen Wirtschaftsjahr deutlich weniger verdient. Dafür gibt es vor allem zwei zentrale Gründe.",
       "url": "https://www.tagesschau.de/wirtschaft/verbraucher/bauern-landwirtschaft-gewinneinbruch-krise-100.html",
       "publishedAt": "2026-12-10T11:58:59.000Z",
       "category": "WIRTSCHAFT & PREISE"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "EU-Einigung: Militärtransporte haben im Krisenfall Vorfahrt",
-      "excerpt": "Die EU hat sich auf ein Notfallsystem für Militärtransporte geeinigt. Im Krisenfall sollen Züge mit Panzern Vorrang haben - Personenzüge müssten in dem Fall warten. Deutschland spielt dabei eine Schlüsselrolle.",
-      "url": "https://www.tagesschau.de/ausland/europa/eu-militaertransporte-krisenfall-102.html",
-      "publishedAt": "2026-12-10T11:34:44.000Z",
-      "category": "AUSLANDSPOLITIK"
     },
     {
       "source": "TAGESSCHAU.DE",
@@ -915,22 +915,6 @@
     },
     {
       "source": "TAGESSCHAU.DE",
-      "title": "Frankreich: Folklore unter Verdacht",
-      "excerpt": "In Frankreich ist eine folkloristische Event-Reihe unter Verdacht geraten. Der \"Canon Français\" tourt seit fünf Jahren durch das Land und füllt riesige Hallen. Doch die Macher stehen im Verdacht, rechtsnationale Ziele zu",
-      "url": "https://www.tagesschau.de/ausland/europa/frankreich-folklore-veranstaltung-debatte-100.html",
-      "publishedAt": "2026-12-10T06:06:29.000Z",
-      "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "EU-Parlament: Zur Halbzeit eine gemischte Bilanz",
-      "excerpt": "Die Hälfte der Wahlperiode liegt hinter dem EU-Parlament. Geprägt wird sie von der konservativen EVP. Die betont ihren Einfluss, muss sich aber auch den Vorwurf der Annäherung an Rechtsaußen machen lassen. Von J.-M. Magr",
-      "url": "https://www.tagesschau.de/ausland/europa/eu-parlament-halbzeit-legislatur-100.html",
-      "publishedAt": "2026-12-09T07:51:41.000Z",
-      "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
       "title": "Vodafone-Internet-Kunden haben Chance auf Rückzahlungen",
       "excerpt": "Vodafone erhöhte 2023 bei Festnetz-Internet-Verträgen die Preise. Mehr als zehn Millionen Bestandskunden waren betroffen - und könnten Geld zurückbekommen. Von Philip Raillon.",
       "url": "https://www.tagesschau.de/wirtschaft/verbraucher/vodafone-sammelklage-100.html",
@@ -939,27 +923,11 @@
     },
     {
       "source": "TAGESSCHAU.DE",
-      "title": "EU-Reaktionen auf Siegmund-Wahl: \"Zweifellos die letzte Warnstufe\"",
-      "excerpt": "Im EU-Parlament ist nach der Siegmund-Wahl von einem historischen Ereignis die Rede. Abgeordnete erinnern die neue AfD-Landesregierung zugleich daran, wie viel Geld das Bundesland aus dem EU-Haushalt bekommt. Von K. Schm",
-      "url": "https://www.tagesschau.de/ausland/europa/eu-reaktionen-afd-100.html",
-      "publishedAt": "2026-12-08T18:42:12.000Z",
-      "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
       "title": "Steuerregelung bei Aktienverkäufen verfassungswidrig",
       "excerpt": "Wer Aktien mit Verlust verkauft, kann diesen steuerlich nur eingeschränkt verrechnen. Das Bundesverfassungsgericht hält dies für grundgesetzwidrig und verlangt Nachbesserungen. Von Klaus Hempel.",
       "url": "https://www.tagesschau.de/wirtschaft/verbraucher/aktiengewinne-versteuern-bundesverfassungsgericht-100.html",
       "publishedAt": "2026-12-08T12:38:02.000Z",
       "category": "WIRTSCHAFT & PREISE"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "Großbritannien plant Social-Verbot für unter 16-Jährige ab Mai",
-      "excerpt": "Pläne gibt es schon länger, nun will die britische Regierung ein Gesetz für ein Social-Media-Verbot für unter 16-Jährige einbringen. Es soll ab Mai 2027 gelten - mit Ausnahmen.",
-      "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-social-media-verbot-100.html",
-      "publishedAt": "2026-12-08T08:06:21.000Z",
-      "category": "AUSLANDSPOLITIK"
     },
     {
       "source": "TAGESSCHAU.DE",
@@ -1055,22 +1023,6 @@
       "excerpt": "Nach Black Friday und Cyber Monday soll der Travel Tuesday Menschen zur frühzeitigen Urlaubsbuchung bewegen. Reiseveranstalter und Buchungsportale locken mit Sonderangeboten. Was steckt dahinter? Von Michelle Goddemeier.",
       "url": "https://www.tagesschau.de/wirtschaft/verbraucher/travel-tuesday-rabatte-urlaubsreisen-100.html",
       "publishedAt": "2026-12-01T09:10:38.000Z",
-      "category": "WIRTSCHAFT & PREISE"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "Preise und Steuern steigen - der Frust auch",
-      "excerpt": "Die sehr hohen Inflationsraten scheinen erstmal vorbei. Dennoch ist die Teuerung immer noch da - und bleibt auf erhöhtem Niveau. Das stellt immer mehr Menschen vor ernsthafte Probleme. Von Axel John.",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/preisentwicklung-inflation-102.html",
-      "publishedAt": "2026-11-30T14:27:44.000Z",
-      "category": "WIRTSCHAFT & PREISE"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "Ökonomen kritisieren Schweitzers Rentenkonzept",
-      "excerpt": "In der vergangenen Woche hat Bundesarbeitsminister Alexander Schweitzer ein Rentenkonzept vorgestellt. In der Bewertung dessen sind sich viele Ökonomen einig: Die Reformen gehen nicht weit genug.",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/rente-rentenkonzept-schweitzer-kritik-oekonomen-100.html",
-      "publishedAt": "2026-11-30T12:49:24.000Z",
       "category": "WIRTSCHAFT & PREISE"
     },
     {
