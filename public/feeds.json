@@ -1,100 +1,36 @@
 {
-  "updatedAt": "2026-12-17T02:50:06.441Z",
+  "updatedAt": "2026-12-17T09:51:03.193Z",
   "messages": [
     {
       "source": "BILD.DE",
-      "title": "„Ungünstig, mich zu beobachten“ - Bartsch irritiert mit Ansage an Verfassungsschutz",
+      "title": "Maut-Prozess - Ex-Minister Scheuer wegen Falschaussage verurteilt",
+      "excerpt": "Das Gericht verhängte gegen den früheren Verkehrsminister eine Bewährungsstrafe.",
+      "url": "https://www.bild.de/politik/inland/andreas-scheuer-wegen-falschaussage-zu-bewaehrungsstrafe-verurteilt-6b23a0952f70ce7336a31011",
+      "publishedAt": "2026-12-17T09:51:02.427Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Mode-Revolution in Europa - Zara überholt Louis Vuitton",
+      "excerpt": "Inditex ist Europas wertvollstes Modeunternehmen und kommt auf 180,3 Milliarden Euro.",
+      "url": "https://www.bild.de/politik/inland/modische-revolution-in-europa-zara-ueberholt-louis-vuitton-6b23901d2864999b0c269bac",
+      "publishedAt": "2026-12-17T09:51:02.427Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "„Ungünstig, mich zu beobachten“ - Ex-Linke-Chef Bartsch schüchterte Verfassungsschutz ein",
       "excerpt": "Ein Linken-Politiker blamiert sich bei Maischberger mit Aussagen zur Überwachung.",
       "url": "https://www.bild.de/politik/inland/unguenstig-mich-zu-beobachten-bartsch-irritiert-mit-ansage-an-verfassungsschutz-6b2338822f70ce7336a30b52",
-      "publishedAt": "2026-12-17T02:50:06.029Z",
+      "publishedAt": "2026-12-17T09:51:02.427Z",
       "category": "POLITIK"
     },
     {
       "source": "BILD.DE",
-      "title": "Zusammen mit Schwesig - Einstimmig nominiert! Heil soll SPD-Chef werden",
-      "excerpt": "Schwesig setzt sich durch und nominiert den früheren Arbeitsminister für die Parteispitze.",
-      "url": "https://www.bild.de/politik/inland/schwesig-und-heil-spd-nominiert-duo-fuer-den-vorsitz-6b22f4de13d9c2a4b2c3e947",
-      "publishedAt": "2026-12-17T02:50:06.029Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Hernández de Cos - EU ernennt neuen EZB-Chef",
-      "excerpt": "Der Spanier soll 2027 als erster Landsmann die Europäische Zentralbank führen.",
-      "url": "https://www.bild.de/politik/eilmeldung-eu-gipfel-ernennt-hernandez-de-cos-zum-naechsten-ezb-chef-6b23075013d9c2a4b2c3ea3c",
-      "publishedAt": "2026-12-17T02:50:06.029Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "In den USA - Milliardenstrafe für Google nach KI-Offensive",
-      "excerpt": "Rekordstrafe wegen Kinder-Daten! Google wollte US-Schüler mit KI fit für die Zukunft machen.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/in-den-usa-milliardenstrafe-fuer-google-nach-ki-offensive-6b2300e62bc653ac868272b9",
-      "publishedAt": "2026-12-17T02:50:06.029Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Von BILD gekürt - Gewinner & Verlierer",
-      "excerpt": "Hier gibt es die aktuellen Gewinner und Verlierer des Tages.",
-      "url": "https://www.bild.de/gewinner-verlierer-5c374fa54ae86300019b6bd4",
-      "publishedAt": "2026-12-17T02:50:06.029Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Bei Berlin-Neukölln-Wahl - Linken-Chef taucht bei Demo von Israel-Hassern auf",
-      "excerpt": "Ahmed Abed scheitert im ersten Anlauf auf das Bürgermeisteramt in Neukölln.",
-      "url": "https://www.bild.de/politik/inland/berlin-neukoelln-linker-ahmed-abed-scheitert-bei-buergermeister-wahl-6b222a52f68742fe093f1315",
-      "publishedAt": "2026-12-17T02:50:06.029Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Rückschlag für Sachsen-Regent Kretschmer - Abgeordneter verlässt CDU-Fraktion",
-      "excerpt": "Rückschlag für die Sachsen-CDU um Ministerpräsident Michael Kretschmer!",
-      "url": "https://www.bild.de/politik/inland/rueckschlag-fuer-michael-kretschmer-abgeordneter-verlaesst-cdu-fraktion-6b22f31113d9c2a4b2c3e92c",
-      "publishedAt": "2026-12-17T02:50:06.029Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Union übersah brisantes Detail - Mega-Panne bei der neuen Pflicht-Musterung",
-      "excerpt": "Pistorius und die SPD verwässern die neue Pflicht-Musterung – unbemerkt von der Union.",
-      "url": "https://www.bild.de/politik/inland/bundeswehr-musterung-mega-panne-beim-neuen-wehrdienst-6b228f8d13d9c2a4b2c3de49",
-      "publishedAt": "2026-12-17T02:50:06.029Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Stimmen Merz’ Behauptungen? - Putins Geländegewinn kleiner als Sylt",
-      "excerpt": "Merz Aussagen zu Verlusten Russische Sodaten und kein Geländegewinn in diesem Jahr - was ist dran an diesen Behauptungen? Dieser Fra...",
-      "url": "https://www.bild.de/politik/putins-gelaendegewinn-nicht-mal-so-gross-wie-sylt-6b22c40710ac5a83e014b91b",
-      "publishedAt": "2026-12-17T02:50:06.029Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Fan-Selfie mit Trump - Der glücklichste Politiker beim G20-Gipfel",
-      "excerpt": "Armeniens Premier Nikol Paschinjan hat sich beim Treffen in Florida ein Selfie mit Donald Trump gesichert – und der US-Präsident fei...",
-      "url": "https://www.bild.de/politik/fan-selfie-mit-trump-der-gluecklichste-politiker-beim-g20-gipfel-6b22db6703a87499c1e441bb",
-      "publishedAt": "2026-12-17T02:50:06.029Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Geschenk beim G20-Gipfel - So strahlend sieht man Meloni selten",
-      "excerpt": "Giorgia Meloni zeigt Lee Jae-myung beim G20-Gipfel ein selbst gemaltes Bild.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/geschenk-beim-g20-gipfel-so-strahlend-sieht-man-meloni-selten-6b22ba492f70ce7336a30559",
-      "publishedAt": "2026-12-17T02:50:06.029Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Kommentar - Das „Dr. Jekyll und Mr. Hyde“-Problem der SPD",
-      "excerpt": "Die Regierung ist schon jetzt angeschlagen. Nun droht neues Ungemach: eine SPD mit zwei Gesichtern.",
-      "url": "https://www.bild.de/politik/meinung-kommentare-kolumnen/kommentar-das-dr-jekyll-und-mr-hyde-problem-der-spd-6b22d0a703a87499c1e440a5",
-      "publishedAt": "2026-12-17T02:50:06.029Z",
+      "title": "Aufregung in Sachsen-Anhalt - Kein Geld für Frauenhäuser? Siegmund widerspricht",
+      "excerpt": "Haushaltssperre gefährdet die Finanzierung der Hilfe für Gewaltopfer in Sachsen-Anhalt.",
+      "url": "https://www.bild.de/politik/inland/frauenhaeuser-siegmund-verspricht-finanzierung-trotz-sparplaenen-6b2383572f70ce7336a30dac",
+      "publishedAt": "2026-12-17T09:51:02.427Z",
       "category": "POLITIK"
     },
     {
@@ -102,55 +38,207 @@
       "title": "Militäroperation geplant? - Trump schickt Hunderte Truppen nach Kuba",
       "excerpt": "Militärübungen auf Guantánamo fallen mit Spekulationen über eine Invasion zusammen.",
       "url": "https://www.bild.de/politik/ausland-und-internationales/kuba-pentagon-plant-hunderte-weitere-soldaten-fuer-guantanamo-6b22bb7c10ac5a83e014b819",
-      "publishedAt": "2026-12-17T02:50:06.029Z",
+      "publishedAt": "2026-12-17T09:51:02.427Z",
       "category": "POLITIK"
     },
     {
       "source": "BILD.DE",
-      "title": "„Installier das niemals!“ - Die App, vor der Russlands Insider warnen",
-      "excerpt": "Telegram: So wirbt Russlands Geheimdienst Saboteure an",
-      "url": "https://www.bild.de/politik/inland/telegram-wie-jugendliche-fuer-sabotage-angeworben-werden-6b22b46513d9c2a4b2c3e44c",
-      "publishedAt": "2026-12-17T02:50:06.029Z",
+      "title": "Es gibt jetzt weniger Strafen - Bürgergeld-Blamage",
+      "excerpt": "Nach der Stütze-Reform verhängen die Jobcenter deutlich weniger Strafen.",
+      "url": "https://www.bild.de/politik/inland/trotz-stuetze-reform-jobcenter-verhaengen-viel-weniger-strafen-6b22475d9d5e4c6ef35aa1f5",
+      "publishedAt": "2026-12-17T09:51:02.427Z",
       "category": "POLITIK"
     },
     {
       "source": "BILD.DE",
-      "title": "Umbau der Parteispitze - Posten-Streit bei der SPD",
-      "excerpt": "Die SPD stellt sich neu auf. Doch Zoff in NRW erschwert den Umbau der Parteispitze.",
-      "url": "https://www.bild.de/politik/inland/spd-streit-um-posten-erschwert-die-neuaufstellung-6b2279150a225cf940a8444b",
-      "publishedAt": "2026-12-17T02:50:06.029Z",
+      "title": "Bei Berlin-Neukölln-Wahl - Linken-Chef taucht bei Demo von Israel-Hassern auf",
+      "excerpt": "Ahmed Abed scheitert im ersten Anlauf auf das Bürgermeisteramt in Neukölln.",
+      "url": "https://www.bild.de/politik/inland/berlin-neukoelln-linker-ahmed-abed-scheitert-bei-buergermeister-wahl-6b222a52f68742fe093f1315",
+      "publishedAt": "2026-12-17T09:51:02.427Z",
       "category": "POLITIK"
     },
     {
       "source": "BILD.DE",
-      "title": "Jahrelange Abzocke - Berater-Skandal: Regierung kennt den Schaden nicht",
-      "excerpt": "PwC soll jahrelang öffentliche Auftraggeber überhöht abgerechnet haben.",
-      "url": "https://www.bild.de/politik/inland/jahrelange-berater-abzocke-durch-pwc-regierung-kennt-den-schaden-nicht-6b22632a2390cebdff15faec",
-      "publishedAt": "2026-12-17T02:50:06.029Z",
+      "title": "Mail von Martenstein - Göttliche Grünen-Attacke auf Kubicki",
+      "excerpt": "Lieber Janosch Dahmen, Sie sind ein prominenter Grüner und haben sich zu Wolfgang Kubicki (FDP) und anderen geäußert.",
+      "url": "https://www.bild.de/politik/meinung-kommentare-kolumnen/mail-von-martenstein-goettliche-gruenen-attacke-auf-kubicki-6b230ab52f70ce7336a30a6a",
+      "publishedAt": "2026-12-17T09:51:02.427Z",
       "category": "POLITIK"
     },
     {
       "source": "BILD.DE",
-      "title": "Trump zu Indien-Präsident - „Niemand macht bessere Teppiche als er!“",
-      "excerpt": "Donald Trump erntet Kritik für einen Spruch über Indiens Premier beim G20-Gipfel.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/trumps-spruch-beim-g20-gipfel-niemand-macht-bessere-teppiche-als-modi-6b22a7c32f70ce7336a3037c",
-      "publishedAt": "2026-12-17T02:50:06.029Z",
+      "title": "Veto des US-Präsidenten - Trump blockiert Freigabe geheimer Epstein-Akten",
+      "excerpt": "US-Parlamentarier wollen das Veto gegen ein Gesetz zu Ermittlungsakten überstimmen.",
+      "url": "https://www.bild.de/politik/donald-trump-legt-veto-gegen-gesetz-zu-epstein-akten-ein-6b236b8a2f70ce7336a30c91",
+      "publishedAt": "2026-12-17T09:51:02.427Z",
       "category": "POLITIK"
     },
     {
       "source": "BILD.DE",
-      "title": "Kaum größer als ein Zeigefinger - Polizei warnt vor neuen Mega-Böllern",
-      "excerpt": "Sicherheitsbehörden warnen vor Silvester vor völlig neuen und hochgefährlichen Böllern!",
-      "url": "https://www.bild.de/politik/inland/silvester-polizei-warnt-vor-neuen-mega-boellern-6b2261f9f68742fe093f187a",
-      "publishedAt": "2026-12-17T02:50:06.029Z",
+      "title": "Hernández de Cos - EU ernennt neuen EZB-Chef",
+      "excerpt": "Der Spanier soll 2027 als erster Landsmann die Europäische Zentralbank führen.",
+      "url": "https://www.bild.de/politik/eilmeldung-eu-gipfel-ernennt-hernandez-de-cos-zum-naechsten-ezb-chef-6b23075013d9c2a4b2c3ea3c",
+      "publishedAt": "2026-12-17T09:51:02.427Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "100-Tage-Programm im Realitäts-Check - „Siegmund hat ein Geldproblem“",
+      "excerpt": "Haushaltssperre und Sparpläne könnten AfD-Vorhaben in Sachsen-Anhalt bremsen.",
+      "url": "https://www.bild.de/politik/ulrich-siegmund-20-prozent-des-100-tage-plans-umgesetzt-6b2261b40a225cf940a84032",
+      "publishedAt": "2026-12-17T09:51:02.427Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Zusammen mit Schwesig - Einstimmig nominiert! Heil soll SPD-Chef werden",
+      "excerpt": "Schwesig setzt sich durch und nominiert den früheren Arbeitsminister für die Parteispitze.",
+      "url": "https://www.bild.de/politik/inland/schwesig-und-heil-spd-nominiert-duo-fuer-den-vorsitz-6b22f4de13d9c2a4b2c3e947",
+      "publishedAt": "2026-12-17T09:51:02.427Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "In den USA - Milliardenstrafe für Google nach KI-Offensive",
+      "excerpt": "Rekordstrafe wegen Kinder-Daten! Google wollte US-Schüler mit KI fit für die Zukunft machen.",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/in-den-usa-milliardenstrafe-fuer-google-nach-ki-offensive-6b2300e62bc653ac868272b9",
+      "publishedAt": "2026-12-17T09:51:02.427Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Von BILD gekürt - Gewinner & Verlierer",
+      "excerpt": "Hier gibt es die aktuellen Gewinner und Verlierer des Tages.",
+      "url": "https://www.bild.de/gewinner-verlierer-5c374fa54ae86300019b6bd4",
+      "publishedAt": "2026-12-17T09:51:02.427Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Rückschlag für Sachsen-Regent Kretschmer - Abgeordneter verlässt CDU-Fraktion",
+      "excerpt": "Rückschlag für die Sachsen-CDU um Ministerpräsident Michael Kretschmer!",
+      "url": "https://www.bild.de/politik/inland/rueckschlag-fuer-michael-kretschmer-abgeordneter-verlaesst-cdu-fraktion-6b22f31113d9c2a4b2c3e92c",
+      "publishedAt": "2026-12-17T09:51:02.427Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Union übersah brisantes Detail - Mega-Panne bei der neuen Pflicht-Musterung",
+      "excerpt": "Pistorius und die SPD verwässern die neue Pflicht-Musterung – unbemerkt von der Union.",
+      "url": "https://www.bild.de/politik/inland/bundeswehr-musterung-mega-panne-beim-neuen-wehrdienst-6b228f8d13d9c2a4b2c3de49",
+      "publishedAt": "2026-12-17T09:51:02.427Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Stimmen Merz’ Behauptungen? - Putins Geländegewinn kleiner als Sylt",
+      "excerpt": "Merz Aussagen zu Verlusten Russische Sodaten und kein Geländegewinn in diesem Jahr - was ist dran an diesen Behauptungen? Dieser Fra...",
+      "url": "https://www.bild.de/politik/putins-gelaendegewinn-nicht-mal-so-gross-wie-sylt-6b22c40710ac5a83e014b91b",
+      "publishedAt": "2026-12-17T09:51:02.427Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Fan-Selfie mit Trump - Der glücklichste Politiker beim G20-Gipfel",
+      "excerpt": "Armeniens Premier Nikol Paschinjan hat sich beim Treffen in Florida ein Selfie mit Donald Trump gesichert – und der US-Präsident fei...",
+      "url": "https://www.bild.de/politik/fan-selfie-mit-trump-der-gluecklichste-politiker-beim-g20-gipfel-6b22db6703a87499c1e441bb",
+      "publishedAt": "2026-12-17T09:51:02.427Z",
       "category": "POLITIK"
     },
     {
       "source": "DLF",
-      "title": "Parteien - Schwesig und Heil kandidieren gemeinsam für SPD-Parteivorsitz",
-      "excerpt": "Der frühere Bundesarbeitsminister Heil und Mecklenburg-Vorpommerns Ministerpräsidentin Schwesig wollen die SPD künftig gemeinsam führen. Schwesig gab die gemeinsame Kandidatur am Abend bekannt. Zuvor hatten sich beide im",
-      "url": "https://www.deutschlandfunk.de/schwesig-und-heil-kandidieren-gemeinsam-fuer-spd-parteivorsitz-102.html",
-      "publishedAt": "2026-12-17T02:35:25.000Z",
+      "title": "Maut-Prozess - Ex-Bundesverkehrsminister Scheuer wegen Falschaussage zur Bewährungsstrafe verurteilt",
+      "excerpt": "Der frühere Bundesverkehrsminister Scheuer ist wegen einer Falschaussage im Zusammenhang mit der gescheiterten Pkw-Maut zu einer Bewährungsstrafe verurteilt worden. Nach Überzeugung der Richter am Landgericht Berlin hat ",
+      "url": "https://www.deutschlandfunk.de/ex-bundesverkehrsminister-scheuer-wegen-falschaussage-zur-bewaehrungsstrafe-verurteilt-100.html",
+      "publishedAt": "2026-12-17T09:47:35.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "SPD - Schwesig bekennt sich zur schwarz-roten Koalition",
+      "excerpt": "Die designierte SPD-Vorsitzende Schwesig hat sich zur schwarz-roten Koalition unter Bundeskanzler Merz bekannt.",
+      "url": "https://www.deutschlandfunk.de/schwesig-bekennt-sich-zur-schwarz-roten-koalition-102.html",
+      "publishedAt": "2026-12-17T09:47:35.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Neue Parteispitze - SPD-Politiker signalisieren Unterstützung für Heil und Schwesig - Union fordert Kompromissbereitschaft",
+      "excerpt": "Die SPD zeigt vorsichtige Unterstützung für eine neue Doppelspitze aus dem früheren Bundesarbeitsminister Heil und Mecklenburg-Vorpommerns Ministerpräsidentin Schwesig. Die Gremien der Partei haben nach Schwesig auch Hei",
+      "url": "https://www.deutschlandfunk.de/spd-politiker-signalisieren-unterstuetzung-fuer-heil-und-schwesig-union-fordert-kompromissbereitscha-100.html",
+      "publishedAt": "2026-12-17T09:47:35.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Bundeswehr - Reservistenverband lobt geplantes Reservestärkungsgesetz",
+      "excerpt": "Der Bundestag stimmt heute abschließend über das Reserverstärkungsgesetz ab. Der Entwurf sieht für die Landes- und Bündnisverteidigung insgesamt 460.000 einsatzfähige Soldaten vor, darunter mindestens 200.000 Reservisten",
+      "url": "https://www.deutschlandfunk.de/reservistenverband-lobt-geplantes-reservestaerkungsgesetz-100.html",
+      "publishedAt": "2026-12-17T09:47:35.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Soziales - Zahl der Pflegebedürftigen auf mehr als 6,4 Millionen gestiegen",
+      "excerpt": "Die Zahl der Pflegebedürftigen in Deutschland steigt weiter an.",
+      "url": "https://www.deutschlandfunk.de/zahl-der-pflegebeduerftigen-auf-mehr-als-6-4-millionen-gestiegen-100.html",
+      "publishedAt": "2026-12-17T09:47:35.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Sachsen-Anhalt - Grünen-Politikerin Sziborra-Seidlitz: BSW ist faktisch Partner der AfD",
+      "excerpt": "Die Vorsitzende der Grünen-Landtagsfraktion in Sachsen-Anhalt, Sziborra-Seidlitz, hat dem BSW vorgeworfen, seiner Oppositionsrolle nicht gerecht zu werden. Die BSW-Fraktion sei faktisch bereits ein Partner der AfD, sagte",
+      "url": "https://www.deutschlandfunk.de/gruenen-politikerin-sziborra-seidlitz-bsw-ist-faktisch-partner-der-afd-102.html",
+      "publishedAt": "2026-12-17T09:47:35.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Umweltschutz - Neue Klimaklage aus Peru gegen Energiekonzern RWE",
+      "excerpt": "Auf RWE kommt eine weitere Klage aus Peru zu.",
+      "url": "https://www.deutschlandfunk.de/neue-klimaklage-aus-peru-gegen-energiekonzern-rwe-100.html",
+      "publishedAt": "2026-12-17T09:47:35.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Asien - Kohleausstieg: Südkorea will bis 2040 alle Großkraftwerke abschalten",
+      "excerpt": "Südkorea will bis 2040 alle mit Kohle betriebenen Großkraftwerke im Land schrittweise abschalten.",
+      "url": "https://www.deutschlandfunk.de/kohleausstieg-suedkorea-will-bis-2040-alle-grosskraftwerke-abschalten-100.html",
+      "publishedAt": "2026-12-17T09:47:35.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Migration - BAMF überprüft verstärkt Schutzstatus von Sozialleistungen beziehenden Syrern",
+      "excerpt": "Das Bundesamt für Migration und Flüchtlinge überprüft verstärkt den Schutzstatus von Menschen aus Syrien. Ein Behörden-Sprecher bestätigte dem WDR gleichlautende Medienberichte. Seit Anfang dieser Woche würden zunächst v",
+      "url": "https://www.deutschlandfunk.de/bamf-ueberprueft-verstaerkt-schutzstatus-von-sozialleistungen-beziehenden-syrern-100.html",
+      "publishedAt": "2026-12-17T09:47:35.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Treffen in Brüssel - EU will Beitrittsverhandlungen mit Ukraine voranbringen",
+      "excerpt": "Die Staats- und Regierungschefs der Europäischen Union wollen die Beitrittsverhandlungen mit der Ukraine noch bis Ende des Jahres voranbringen.",
+      "url": "https://www.deutschlandfunk.de/eu-will-beitrittsverhandlungen-mit-ukraine-voranbringen-100.html",
+      "publishedAt": "2026-12-17T09:47:35.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Bundesarchiv - Mehr als 120.000 Anfragen zur NS-Zeit",
+      "excerpt": "Das Bundesarchiv in Berlin verzeichnet deutlich mehr Anfragen zur NS-Vergangenheit einzelner Personen.",
+      "url": "https://www.deutschlandfunk.de/mehr-als-120-000-anfragen-zur-ns-zeit-100.html",
+      "publishedAt": "2026-12-17T09:47:35.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Nahost - Peace Now: Israel treibt Siedlungsbau im Westjordanland voran",
+      "excerpt": "In Israel wirft die Nichtregierungsorganisation Peace Now der neuen Regierung vor, am Siedlungsbau im besetzten Westjordanland festzuhalten.",
+      "url": "https://www.deutschlandfunk.de/peace-now-israel-treibt-siedlungsbau-im-westjordanland-voran-100.html",
+      "publishedAt": "2026-12-17T09:47:35.000Z",
       "category": "NACHRICHTEN"
     },
     {
@@ -158,103 +246,15 @@
       "title": "Koalitions-Probleme - Wirtschaftsweisen-Vorsitzende warnt vor Scheitern von Schwarz-Rot",
       "excerpt": "Die Vorsitzende des Wirtschafts-Sachverständigenrats, Schnitzer, warnt vor der Gefahr eines Bruchs der schwarz-roten Koalition.",
       "url": "https://www.deutschlandfunk.de/wirtschaftsweisen-vorsitzende-warnt-vor-scheitern-von-schwarz-rot-100.html",
-      "publishedAt": "2026-12-17T02:35:25.000Z",
+      "publishedAt": "2026-12-17T09:47:35.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "Kleinkind-Betreuung - Weniger unter Dreijährige in Kitas als vor drei Jahren",
-      "excerpt": "In deutschen Kindertagesstätten werden einer Erhebung zufolge rund 100.000 unter Dreijährige weniger betreut als noch vor drei Jahren.",
-      "url": "https://www.deutschlandfunk.de/weniger-unter-dreijaehrige-in-kitas-als-vor-drei-jahren-100.html",
-      "publishedAt": "2026-12-17T02:35:25.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Brüssel - Spanier de Cos wird neuer EZB-Präsident, Deutscher Brunnermeier wird sein Chefökonom",
-      "excerpt": "Neuer Präsident der Europäischen Zentralbank wird der Spanier Hernández de Cos.",
-      "url": "https://www.deutschlandfunk.de/spanier-de-cos-wird-neuer-ezb-praesident-deutscher-brunnermeier-wird-sein-chefoekonom-102.html",
-      "publishedAt": "2026-12-17T02:35:25.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Ukraine-Krieg - Selenskyj: \"Trump steht auf Russlands Seite\"",
-      "excerpt": "Der ukrainische Staatschef Selenskyj wirft US-Präsident Trump eine Parteinahme für Russland im Ukraine-Krieg vor.",
-      "url": "https://www.deutschlandfunk.de/selenskyj-trump-steht-auf-russlands-seite-102.html",
-      "publishedAt": "2026-12-17T02:35:25.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Vereinte Nationen - UNO-Sicherheitsrat weiter uneins über Guterres-Nachfolge",
-      "excerpt": "Der UNO-Sicherheitsrat hat sich abermals nicht auf eine Nachfolge für den scheidenden Generalsekretär Guterres ‌verständigen können.",
-      "url": "https://www.deutschlandfunk.de/uno-sicherheitsrat-weiter-uneins-ueber-guterres-nachfolge-102.html",
-      "publishedAt": "2026-12-17T02:35:25.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Gebäudemodernisierungsgesetz - Deutsche Umwelthilfe begrüßt EU-Verfahren gegen Deutschland - Wirtschaftsministerium geht von Formalie aus",
-      "excerpt": "Die Deutsche Umwelthilfe hat das EU-Vertragsverletzungsverfahren gegen Deutschland wegen des Gebäudemodernisierungsgesetzes begrüßt. Die EU-Kommission hatte die Regelungen für Neu- und Bestandsgebäude in Deutschland als ",
-      "url": "https://www.deutschlandfunk.de/deutsche-umwelthilfe-begruesst-eu-verfahren-gegen-deutschland-wirtschaftsministerium-geht-von-formal-102.html",
-      "publishedAt": "2026-12-17T02:35:25.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Medienpolitik - AfD in Brandenburg strebt ebenfalls Kündigung von Rundfunkstaatsverträgen an",
-      "excerpt": "Nach Sachsen-Anhalt strebt auch die AfD-Landtagsfraktion in Brandenburg eine Kündigung der Rundfunk- und Medienstaatsverträge an.",
-      "url": "https://www.deutschlandfunk.de/afd-in-brandenburg-strebt-ebenfalls-kuendigung-von-rundfunkstaatsvertraegen-an-106.html",
-      "publishedAt": "2026-12-17T02:35:25.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Sachsen-Anhalt - Breite Kritik an geplanter Kündigung der Medienstaatsverträge",
-      "excerpt": "Die geplante Kündigung der Medienstaatsverträge durch Sachsen-Anhalt ist auf breite Kritik gestoßen. MDR-Intendant Ludwig warf der AfD vor, den öffentlich-rechtlichen Rundfunk unter dem Anschein von Reformen zerschlagen ",
-      "url": "https://www.deutschlandfunk.de/breite-kritik-an-geplanter-kuendigung-der-medienstaatsvertraege-108.html",
-      "publishedAt": "2026-12-17T02:35:25.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Künstliche Intelligenz - Google stellt Suchmachschine ohne KI für US-Schulen bereit",
-      "excerpt": "In den USA hat Google im Streit um den Einsatz von Künstlicher Intelligenz an Schulen einen Vergleich mit der Handelsaufsicht FTC geschlossen.",
-      "url": "https://www.deutschlandfunk.de/google-stellt-suchmachschine-ohne-ki-fuer-us-schulen-bereit-100.html",
-      "publishedAt": "2026-12-17T02:35:25.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Bundeswehr - Bundestagsausschuss bewilligt weitere Rüstungsprojekte für knapp 21 Milliarden Euro",
-      "excerpt": "Der Haushaltsausschuss des Bundestags hat weitere Rüstungsprojekte gebilligt.",
-      "url": "https://www.deutschlandfunk.de/bundestagsausschuss-bewilligt-weitere-ruestungsprojekte-fuer-knapp-21-milliarden-euro-108.html",
-      "publishedAt": "2026-12-17T02:35:25.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Verkehrspolitik - Mehr Kontrolle - Bundestags-Ausschüsse stimmen Vereinbarung mit Bahn zu",
-      "excerpt": "Neue Vorgaben für die Bahn sollen dafür sorgen, dass die staatlichen Milliarden-Investitionen in das Unternehmen sichtbare Verbesserungen auf der Schiene bringen.",
-      "url": "https://www.deutschlandfunk.de/mehr-kontrolle-bundestags-ausschuesse-stimmen-vereinbarung-mit-bahn-zu-104.html",
-      "publishedAt": "2026-12-17T02:35:25.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "EU - Brüssel fordert Ende von Rabattverbot für rezeptpflichtige Medikamente",
-      "excerpt": "Die EU-Kommission hat die Bundesregierung aufgefordert, Apotheken Rabatte auf rezeptpflichtige Arzneimittel zu erlauben.",
-      "url": "https://www.deutschlandfunk.de/bruessel-fordert-ende-von-rabattverbot-fuer-rezeptpflichtige-medikamente-106.html",
-      "publishedAt": "2026-12-17T02:35:25.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Digitalisierung - Autofahrer können ab sofort ihren Führerschein digital vorzeigen - etwa bei Polizeikontrollen",
-      "excerpt": "Autofahrer dürfen ihre Fahrerlaubnis fortan auch digital vorzeigen – zum Beispiel bei Polizeikontrollen.",
-      "url": "https://www.deutschlandfunk.de/autofahrer-koennen-ab-sofort-ihren-fuehrerschein-digital-vorzeigen-etwa-bei-polizeikontrollen-102.html",
-      "publishedAt": "2026-12-17T02:35:25.000Z",
+      "title": "USA - Präsident Trump legt Veto gegen Gesetz zur Epstein-Aufarbeitung ein",
+      "excerpt": "US-Präsident Trump hat sein Veto gegen ein Gesetz zur weiteren Aufarbeitung des Skandals rund um den verstorbenen Sexualstraftäter Jeffrey Epstein eingelegt.",
+      "url": "https://www.deutschlandfunk.de/praesident-trump-legt-veto-gegen-gesetz-zur-epstein-aufarbeitung-ein-100.html",
+      "publishedAt": "2026-12-17T09:47:35.000Z",
       "category": "NACHRICHTEN"
     },
     {
@@ -262,32 +262,216 @@
       "title": "Wohnungsmarkt - Bundestag entscheidet über besseren Mieterschutz",
       "excerpt": "Der Bundestag berät heute abschließend über ein Reformpaket für besseren Mieterschutz.",
       "url": "https://www.deutschlandfunk.de/bundestag-entscheidet-ueber-besseren-mieterschutz-100.html",
-      "publishedAt": "2026-12-17T02:35:25.000Z",
+      "publishedAt": "2026-12-17T09:47:35.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "Geldpolitik - Hohe Inflation: EZB steht vor dritter Zinserhöhung 2026",
+      "title": "Geldpolitik - Anhaltende Inflation: EZB womöglich vor dritter Leitzins-Erhöhung des Jahres",
       "excerpt": "Die Europäische Zentralbank entscheidet heute, ob sie angesichts der steigenden Verbraucherpreise zum dritten Mal in diesem Jahr die Leitzinsen erhöht.",
-      "url": "https://www.deutschlandfunk.de/hohe-inflation-ezb-steht-vor-dritter-zinserhoehung-100.html",
-      "publishedAt": "2026-12-17T02:35:25.000Z",
+      "url": "https://www.deutschlandfunk.de/anhaltende-inflation-ezb-womoeglich-vor-dritter-leitzins-erhoehung-des-jahres-100.html",
+      "publishedAt": "2026-12-17T09:47:35.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "Neue AfD-Regierung - Aufregung um drohendes Aus für Frauenhäuser in Sachsen-Anhalt",
-      "excerpt": "Die CDU-Parteivize Breher hat ein mögliches Aus für Frauenhäuser in Sachsen-Anhalt als völlig inakzeptabel bezeichnet.",
-      "url": "https://www.deutschlandfunk.de/aufregung-um-drohendes-aus-fuer-frauenhaeuser-in-sachsen-anhalt-102.html",
-      "publishedAt": "2026-12-17T02:35:25.000Z",
+      "title": "Brüssel - Spanier de Cos wird neuer EZB-Präsident, Deutscher Brunnermeier wird sein Chefökonom",
+      "excerpt": "Neuer Präsident der Europäischen Zentralbank wird der Spanier Hernández de Cos.",
+      "url": "https://www.deutschlandfunk.de/spanier-de-cos-wird-neuer-ezb-praesident-deutscher-brunnermeier-wird-sein-chefoekonom-102.html",
+      "publishedAt": "2026-12-17T09:47:35.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "Umweltverschmutzung durch PFAS - Forschende entwickeln biologische Methode, um eine sogenannte Ewigkeitschemikalie aus Wasser zu entfernen",
-      "excerpt": "Ein Forschungsteam aus Kanada hat eine biologische Methode entwickelt, um eine bestimmte sogenannte Ewigkeitschemikalie aus Wasser zu entfernen. PFAS-Chemikalien sind in zahlreichen Alltagsprodukten wie etwa wasserabweis",
-      "url": "https://www.deutschlandfunk.de/forschende-entwickeln-biologische-methode-um-eine-sogenannte-ewigkeitschemikalie-aus-wasser-zu-entfe-106.html",
-      "publishedAt": "2026-12-17T02:35:25.000Z",
+      "title": "Psychische Gesundheit - Italien beschließt Social-Media-Verbot für unter 13-Jährige",
+      "excerpt": "Italien hat ein Social-Media-Verbot für unter 13-Jährige erlassen.",
+      "url": "https://www.deutschlandfunk.de/italien-beschliesst-social-media-verbot-fuer-unter-13-jaehrige-100.html",
+      "publishedAt": "2026-12-17T09:47:35.000Z",
       "category": "NACHRICHTEN"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Offener Brief für ein AfD-Verbot: „Tun Sie es jetzt, solange es noch geht“",
+      "excerpt": "Hape Kerkeling, Luisa Neubauer und über 100 weitere Prominente fordern die sofortige Vorbereitung eines AfD-Verbots. Der Bundesrat stimmt am Freitag ab. mehr...",
+      "url": "https://taz.de/Offener-Brief-fuer-ein-AfD-Verbot/!6239311/",
+      "publishedAt": "2026-12-17T09:45:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Erhebung des Statistischen Bundesamts: Zahl der Pflegebedürftigen deutlich gestiegen",
+      "excerpt": "Zum Jahresende 2025 waren rund 6,4 Millionen Menschen in Deutschland pflegebedürftig. Viele von ihnen wurden zu Hause versorgt. mehr...",
+      "url": "https://taz.de/Zahl-der-Pflegebeduerftigen-deutlich-gestiegen/!6239319/",
+      "publishedAt": "2026-12-17T09:41:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "SPIEGEL.DE",
+      "title": "Fentanyl: Carsten Linnemann warnt vor Krise",
+      "excerpt": "»Kleinste Mengen können zum Tod führen«: Synthetische Drogen wie Fentanyl breiten sich in Deutschland aus. Die Bundesregierung will nach SPIEGEL-Informationen den Kampf dagegen verschärfen.",
+      "url": "https://www.spiegel.de/politik/deutschland/fentanyl-carsten-linnemann-warnt-vor-krise-a-5a47db99-a0ed-428a-b078-4fff85967b75#ref=rss",
+      "publishedAt": "2026-12-17T09:41:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Reformpaket für mehr Mieterschutz: Bundestag verschärft Mietrecht",
+      "excerpt": "Der Bundestag hat ein Reformpaket für einen besseren Mieterschutz beschlossen. Vorgesehen sind etwa strengere Regeln für Indexmieten, Kurzzeit-Mietverträge und die Vermietung möbilierter Wohnungen.",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-mietrecht-aenderungen-100.html",
+      "publishedAt": "2026-12-17T09:37:40.000Z",
+      "category": "INNENPOLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Schwesig stellt sich hinter Koalition und Kanzler",
+      "excerpt": "Als Ministerpräsidentin hat Schwesig wiederholt Kritik an der Bundesregierung und Kanzler Merz geübt. Als voraussichtlich künftige SPD-Chefin bekennt sie sich nun zur Koalition - und kritisiert öffentlich ausgetragene De",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-schwesig-100.html",
+      "publishedAt": "2026-12-17T09:08:27.000Z",
+      "category": "INNENPOLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Urteil im Maut-Prozess: Scheuer wegen Falschaussage verurteilt",
+      "excerpt": "Andreas Scheuer ist zu einer Bewährungsstrafe verurteilt worden. Nach Überzeugung des Gerichts hat er zur gescheiterten Pkw-Maut falsche Aussagen gemacht. mehr...",
+      "url": "https://taz.de/Urteil-im-Maut-Prozess/!6239313/",
+      "publishedAt": "2026-12-17T09:00:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "SPIEGEL.DE",
+      "title": "Schwarz-rote Koalition: Union fordert künftige SPD-Führung zur Kompromissbereitschaft auf",
+      "excerpt": "Nach der Nominierung der neuen SPD-Doppelspitze fordern CDU und CSU Reformbereitschaft. Fraktionschef Thorsten Frei rechnet nicht mit einfacheren Gesprächen, hält eine Einigung aber für möglich.",
+      "url": "https://www.spiegel.de/politik/schwarz-rote-koalition-union-fordert-kuenftige-spd-fuehrung-zur-kompromissbereitschaft-auf-a-be8525ca-d73e-4490-a56d-66f25ad28079#ref=rss",
+      "publishedAt": "2026-12-17T08:32:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Nach dem Sturz des Assad-Regimes: BAMF will Schutzstatus von Syrern strenger prüfen",
+      "excerpt": "Rund eine Million Menschen aus Syrien leben in Deutschland. Sie flohen vor dem Bürgerkrieg unter Assad. Einem Teil droht nun womöglich die Abschiebung. mehr...",
+      "url": "https://taz.de/Nach-dem-Sturz-des-Assad-Regimes/!6239299/",
+      "publishedAt": "2026-12-17T08:28:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Haushaltskürzungen in Sachsen-Anhalt: Frauenhäuser vorerst sicher",
+      "excerpt": "Zuletzt drohte Ministerpräsident Ulrich Siegmund (AfD), Gelder für Frauenhäuser einzukürzen. Nun hat er die Finanzierung trotz Haushaltssperre zugesagt. mehr...",
+      "url": "https://taz.de/Haushaltskuerzungen-in-Sachsen-Anhalt/!6239291/",
+      "publishedAt": "2026-12-17T08:25:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Medienstaatsverträge in Sachsen-Anhalt: Siegmund, der Blender",
+      "excerpt": "Ein Ministerium eingespart, Medienstaatsverträge gekündigt und, und, und. All das hat die neue AfD-Regierung schon geschafft. Richtig? Falsch! mehr...",
+      "url": "https://taz.de/Medienstaatsvertraege-in-Sachsen-Anhalt/!6239225/",
+      "publishedAt": "2026-12-17T08:12:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Heil für Co-Vorsitz der SPD nominiert: SPD soll führende Kraft der Mitte werden",
+      "excerpt": "Nach langem Ringen steht fest: Manuela Schwesig und Hubertus Heil sollen die SPD aus der Krise führen. Die Messlatte legt Schwesig schon mal hoch. mehr...",
+      "url": "https://taz.de/Heil-fuer-Ko-Vorsitz-der-SPD-nominiert/!6239292/",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Bilanz des SC Freiburg: Entwicklungsprünge und Quantensprünge",
+      "excerpt": "Der SC Freiburg ist mittlerweile in der Lage, in drei Wettbewerben vorne mit dabei zu sein. In der Conference League können sie nun vorzeitig weiterkommen. mehr...",
+      "url": "https://taz.de/Bilanz-des-SC-Freiburg/!6239019/",
+      "publishedAt": "2026-12-17T07:41:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Was kann die AfD in der Bildungspolitik in Sachsen-Anhalt ändern?",
+      "excerpt": "Mehr Bismarck, weniger Hitler; Inklusion abschaffen und Unterricht zu Hause. In Sachen Bildungspolitik hat die AfD in Sachsen-Anhalt viele Pläne. Doch nicht alle sind rechtlich umsetzbar. Von Max Bauer und Alexandra Tade",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-bildung-100.html",
+      "publishedAt": "2026-12-17T07:27:17.000Z",
+      "category": "INNENPOLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Epstein-Akten: Trump legt Veto gegen Gesetz zur Aufarbeitung ein",
+      "excerpt": "Vor einem Jahr unterschrieb Trump unter Druck ein Gesetz zur Freigabe der Epstein-Akten. Einem neuen Gesetz zur Aufarbeitung schiebt er nun einen Riegel vor. mehr...",
+      "url": "https://taz.de/Epstein-Akten/!6239288/",
+      "publishedAt": "2026-12-17T07:03:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "SPIEGEL.DE",
+      "title": "Manuela Schwesig: Wie gefährlich die designierte SPD-Chefin für die Koalition ist",
+      "excerpt": "Manuela Schwesig ist die neue starke Frau der SPD. In der Union stellen sie sich auf noch mehr Streit ein. Selbst den Bruch des Bündnisses halten manche für möglich.",
+      "url": "https://www.spiegel.de/politik/deutschland/manuela-schwesig-wie-gefaehrlich-die-designierte-spd-chefin-fuer-die-koalition-ist-a-3a26aecc-62c0-4c66-804f-00e820ce68b3#ref=rss",
+      "publishedAt": "2026-12-17T07:02:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Erinnerungskultur in Deutschland: Wer Auschwitz begreifen will, muss Israel mitdenken",
+      "excerpt": "Tote Juden zu ehren, hat Deutschland in seiner Erinnerungskultur gelernt. Und die lebenden? Eine Replik auf einen taz-Text von Charlotte Wiedemann. mehr...",
+      "url": "https://taz.de/Erinnerungskultur-in-Deutschland/!6238959/",
+      "publishedAt": "2026-12-17T06:50:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "11KM-Podcast: AfD und Hells Angels: Wie tief sind die Verbindungen?",
+      "excerpt": "Was machen führende Mitglieder der Hells Angels auf einer AfD-Wahlparty? Und welche Überschneidungen gibt es zwischen den Rockern und der gewaltbereiten Neonazi-Szene? Der Podcast 11KM sucht Antworten.",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/podcast-11km-hells-angels-afd-100.html",
+      "publishedAt": "2026-12-17T06:41:35.000Z",
+      "category": "INNENPOLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Trump legt Veto gegen Gesetz zur Freigabe weiterer Epstein-Akten ein",
+      "excerpt": "US-Präsident Trump hat sein Veto gegen ein Gesetz zur Aufarbeitung des Epstein-Skandals eingelegt - und stellt sich damit gegen den Kongress. Das Veto ist ein seltener Vorgang und könnte den Druck auf Trump im Epstein-Fa",
+      "url": "https://www.tagesschau.de/ausland/amerika/trump-epstein-gesetz-veto-100.html",
+      "publishedAt": "2026-12-17T06:39:32.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Identitäre Bewegung: Das Spendennetzwerk des Martin Sellner",
+      "excerpt": "Der „Remigrations“-Vordenker Martin Sellner unterhält ein lukratives Spendennetzwerk. Wer steckt hinter den Finanzströmen? mehr...",
+      "url": "https://taz.de/Identitaere-Bewegung/!6239206/",
+      "publishedAt": "2026-12-17T06:05:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Ohne Haushalt geht's ganz schnell beim EU-Gipfel in Brüssel",
+      "excerpt": "Statt sich tage- und nächtelang über den EU-Haushalt zu streiten, war es ein ungewöhnlicher Kurz-Gipfel in Brüssel: Themen waren die Beitrittsverhandlungen mit der Ukraine und das neue Handelsabkommen mit Indien. Von J.-",
+      "url": "https://www.tagesschau.de/ausland/eu-gipfel-ukraine-136.html",
+      "publishedAt": "2026-12-17T05:35:21.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Energieriese RWE wird von vier Menschen aus Peru verklagt",
+      "excerpt": "Vier Menschen aus Peru reichen in dieser Woche eine neue Klimaklage gegen RWE ein. Sie fordern, dass der Energiekonzern für den Schutz vor einer möglichen Flutkatastrophe durch einen Gletschersee zahlen muss. Von Janina ",
+      "url": "https://www.tagesschau.de/wissen/klima/klage-rwe-klima-100.html",
+      "publishedAt": "2026-12-17T05:00:28.000Z",
+      "category": "KLIMA & UMWELT"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "EU-Gipfel: Beitrittsverhandlungen mit Ukraine sollen weiter vorangehen",
+      "excerpt": "Die Staats- und Regierungschefs der Europäischen Union haben sich darauf geeinigt, den Beitrittsprozess der Ukraine weiter voranzubringen. Doch ein Beitritt vor Kriegsende gilt als politisch kaum vorstellbar.",
+      "url": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html",
+      "publishedAt": "2026-12-17T04:41:32.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "SPIEGEL.DE",
+      "title": "News: Urteil gegen Andreas Scheuer, Howard Lutnick vor US-Kongress, Manuela Schwesigs Pläne für die SPD",
+      "excerpt": "Ex-Verkehrsminister Andreas Scheuer erwartet sein Urteil. US-Handelsminister Howard Lutnick muss über Nvidia aussagen. Und die designierte SPD-Chefin Manuela Schwesig könnte die Koalition aufmischen. Das ist die Lage am ",
+      "url": "https://www.spiegel.de/politik/deutschland/news-urteil-gegen-andreas-scheuer-howard-lutnick-vor-us-kongress-manuela-schwesigs-plaene-fuer-die-spd-a-c77b434c-52df-4051-9ff1-0ca0c11c1a14#ref=rss",
+      "publishedAt": "2026-12-17T04:35:00.000Z",
+      "category": "POLITIK"
     },
     {
       "source": "TAGESSCHAU.DE",
@@ -300,17 +484,9 @@
     {
       "source": "TAGESSCHAU.DE",
       "title": "UN-Sicherheitsrat uneinig über Guterres-Nachfolge",
-      "excerpt": "Der Sicherheitsrat der Vereinten Nationen gilt in den großen Konflikten als blockiert. Auch die Bestimmung eines Nachfolgers für das höchste Diplomatenamt der Welt will nicht gelingen.",
+      "excerpt": "Der Sicherheitsrat der Vereinten Nationen gilt in den großen Konflikten als blockiert. Auch auf die Nachfolge für den UN-Spitzenposten kann sich das Gremium weiterhin nicht einigen.",
       "url": "https://www.tagesschau.de/ausland/amerika/un-generalsekretaer-122.html",
       "publishedAt": "2026-12-17T00:12:23.000Z",
-      "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "UN-Soldaten bei israelischem Beschuss getötet",
-      "excerpt": "In Syrien sind vier UN-Soldaten bei israelischem Beschuss getötet worden. Die israelische Armee sprach von einem \"unbeabsichtigten Treffer\" der UN-Einrichtung, der nun untersucht werde. Syrien wirft Israel einen \"Bruch d",
-      "url": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html",
-      "publishedAt": "2026-12-16T23:08:28.000Z",
       "category": "AUSLANDSPOLITIK"
     },
     {
@@ -328,14 +504,6 @@
       "url": "https://www.spiegel.de/politik/spd-machtkampf-um-hubertus-heil-als-co-parteichef-belastet-partei-a-082530cf-676d-480e-b3dd-d6d91051a62f#ref=rss",
       "publishedAt": "2026-12-16T19:30:00.000Z",
       "category": "POLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "Neuwahlen in der Ukraine? Putins Dauerthema - und Selenskyjs Konter",
-      "excerpt": "Die Forderung nach Neuwahlen in der Ukraine gehört zu den Dauerbrennern bei Russlands Präsident Putin. Ebenso oft hat Ukraines Präsident Selenskyj diese angeboten - aber unter Bedingungen, die nicht nur Putin übergeht. V",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-selenskyj-angebot-ruecktritt-100.html",
-      "publishedAt": "2026-12-16T18:37:22.000Z",
-      "category": "AUSLANDSPOLITIK"
     },
     {
       "source": "TAZ.DE",
@@ -386,22 +554,6 @@
       "category": "POLITIK"
     },
     {
-      "source": "TAZ.DE",
-      "title": "Gen Z Decoded: Wie sieht Gen Z ihre Zukunft?",
-      "excerpt": "Klimakrise, Krieg, steigende Kosten – aber auch neue Möglichkeiten: Kathi und Sophie erzählen, was ihnen Sorgen macht und worauf sie sich freuen. mehr...",
-      "url": "https://taz.de/Gen-Z-Decoded/!6238984/",
-      "publishedAt": "2026-12-16T18:06:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "Streit über Gedenkfeier für Holocaust-Überlebende Kolinka",
-      "excerpt": "Frankreich ehrt die verstorbene Holocaust-Zeitzeugin Ginette Kolinka am Donnerstag mit einer Gedenkfeier. Doch dass auch Vertreter des rechtsnationalen Rassemblement National eingeladen sind, empört ihre Familie. Von Jul",
-      "url": "https://www.tagesschau.de/ausland/europa/holocaust-ueberlebende-feier-frankreich-100.html",
-      "publishedAt": "2026-12-16T17:43:45.000Z",
-      "category": "AUSLANDSPOLITIK"
-    },
-    {
       "source": "TAGESSCHAU.DE",
       "title": "Afghanistan-Aufnahmeprogramm: Weitere Familien durften einreisen",
       "excerpt": "Nach wie vor sind die Aufnahmeprogramme für gefährdete Menschen aus Afghanistan nicht abgeschlossen. Nun durften weitere vier Familien und eine Frau nach Deutschland einreisen. Mehrere Hundert warten weiterhin. Von Claud",
@@ -419,26 +571,10 @@
     },
     {
       "source": "TAZ.DE",
-      "title": "Zukünftiger EZB-Chef Hernández de Cos: Herr über den Euro",
-      "excerpt": "Mit Pablo Hernández de Cos übernimmt ein Spanier die Führung der Europäischen Zentralbank. Er verfolgt einen anderen Ansatz als seine Vorgängerin. mehr...",
-      "url": "https://taz.de/Neuer-EZB-Chef-Pablo-Hernandez-de-Cos-Er-verfolgt-einen-anderen-Ansatz-als-Lagarde/!6239094/",
-      "publishedAt": "2026-12-16T17:20:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
       "title": "Der Auslands-Podcast der taz: Wer ist der neue Herausforderer von Marine Le Pen?",
       "excerpt": "Er mag Punk, ist ultraliberal und inszeniert sich gerne auf Instagram als Held. Lisnard ist zum Überraschungsstar im Präsidentschaftsrennen geworden. mehr...",
       "url": "https://taz.de/Der-Auslands-Podcast-der-taz/!6238888/",
       "publishedAt": "2026-12-16T17:14:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Frauenhäuser in Sachsen-Anhalt: Diese Verunsicherung ist Absicht",
-      "excerpt": "Kurz nach Amtsantritt stellt die rechtsextreme AfD-Landesregierung den Schutz gewaltbetroffener Frauen infrage. Zivilgesellschaftliche Strukturen müssen abgesichert werden. mehr...",
-      "url": "https://taz.de/Frauenhaeuser-in-Sachsen-Anhalt/!6239050/",
-      "publishedAt": "2026-12-16T16:48:00.000Z",
       "category": "POLITIK"
     },
     {
@@ -466,38 +602,6 @@
       "category": "INNENPOLITIK"
     },
     {
-      "source": "TAZ.DE",
-      "title": "Energieversorgung im Winter: Gasspeicher sollen nie wieder so leer sein",
-      "excerpt": "Die niedrigen Füllstände zeigen Schwächen der bisherigen Vorsorge. Nun diskutiert die Politik Lieferpflichten und eine Reserve für künftige Krisen. mehr...",
-      "url": "https://taz.de/Energieversorgung-im-Winter/!6238982/",
-      "publishedAt": "2026-12-16T15:46:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Südafrika: Allmählich verliert der ANC die Kontrolle",
-      "excerpt": "Nach ihrer Niederlage bei den Kommunalwahlen fährt Südafrikas historische Befreiungsbewegung einen Schlingerkurs. Eine Regierungskrise rückt näher. mehr...",
-      "url": "https://taz.de/Politische-Spannungen-in-Suedafrika/!6238379/",
-      "publishedAt": "2026-12-16T15:26:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Kampf gegen Homosexualität in Ghana: Schwulenhatz in Endlosschleife",
-      "excerpt": "Ghanas Parlament hat schon wieder ein Gesetz zur Kriminalisierung von Homosexualität verabschiedet. Unterschreibt es der Präsident diesmal? mehr...",
-      "url": "https://taz.de/Kampf-gegen-Homosexualitaet-in-Ghana/!6239008/",
-      "publishedAt": "2026-12-16T15:18:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "BBC-Krise: Die TV-Gebühr wird zur britischen Bürgerpflicht",
-      "excerpt": "Großbritanniens Labour-Regierung will die bestehende BBC-Gebühr abschaffen. An ihre Stelle soll eine Mediengebühr treten, die alle zahlen müssen. mehr...",
-      "url": "https://taz.de/Labour-will-BBC-Gebuehr-abschaffen-Dafuer-soll-eine-Mediengebuehr-kommen-die-alle-zahlen-muessen/!6239021/",
-      "publishedAt": "2026-12-16T15:11:00.000Z",
-      "category": "POLITIK"
-    },
-    {
       "source": "SPIEGEL.DE",
       "title": "Bundeswehr: Haushälter stoppen zwei Rüstungsprojekte – und machen Pistorius strengere Vorgaben",
       "excerpt": "Der Bundestag nimmt die Industrie an die Kandare und blockiert zwei Beschaffungsvorhaben. Ein Hersteller hat schadhafte Fahrzeuge geliefert, der andere den Preis drastisch erhöht.",
@@ -519,38 +623,6 @@
       "excerpt": "Die AfD nennt es ihre »erste Amtshandlung«, das BSW hat zur Mehrheit verholfen: In Sachsen-Anhalt sollen die Rundfunk- und Medienstaatsverträge zu Ende 2029 gekündigt werden. Aber kann man den MDR so einfach zerschlagen?",
       "url": "https://www.spiegel.de/politik/deutschland/medienstaatsvertraege-in-sachsen-anhalt-kann-die-afd-den-mdr-zerschlagen-a-a0b4785f-db02-49c6-bba6-009a2ad65cec#ref=rss",
       "publishedAt": "2026-12-16T14:59:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Neue SPD-Spitze: Hubertus Heil, der Quotenmann",
-      "excerpt": "Hubertus Heil wird der Mann an Manuelas Schwesigs Seite. Diese Doppelspitze eröffnet der SPD die Chance, sich neu aufzustellen. mehr...",
-      "url": "https://taz.de/Neue-SPD-Spitze/!6233937/",
-      "publishedAt": "2026-12-16T14:52:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "EU-Arbeitsrecht: Pläne für KI im Job erzürnen Arbeitgeber und Gewerkschaften",
-      "excerpt": "Brüssel will Kündigungen per KI verbieten und das Recht auf Offline-Zeit stärken. Doch Gewerkschaften fürchten auch zusätzliche KI-Überwachung. mehr...",
-      "url": "https://taz.de/EU-Arbeitsrecht/!6238976/",
-      "publishedAt": "2026-12-16T14:44:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Profidebüt von Boxerin Imane Khelif: Sie schlägt zurück",
-      "excerpt": "Imane Khelif, angefeindete Boxolympiasiegerin von 2024, gibt in Paris ihr Debüt bei den Profis. In zwei Jahren will die Algerierin Weltmeisterin sein. mehr...",
-      "url": "https://taz.de/Profidebuet-von-Boxerin-Imane-Khelif/!6238986/",
-      "publishedAt": "2026-12-16T14:32:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Pressefreiheit: Israel hält die meisten Journalisten ohne Anklage fest",
-      "excerpt": "In Israel erlaubt die „Administrativhaft“ eine Inhaftierung ohne Anklage. Weltweit hält nur China insgesamt mehr Pressevertreter gefangen. mehr...",
-      "url": "https://taz.de/Pressefreiheit/!6239141/",
-      "publishedAt": "2026-12-16T14:30:00.000Z",
       "category": "POLITIK"
     },
     {
@@ -682,14 +754,6 @@
       "category": "INNENPOLITIK"
     },
     {
-      "source": "SPIEGEL.DE",
-      "title": "News: EU-Freihandelsabkommen mit Indien, SPD sucht Doppelspitze, Bundeswehr soll Frühwarnsatelliten bekommen",
-      "excerpt": "Die EU unterzeichnet ein Freihandelsabkommen mit Indien. Die SPD sucht weiter nach einer Spitze neben Manuela Schwesig. Und die Bundeswehr soll zwei Satelliten zur Früherkennung von Raketenangriffen bekommen. Das ist die",
-      "url": "https://www.spiegel.de/politik/deutschland/news-eu-freihandelsabkommen-mit-indien-spd-sucht-nach-doppelspitze-bundeswehr-soll-fruehwarnsatelliten-bekommen-a-be41c798-6b18-4d1a-909b-40fd6c214b7c#ref=rss",
-      "publishedAt": "2026-12-16T04:30:00.000Z",
-      "category": "POLITIK"
-    },
-    {
       "source": "TAGESSCHAU.DE",
       "title": "Sachsen-Anhalt: Worum es beim AfD-Antrag zu Medien geht",
       "excerpt": "Die AfD-Fraktion in Sachsen-Anhalt beantragt, dass Ministerpräsident Siegmund sieben medienrechtliche Staatsverträge kündigen soll. Was ist damit gemeint und welche Auswirkungen hätte der Beschluss? Von Frank Bräutigam.",
@@ -728,30 +792,6 @@
       "url": "https://www.tagesschau.de/ausland/europa/eu-parlament-verbrenner-aus-106.html",
       "publishedAt": "2026-12-15T17:53:49.000Z",
       "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "SPIEGEL.DE",
-      "title": "G20-Gipfel: Friedrich Merz findet klare Worte zu Russlands Angriffskrieg",
-      "excerpt": "Rüffel für Russland: In Florida fand der Kanzler Worte, die international auf Anerkennung stießen. Was kann Friedrich Merz vom G20-Gipfel mit nach Hause nehmen? Eindrücke von SPIEGEL-Redakteurin Marina Kormbaki.",
-      "url": "https://www.spiegel.de/politik/g20-gipfel-friedrich-merz-findet-klare-worte-zu-russlands-angriffskrieg-a-0be0e8af-125b-4feb-bb73-740f2978a657#ref=rss",
-      "publishedAt": "2026-12-15T17:31:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "SPIEGEL.DE",
-      "title": "Sachsen-Anhalt: Was Ulrich Siegmunds erste Regierungserklärung offenbart",
-      "excerpt": "In seiner ersten Regierungserklärung hat AfD-Ministerpräsident Ulrich Siegmund eine »Koordinierungsstelle Remigration« angekündigt und die politische Konkurrenz zu Gesprächen eingeladen. Einschätzungen von SPIEGEL-Redakt",
-      "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-was-ulrich-siegmunds-erste-regierungserklaerung-offenbart-a-3ccf6aa4-30f3-41ef-b53f-e58a45fe99fc#ref=rss",
-      "publishedAt": "2026-12-15T17:15:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "SPIEGEL.DE",
-      "title": "News des Tages: Ulrich Siegmund, Reform des Gesundheitssystems, Spahns Maskendeals",
-      "excerpt": "AfD-Ministerpräsident Siegmund floskelt sich durch seine erste Regierungserklärung. Die reformmüde Koalition muss das marode Gesundheitssystem retten. Und: Der Bund kommt bei Spahns Maskendeals wohl glimpflich davon. Das",
-      "url": "https://www.spiegel.de/politik/deutschland/news-des-tages-ulrich-siegmunds-erste-regierungserklaerung-reform-des-gesundheitssystems-spahns-maskendeals-vor-gericht-a-ff6eb0c9-dea5-4a98-b6ec-036779bdde29#ref=rss",
-      "publishedAt": "2026-12-15T17:08:00.000Z",
-      "category": "POLITIK"
     },
     {
       "source": "TAGESSCHAU.DE",
@@ -795,43 +835,11 @@
     },
     {
       "source": "TAGESSCHAU.DE",
-      "title": "Dobrindt will Vergesellschaftungen per Gesetz erschweren",
-      "excerpt": "Bundesinnenminister Dobrindt will per Gesetz verhindern, dass Länderregierungen privates Wohneigentum vergesellschaften können. Dafür plant er, am Mittwoch das sogenannte Investitionsschutzgesetz ins Bundeskabinett einzu",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-gesetz-gegen-enteignung-von-wohnungen-100.html",
-      "publishedAt": "2026-12-15T11:05:17.000Z",
-      "category": "INNENPOLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "Sachsen-Anhalt: Siegmund will Gendersprache verbieten und viel sparen",
-      "excerpt": "Knappe Kassen, Lehrpläne, Migration, Gendersprache: Sachsen-Anhalts Ministerpräsident Siegmund von der AfD hat das Land auf erhebliche Veränderungen eingestimmt. Schwerpunkt seiner Regierungserklärung aber war die Hausha",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/siegmund-regierungserklaerung-afd-magdeburg-100.html",
-      "publishedAt": "2026-12-15T10:45:00.000Z",
-      "category": "INNENPOLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "Wie AfD-Chefin Weidel von Siegmunds Erfolg profitieren will",
-      "excerpt": "Beim Erfolg von Ulrich Siegmund demonstriert AfD-Chefin Weidel Nähe - und markiert zugleich ihren Führungsanspruch in der Partei. Die Vorbereitungen für das Superwahljahr 2029 laufen bereits. Von Kilian Pfeffer.",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-weidel-siegmund-100.html",
-      "publishedAt": "2026-12-15T09:48:05.000Z",
-      "category": "INNENPOLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
       "title": "EU-Parlament stimmt ab: Mehr Zeit für den Abschied vom Verbrenner?",
       "excerpt": "Während die EU-Staaten noch nach einer gemeinsamen Position suchen, will sich das EU-Parlament heute festlegen: Die Abgeordneten entscheiden über ihre Position bei der Abkehr vom \"Verbrenner-Aus\". Von Sarah López.",
       "url": "https://www.tagesschau.de/ausland/europa/eu-parlament-verbrenner-aus-104.html",
       "publishedAt": "2026-12-15T02:42:52.000Z",
       "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "Was sich im Mietrecht ändern soll - und was nicht",
-      "excerpt": "Die Mietrechtskommission hat ihre Empfehlungen abgeliefert. Sowohl für Vermieter als auch für Mieter soll sich einiges ändern. Worauf sich die Expertengruppe geeinigt hat und wo keine Einigung gelang.",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/mieten-mietrecht-vorschlaege-expertenkommission-102.html",
-      "publishedAt": "2026-12-14T18:04:20.000Z",
-      "category": "INNENPOLITIK"
     },
     {
       "source": "TAGESSCHAU.DE",
@@ -1399,14 +1407,6 @@
       "excerpt": "Die Folgen der Erderwärmung sind verheerend. Das eigentlich vereinbarte 1,5-Grad-Limit wird ziemlich sicher gerissen. Doch die UN betonen: Es gibt Fortschritte beim Klimaschutz, die Zeit drängt allerdings. Von Janina Sch",
       "url": "https://www.tagesschau.de/wissen/klima/erderwaermung-un-bericht-102.html",
       "publishedAt": "2026-10-21T07:54:54.000Z",
-      "category": "KLIMA & UMWELT"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "COP17 in Armenien: Weltnaturkonferenz startet mit großen Aufgaben",
-      "excerpt": "Rund ein Drittel der Land- und Meeresflächen weltweit soll bis 2030 wirksam geschützt sein. Wie das erreicht werden kann, darüber wird ab heute bei der Weltnaturkonferenz COP17 in Armeniens Hauptstadt Jerewan beraten. Vo",
-      "url": "https://www.tagesschau.de/wissen/klima/weltnaturkonferenz-in-armenien-startet-100.html",
-      "publishedAt": "2026-10-19T11:08:38.000Z",
       "category": "KLIMA & UMWELT"
     },
     {
