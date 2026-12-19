@@ -1,140 +1,28 @@
 {
-  "updatedAt": "2026-12-19T20:32:33.786Z",
+  "updatedAt": "2026-12-19T23:33:32.035Z",
   "messages": [
-    {
-      "source": "BILD.DE",
-      "title": "Militärhistoriker Neitzel bei RONZHEIMER - Deutschlands Verteidigung leidet unter „intellektueller Faulheit“",
-      "excerpt": "Sönke Neitzel warnt vor einem Angriff Russlands auf die NATO und mahnt zur Eile.",
-      "url": "https://www.bild.de/politik/militaerhistoriker-neitzel-bei-ronzheimer-deutschlands-verteidigung-leidet-unter-intellektueller-faulheit-6b26b8818046f03a1d38daf6",
-      "publishedAt": "2026-12-19T20:32:33.231Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Bürgermeister schäumt - Rechtsextremist bekommt Demokratie-Orden",
-      "excerpt": "Anklams Bürgermeister fordert den Rücktritt des Bürgervorstehers nach umstrittener Ehrung.",
-      "url": "https://www.bild.de/politik/inland/anklam-rechtsextremist-fuer-demokratie-geehrt-ruecktritt-gefordert-6b26ac98b95cbfb855acc4c4",
-      "publishedAt": "2026-12-19T20:32:33.231Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Neue Doppel-Spitze für „Freie Wähler“ - Aiwanger-Nachfolger mit 92 Prozent gewählt",
-      "excerpt": "Fabian Mehring ist einer von zwei neuen Landesvorsitzenden der Freien Wähler in Bayern.",
-      "url": "https://www.bild.de/politik/inland/fabian-mehring-wird-co-landeschef-der-freien-waehler-in-bayern-6b26ab6b9bfc550e37085ab3",
-      "publishedAt": "2026-12-19T20:32:33.231Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Experten analysieren - Welche Folgen hätte ein AfD-Verbot?",
-      "excerpt": "Neuer Anlauf für ein AfD-Verbot!",
-      "url": "https://www.bild.de/politik/inland/experten-analysieren-welche-folgen-haette-ein-afd-verbot-6b23ef3d551c32674851f795",
-      "publishedAt": "2026-12-19T20:32:33.231Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Angeblicher Blockade-Plan der Nato - Bastelt Putin am nächsten Kriegsgrund?",
-      "excerpt": "Laut dem Verteidigungsminister eines EU-Landes hat die Angriffsplanung begonnen.",
-      "url": "https://www.bild.de/politik/angebliche-blockade-als-vorwand-plant-putin-hier-schon-den-naechsten-krieg-6b2622a68046f03a1d38d195",
-      "publishedAt": "2026-12-19T20:32:33.231Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Professor warnt vor AfD-Verbot - „In neun Bundesländern linke Regierungen“",
-      "excerpt": "Frank Decker warnt vor Neuwahlen und wachsender Spaltung nach AfD-Verbot.",
-      "url": "https://www.bild.de/politik/inland/politik-professor-warnt-vor-afd-verbot-in-neun-bundeslaendern-haetten-wir-linke-regierungen-6b2642e7b95cbfb855acbe13",
-      "publishedAt": "2026-12-19T20:32:33.231Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Dobrindt blockiert, SPD stinksauer - Ist die AfD-Kommission schon gescheitert?",
-      "excerpt": "12 Bundesländer haben für eine Kommission zur Prüfung eines AfD-Verbots gestimmt.",
-      "url": "https://www.bild.de/politik/inland/dobrindt-blockiert-spd-sauer-ist-die-afd-kommission-schon-gescheitert-6b2646968046f03a1d38d358",
-      "publishedAt": "2026-12-19T20:32:33.231Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Verfassungsschutz warnt - Jung und brutal! Viele Linksradikale noch Schüler",
-      "excerpt": "Der Verfassungsschutz warnt vor einer rasant wachsenden linksextremen Bewegung.",
-      "url": "https://www.bild.de/politik/inland/verfassungsschutz-warnt-neue-linksextremisten-werden-immer-juenger-6b2636f427544939c2f0f34d",
-      "publishedAt": "2026-12-19T20:32:33.231Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Exklusive Umfrage zum SPD-Spitzenduo - Das denkt Deutschland über Schwesig und Heil",
-      "excerpt": "Die SPD setzt auf Schwesig und Heil. BILD weiß, wie die beiden bei den Wählern ankommen.",
-      "url": "https://www.bild.de/politik/inland/umfrage-zur-neuen-spd-spitze-das-denkt-deutschland-ueber-schwesig-und-heil-6b254e9227544939c2f0e83c",
-      "publishedAt": "2026-12-19T20:32:33.231Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Arbeitgeber-Boss - „Der Staat sollte seine Gier endlich zügeln“",
-      "excerpt": "Nach der verschobenen Einkommensteuerreform verlangt Rainer Dulger spürbare Entlastungen.",
-      "url": "https://www.bild.de/politik/inland/arbeitnehmer-boss-der-staat-sollte-seine-gier-endlich-zuegeln-6b26487dddac4028c494d4fb",
-      "publishedAt": "2026-12-19T20:32:33.231Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Ex-Hamas-Geisel kämpft mit Trauma - „Es gibt Momente, wo ich das Gefühl habe, wieder in Gaza zu sein“",
-      "excerpt": "Die ehemalige Gaza-Geisel Rom Braslavski berichtet von Folter und psychischen Folgen.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/rom-braslavski-ueber-geiselhaft-und-die-folgen-der-folter-6b256a1f4a81c74d0900a057",
-      "publishedAt": "2026-12-19T20:32:33.231Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "„Bürokratie-Wahnsinn“ - Hausärzte sauer über neue Teilzeit-Krankschreibung",
-      "excerpt": "Ab 2028 können Beschäftigte nach längerer Krankheit schrittweise in den Job zurückkehren.",
-      "url": "https://www.bild.de/politik/inland/buerokratie-wahnsinn-hausaerzte-sauer-auf-regierung-6b26310527544939c2f0f303",
-      "publishedAt": "2026-12-19T20:32:33.231Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Zoff um AfD-Kommission - SPD-Spitzenpolitiker stellt sich gegen Dobrindt",
-      "excerpt": "Der Innenminister lehnt eine Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbots ab.",
-      "url": "https://www.bild.de/politik/inland/afd-verbot-dobrindt-blockiert-arbeitsgruppe-spd-macht-druck-6b25a5668046f03a1d38ce5c",
-      "publishedAt": "2026-12-19T20:32:33.231Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Historiker über Verbots-Debatte - „Das finde ich bedrohlicher als die AfD“",
-      "excerpt": "Götz Aly warnt vor einer zerstrittenen Mitte im Umgang mit der AfD.",
-      "url": "https://www.bild.de/politik/inland/goetz-aly-zur-afd-jede-gleichsetzung-ist-voellig-abzulehnen-6b2546068046f03a1d38c740",
-      "publishedAt": "2026-12-19T20:32:33.231Z",
-      "category": "POLITIK"
-    },
     {
       "source": "BILD.DE",
       "title": "Rehaugen-Affäre kocht wieder hoch - Top-Unternehmer: Özdemir hat bei mir Hausverbot",
       "excerpt": "Wegen eines Wahlkampfclips verhängt Herrenknecht Hausverbot für Regierungschef Özdemir.",
       "url": "https://www.bild.de/politik/inland/unternehmer-herrenknecht-oezdemir-hat-bei-mir-hausverbot-6b25609434f03482bf1db221",
-      "publishedAt": "2026-12-19T20:32:33.231Z",
+      "publishedAt": "2026-12-19T23:33:31.620Z",
       "category": "POLITIK"
     },
     {
       "source": "BILD.DE",
-      "title": "Wahlforscher bei „Ronzheimer“ - AfD-Verbot würde „große politische Unruhe auslösen“",
-      "excerpt": "Deutschland steht vor einer neuen Auseinandersetzung um ein mögliches AfD-Verbot.Der Bundesrat hat beschlossen, ein mögliches Verbot...",
-      "url": "https://www.bild.de/politik/wahlforscher-bei-ronzheimer-afd-verbot-wuerde-grosse-politische-unruhe-ausloesen-6b2639358046f03a1d38d28b",
-      "publishedAt": "2026-12-19T20:32:33.231Z",
+      "title": "Militärhistoriker Neitzel bei Ronzheimer - Experte spricht Klartext über riskanten Wettlauf gegen Putin",
+      "excerpt": "Berlin – Seit fast fünf Jahren führt Russland Krieg gegen die Ukraine. Europa rüstet massiv auf, um Kreml-Diktator Wladimir Putin (7...",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/militaerhistoriker-soenke-neitzel-bei-ronzheimer-experte-spricht-klartext-ueber-riskanten-wettlauf-gegen-putin-6b267df689d0d0b69e5ae9c5",
+      "publishedAt": "2026-12-19T23:33:31.619Z",
       "category": "POLITIK"
     },
     {
       "source": "BILD.DE",
-      "title": "Noch schärfere Visa-Kontrollen! - Trump schickt geheime Einreise-Einheit nach Europa",
-      "excerpt": "US-Teams prüfen mitten in Europa bereits bewilligte Visaanträge erneut. Mit großen Folgen!",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/kontrolle-von-visa-trump-schickt-geheime-einreise-einheit-nach-europa-6b261cdb8046f03a1d38d136",
-      "publishedAt": "2026-12-19T20:32:33.231Z",
+      "title": "Die wqichtigsten Fragen und Antworten - Wie wahrscheinlich ist ein AfD-Verbot?",
+      "excerpt": "Rund 500 Abgeordnete verlören bei einem erfolgreichen Verfahren ihre Mandate.",
+      "url": "https://www.bild.de/politik/inland/afd-verbot-was-experten-sagen-und-was-es-fuer-weidel-siegmund-hiesse-6b26b1c25b72af4e45edab4a",
+      "publishedAt": "2026-12-19T23:33:31.619Z",
       "category": "POLITIK"
     },
     {
@@ -142,8 +30,264 @@
       "title": "Grünen-Landeschef im BILD-Interview - So will Cem Özdemir die AfD schwächen",
       "excerpt": "Baden-Württembergs Ministerpräsident Cem Özdemir warnt die Union im BILD-Interview eindringlich vor einer Zusammenarbeit mit der AfD...",
       "url": "https://www.bild.de/politik/gruenen-landeschef-im-bild-interview-so-will-cem-oezdemir-die-afd-schwaechen-6b23e2a3551c32674851f53a",
-      "publishedAt": "2026-12-19T20:32:33.230Z",
+      "publishedAt": "2026-12-19T23:33:31.619Z",
       "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Militärhistoriker Neitzel bei RONZHEIMER - Deutschlands Verteidigung leidet unter „intellektueller Faulheit“",
+      "excerpt": "Sönke Neitzel warnt vor einem Angriff Russlands auf die NATO und mahnt zur Eile.",
+      "url": "https://www.bild.de/politik/militaerhistoriker-neitzel-bei-ronzheimer-deutschlands-verteidigung-leidet-unter-intellektueller-faulheit-6b26b8818046f03a1d38daf6",
+      "publishedAt": "2026-12-19T23:33:31.619Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Bürgermeister schäumt - Rechtsextremist bekommt Demokratie-Orden",
+      "excerpt": "Anklams Bürgermeister fordert den Rücktritt des Bürgervorstehers nach umstrittener Ehrung.",
+      "url": "https://www.bild.de/politik/inland/anklam-rechtsextremist-fuer-demokratie-geehrt-ruecktritt-gefordert-6b26ac98b95cbfb855acc4c4",
+      "publishedAt": "2026-12-19T23:33:31.619Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Neue Doppel-Spitze für „Freie Wähler“ - Aiwanger-Nachfolger mit 92 Prozent gewählt",
+      "excerpt": "Fabian Mehring ist einer von zwei neuen Landesvorsitzenden der Freien Wähler in Bayern.",
+      "url": "https://www.bild.de/politik/inland/fabian-mehring-wird-co-landeschef-der-freien-waehler-in-bayern-6b26ab6b9bfc550e37085ab3",
+      "publishedAt": "2026-12-19T23:33:31.619Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Experten analysieren - Welche Folgen hätte ein AfD-Verbot?",
+      "excerpt": "Neuer Anlauf für ein AfD-Verbot!",
+      "url": "https://www.bild.de/politik/inland/experten-analysieren-welche-folgen-haette-ein-afd-verbot-6b23ef3d551c32674851f795",
+      "publishedAt": "2026-12-19T23:33:31.619Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Angeblicher Blockade-Plan der Nato - Bastelt Putin am nächsten Kriegsgrund?",
+      "excerpt": "Laut dem Verteidigungsminister eines EU-Landes hat die Angriffsplanung begonnen.",
+      "url": "https://www.bild.de/politik/angebliche-blockade-als-vorwand-plant-putin-hier-schon-den-naechsten-krieg-6b2622a68046f03a1d38d195",
+      "publishedAt": "2026-12-19T23:33:31.619Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Professor warnt vor AfD-Verbot - „In neun Bundesländern linke Regierungen“",
+      "excerpt": "Frank Decker warnt vor Neuwahlen und wachsender Spaltung nach AfD-Verbot.",
+      "url": "https://www.bild.de/politik/inland/politik-professor-warnt-vor-afd-verbot-in-neun-bundeslaendern-haetten-wir-linke-regierungen-6b2642e7b95cbfb855acbe13",
+      "publishedAt": "2026-12-19T23:33:31.619Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Dobrindt blockiert, SPD stinksauer - Ist die AfD-Kommission schon gescheitert?",
+      "excerpt": "12 Bundesländer haben für eine Kommission zur Prüfung eines AfD-Verbots gestimmt.",
+      "url": "https://www.bild.de/politik/inland/dobrindt-blockiert-spd-sauer-ist-die-afd-kommission-schon-gescheitert-6b2646968046f03a1d38d358",
+      "publishedAt": "2026-12-19T23:33:31.619Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Verfassungsschutz warnt - Jung und brutal! Viele Linksradikale noch Schüler",
+      "excerpt": "Der Verfassungsschutz warnt vor einer rasant wachsenden linksextremen Bewegung.",
+      "url": "https://www.bild.de/politik/inland/verfassungsschutz-warnt-neue-linksextremisten-werden-immer-juenger-6b2636f427544939c2f0f34d",
+      "publishedAt": "2026-12-19T23:33:31.619Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Exklusive Umfrage zum SPD-Spitzenduo - Das denkt Deutschland über Schwesig und Heil",
+      "excerpt": "Die SPD setzt auf Schwesig und Heil. BILD weiß, wie die beiden bei den Wählern ankommen.",
+      "url": "https://www.bild.de/politik/inland/umfrage-zur-neuen-spd-spitze-das-denkt-deutschland-ueber-schwesig-und-heil-6b254e9227544939c2f0e83c",
+      "publishedAt": "2026-12-19T23:33:31.619Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Arbeitgeber-Boss - „Der Staat sollte seine Gier endlich zügeln“",
+      "excerpt": "Nach der verschobenen Einkommensteuerreform verlangt Rainer Dulger spürbare Entlastungen.",
+      "url": "https://www.bild.de/politik/inland/arbeitnehmer-boss-der-staat-sollte-seine-gier-endlich-zuegeln-6b26487dddac4028c494d4fb",
+      "publishedAt": "2026-12-19T23:33:31.619Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Ex-Hamas-Geisel kämpft mit Trauma - „Es gibt Momente, wo ich das Gefühl habe, wieder in Gaza zu sein“",
+      "excerpt": "Die ehemalige Gaza-Geisel Rom Braslavski berichtet von Folter und psychischen Folgen.",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/rom-braslavski-ueber-geiselhaft-und-die-folgen-der-folter-6b256a1f4a81c74d0900a057",
+      "publishedAt": "2026-12-19T23:33:31.619Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "„Bürokratie-Wahnsinn“ - Hausärzte sauer über neue Teilzeit-Krankschreibung",
+      "excerpt": "Ab 2028 können Beschäftigte nach längerer Krankheit schrittweise in den Job zurückkehren.",
+      "url": "https://www.bild.de/politik/inland/buerokratie-wahnsinn-hausaerzte-sauer-auf-regierung-6b26310527544939c2f0f303",
+      "publishedAt": "2026-12-19T23:33:31.619Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Zoff um AfD-Kommission - SPD-Spitzenpolitiker stellt sich gegen Dobrindt",
+      "excerpt": "Der Innenminister lehnt eine Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbots ab.",
+      "url": "https://www.bild.de/politik/inland/afd-verbot-dobrindt-blockiert-arbeitsgruppe-spd-macht-druck-6b25a5668046f03a1d38ce5c",
+      "publishedAt": "2026-12-19T23:33:31.619Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Historiker über Verbots-Debatte - „Das finde ich bedrohlicher als die AfD“",
+      "excerpt": "Götz Aly warnt vor einer zerstrittenen Mitte im Umgang mit der AfD.",
+      "url": "https://www.bild.de/politik/inland/goetz-aly-zur-afd-jede-gleichsetzung-ist-voellig-abzulehnen-6b2546068046f03a1d38c740",
+      "publishedAt": "2026-12-19T23:33:31.619Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "DLF",
+      "title": "Erinnerung an Breitscheidplatz-Attentat - Steinmeier beklagt Versagen des Staates",
+      "excerpt": "Bundespräsident Steinmeier hat bei der Gedenkfeier für die Opfer des Breitscheidplatz-Attentates in Berlin ein Versagen des Staates beklagt. Steinmeier sagte, den Angehörigen sei zu ihrem Verlust und ihren Traumata auch ",
+      "url": "https://www.deutschlandfunk.de/steinmeier-beklagt-versagen-des-staates-104.html",
+      "publishedAt": "2026-12-19T22:33:17.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Sachsen-Anhalt - Magdeburg gedenkt heute der Opfer des Anschlags auf den Weihnachtsmarkt 2024",
+      "excerpt": "In Magdeburg wird heute der Opfer des Anschlags auf den Weihnachtsmarkt vor zwei Jahren gedacht.",
+      "url": "https://www.deutschlandfunk.de/magdeburg-gedenkt-heute-der-opfer-des-anschlags-auf-den-weihnachtsmarkt-100.html",
+      "publishedAt": "2026-12-19T22:33:17.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Israel - Zehntausende demonstrieren erneut gegen neue Regierung von Premier Eisenkot",
+      "excerpt": "In Israel haben erneut tausende Menschen gegen die neue Regierung von Premier Eisenkot demonstriert.",
+      "url": "https://www.deutschlandfunk.de/zehntausende-demonstrieren-erneut-gegen-neue-regierung-von-premier-eisenkot-102.html",
+      "publishedAt": "2026-12-19T22:33:17.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Medienberichte - US-Geheimdienste vermuten nach Explosion in serbischer Sprengstofffabrik russische Beteiligung",
+      "excerpt": "Nach den Explosionen in einer serbischen Sprengstofffabrik gehen US-Geheimdienste laut Medienberichten von einer Beteiligung Russlands aus.",
+      "url": "https://www.deutschlandfunk.de/us-geheimdienste-vermuten-nach-explosion-in-serbischer-sprengstofffabrik-russische-beteiligung-102.html",
+      "publishedAt": "2026-12-19T22:33:17.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Medienbericht - Gutachter erheben nach Einbruch Vorwürfe gegen Sparkasse Gelsenkirchen",
+      "excerpt": "In einem Gutachten zum Einbruch in eine Sparkasse in Gelsenkirchen vor einem Jahr werden der Bank gravierende Sicherheitsmängel attestiert.",
+      "url": "https://www.deutschlandfunk.de/gutachter-erheben-nach-einbruch-vorwuerfe-gegen-sparkasse-gelsenkirchen-100.html",
+      "publishedAt": "2026-12-19T22:33:17.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Fußball-Bundesliga - Dortmund verliert in Leipzig - Leverkusen übernimmt Tabellenführung",
+      "excerpt": "In der Fußball-Bundesliga hat der bisherige Spitzenreiter Borussia Dortmund bei RB Leipzig mit 0:2 verloren. Bayer Leverkusen gewann gegen Eintracht Frankfurt mit 4:1 und eroberte dadurch die Tabellenführung.",
+      "url": "https://www.deutschlandfunk.de/dortmund-verliert-in-leipzig-leverkusen-uebernimmt-tabellenfuehrung-110.html",
+      "publishedAt": "2026-12-19T22:33:17.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "DHB - Deutsches Frauen-Handballteam spielt heute im EM-Finale gegen Frankreich",
+      "excerpt": "Bei der Handball-Europameisterschaft der Frauen steht die deutsche Mannschaft heute im Endspiel.",
+      "url": "https://www.deutschlandfunk.de/deutsches-frauen-handballteam-spielt-heute-im-em-finale-gegen-frankreich-100.html",
+      "publishedAt": "2026-12-19T22:33:17.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Nahost - Acht Tote im Gazastreifen nach israelischen Angriffen - zwei Tote im Libanon",
+      "excerpt": "Bei israelischen Angriffen auf den Gazastreifen sind nach Angaben örtlicher Krankenhäuser acht Menschen getötet worden.",
+      "url": "https://www.deutschlandfunk.de/acht-tote-im-gazastreifen-nach-israelischen-angriffen-zwei-tote-im-libanon-102.html",
+      "publishedAt": "2026-12-19T22:33:17.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Nach Tod Aiwangers - Freie Wähler in Bayern: Mehring und Rahm als neue Landesvorsitzende gewählt",
+      "excerpt": "Die Freien Wähler in Bayern haben den Landesdigitalminister Mehring und die Landrätin von Rhön-Grabfeld, Rahm, als künftige Ko-Vorsitzende bestimmt.",
+      "url": "https://www.deutschlandfunk.de/freie-waehler-in-bayern-mehring-und-rahm-als-neue-landesvorsitzende-gewaehlt-106.html",
+      "publishedAt": "2026-12-19T22:33:17.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Großeinsatz der Polizei - 370 Festnahmen bei erneuten Protesten in Frankreich",
+      "excerpt": "Bei neuen teils gewaltsamen Protesten in Frankreich gegen die hohen Lebenshaltungskosten hat die Polizei 370 Menschen festgenommen.",
+      "url": "https://www.deutschlandfunk.de/370-festnahmen-bei-erneuten-protesten-in-frankreich-106.html",
+      "publishedAt": "2026-12-19T22:33:17.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Russischer Angriffskrieg - Tote und Verletzte bei gegenseitigen Drohnenangriffen Russlands und der Ukraine",
+      "excerpt": "Bei gegenseitigen Luftangriffen Russlands und der Ukraine hat es wieder mehrere Todesopfer gegeben.",
+      "url": "https://www.deutschlandfunk.de/tote-und-verletzte-bei-gegenseitigen-drohnenangriffen-russlands-und-der-ukraine-102.html",
+      "publishedAt": "2026-12-19T22:33:17.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "El Niño - Zwölf Tote bei schweren Überschwemmungen in Ecuador",
+      "excerpt": "In Ecuador sind bei heftigen Überschwemmungen mindestens zwölf Menschen ums Leben gekommen.",
+      "url": "https://www.deutschlandfunk.de/zwoelf-tote-bei-schweren-ueberschwemmungen-in-ecuador-104.html",
+      "publishedAt": "2026-12-19T22:33:17.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Nach Schwesig und Heil - SPD-Vorstand nominiert auch stellvertretende Parteivorsitzende",
+      "excerpt": "Bei der SPD sind nach den beiden Kandidaten für die Doppelspitze, Schwesig und Heil, nun auch deren Stellvertreterinnen und Stellvertreter nominiert worden.",
+      "url": "https://www.deutschlandfunk.de/spd-vorstand-nominiert-auch-stellvertretende-parteivorsitzende-106.html",
+      "publishedAt": "2026-12-19T22:33:17.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Prüfung von AfD-Verbotsverfahren - Kritik an ablehnender Haltung von Innenminister Dobrindt",
+      "excerpt": "Die ablehnende Haltung von Bundesinnenminister Dobrindt gegenüber einer vom Bundesrat beschlossenen Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens stößt auf Kritik. Bremens Bürgermeister Bovenschulte von der SPD s",
+      "url": "https://www.deutschlandfunk.de/kritik-an-ablehnender-haltung-von-innenminister-dobrindt-102.html",
+      "publishedAt": "2026-12-19T22:33:17.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Zusammenstoß von ICE und Pkw - Streckenabschnitt bei Potsdam weiter gesperrt - Schwelbrand in ICE bei Bielefeld",
+      "excerpt": "Nach dem Zusammenstoß eines ICE-Zuges mit einem Auto an einem Bahnübergang in Brandenburg bleibt der Streckenabschnitt bei Potsdam bis auf Weiteres gesperrt.",
+      "url": "https://www.deutschlandfunk.de/streckenabschnitt-bei-potsdam-weiter-gesperrt-schwelbrand-in-ice-bei-bielefeld-102.html",
+      "publishedAt": "2026-12-19T22:33:17.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Ukraine-Krieg - 66-jähriger Russe soll für Anschlag im Zentrums Kiews mit vier Toten verantwortlich sein",
+      "excerpt": "Rund eine Woche nach einem Bombenanschlag im Zentrum Kiews hat der ukrainische Geheimdienst einen Tatverdächtigen identifiziert.",
+      "url": "https://www.deutschlandfunk.de/66-jaehriger-russe-soll-fuer-anschlag-im-zentrums-kiews-mit-vier-toten-verantwortlich-sein-104.html",
+      "publishedAt": "2026-12-19T22:33:17.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Nahost - Syrien und Nepal drängen auf UNO-Untersuchung nach Tod von Blauhelmsoldaten",
+      "excerpt": "Nach dem Tod von vier Blauhelmsoldaten in Syrien durch israelischen Beschuss fordern Syrien und Nepal eine Untersuchung unter Führung der UNO.",
+      "url": "https://www.deutschlandfunk.de/syrien-und-nepal-draengen-auf-uno-untersuchung-nach-tod-von-blauhelmsoldaten-102.html",
+      "publishedAt": "2026-12-19T22:33:17.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Ukraine-Krieg - Rot-Kreuz-Komitee verzeichnet hohe Vermisstenzahlen",
+      "excerpt": "Das Internationale Komitee vom Roten Kreuz verzeichnet im russischen Krieg gegen die Ukraine so hohe Vermisstenzahlen wie seit dem Zweiten Weltkrieg nicht mehr. Monatlich würden rund 10.000 weitere Vermisste registriert,",
+      "url": "https://www.deutschlandfunk.de/rot-kreuz-komitee-verzeichnet-hohe-vermisstenzahlen-106.html",
+      "publishedAt": "2026-12-19T22:33:17.000Z",
+      "category": "NACHRICHTEN"
     },
     {
       "source": "TAZ.DE",
@@ -200,150 +344,6 @@
       "url": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html",
       "publishedAt": "2026-12-19T20:11:20.000Z",
       "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "DLF",
-      "title": "Erinnerung an Breitscheidplatz-Attentat - Steinmeier beklagt Versagen des Staates",
-      "excerpt": "Bundespräsident Steinmeier hat bei der Gedenkfeier für die Opfer des Breitscheidplatz-Attentates in Berlin ein Versagen des Staates beklagt. Steinmeier sagte, den Angehörogen sei zu ihrem Verlust und ihren Traumata auch ",
-      "url": "https://www.deutschlandfunk.de/steinmeier-beklagt-versagen-des-staates-102.html",
-      "publishedAt": "2026-12-19T20:09:13.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Medienberichte - US-Geheimdienste vermuten nach Explosion in serbischer Sprengstofffabrik russische Beteiligung",
-      "excerpt": "Nach den Explosionen in einer serbischen Sprengstofffabrik gehen US-Geheimdienste laut Medienberichten von einer Beteiligung Russlands aus.",
-      "url": "https://www.deutschlandfunk.de/us-geheimdienste-vermuten-nach-explosion-in-serbischer-sprengstofffabrik-russische-beteiligung-100.html",
-      "publishedAt": "2026-12-19T20:09:13.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Nach Netanjahu-Aufruf - Zehntausende demonstrieren in Israel erneut gegen neue Regierung von Premier Eisenkot",
-      "excerpt": "In Israel demonstrieren erneut tausende Menschen gegen die neue Regierung von Premier Eisenkot.",
-      "url": "https://www.deutschlandfunk.de/zehntausende-demonstrieren-in-israel-erneut-gegen-neue-regierung-von-premier-eisenkot-100.html",
-      "publishedAt": "2026-12-19T20:09:13.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Medienbericht - Gutachter erhebt nach Einbruch Vorwürfe gegen Sparkasse Gelsenkirchen",
-      "excerpt": "In einem Gutachten zum Einbruch in eine Sparkasse in Gelsenkirchen vor einem Jahr werden der Bank gravierende Sicherheitsmängel attestiert.",
-      "url": "https://www.deutschlandfunk.de/gutachter-erhebt-nach-einbruch-vorwuerfe-gegen-sparkasse-gelsenkirchen-100.html",
-      "publishedAt": "2026-12-19T20:09:13.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Nach Tod Aiwangers - Freie Wähler in Bayern: Mehring und Rahm als neue Landesvorsitzende gewählt",
-      "excerpt": "Die Freien Wähler in Bayern haben den Landesdigitalminister Mehring und die Landrätin von Rhön-Grabfeld, Rahm, als künftige Ko-Vorsitzende bestimmt.",
-      "url": "https://www.deutschlandfunk.de/freie-waehler-in-bayern-mehring-und-rahm-als-neue-landesvorsitzende-gewaehlt-104.html",
-      "publishedAt": "2026-12-19T20:09:13.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Großeinsatz der Polizei - 370 Festnahmen bei erneuten Protesten in Frankreich",
-      "excerpt": "Bei erneuten Protesten in Frankreich gegen die hohen Lebenshaltungskosten hat die Polizei 370 Menschen festgenommen.",
-      "url": "https://www.deutschlandfunk.de/370-festnahmen-bei-erneuten-protesten-in-frankreich-100.html",
-      "publishedAt": "2026-12-19T20:09:13.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Fußball-Bundesliga - Dortmund verliert in Leipzig - Leverkusen übernimmt Tabellenführung",
-      "excerpt": "In der Fußball-Bundesliga hat der bisherige Spitzenreiter Borussia Dortmund bei RB Leipzig mit 0:2 verloren. Bayer Leverkusen gewann gegen Eintracht Frankfurt mit 4:1 und eroberte dadurch die Tabellenführung.",
-      "url": "https://www.deutschlandfunk.de/dortmund-verliert-in-leipzig-leverkusen-uebernimmt-tabellenfuehrung-100.html",
-      "publishedAt": "2026-12-19T20:09:13.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "El Niño - Zwölf Tote bei schweren Überschwemmungen in Ecuador",
-      "excerpt": "In Ecuador sind bei heftigen Überschwemmungen mindestens zwölf Menschen ums Leben gekommen.",
-      "url": "https://www.deutschlandfunk.de/zwoelf-tote-bei-schweren-ueberschwemmungen-in-ecuador-100.html",
-      "publishedAt": "2026-12-19T20:09:13.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Nach Schwesig und Heil - SPD-Vorstand nominiert auch stellvertretende Parteivorsitzende",
-      "excerpt": "Bei der SPD sind nach den beiden Kandidaten für die Doppelspitze, Schwesig und Heil, nun auch deren Stellvertreterinnen und Stellvertreter nominiert worden.",
-      "url": "https://www.deutschlandfunk.de/spd-vorstand-nominiert-auch-stellvertretende-parteivorsitzende-102.html",
-      "publishedAt": "2026-12-19T20:09:13.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Prüfung von AfD-Verbotsverfahren - Kritik an ablehnender Haltung von Innenminister Dobrindt",
-      "excerpt": "Die ablehnende Haltung von Bundesinnenminister Dobrindt gegenüber einer vom Bundesrat beschlossenen Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens stößt auf Kritik. Bremens Bürgermeister Bovenschulte von der SPD s",
-      "url": "https://www.deutschlandfunk.de/kritik-an-ablehnender-haltung-von-innenminister-dobrindt-100.html",
-      "publishedAt": "2026-12-19T20:09:13.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Zusammenstoß von ICE und Pkw - Streckenabschnitt bei Potsdam weiter gesperrt - Schwelbrand in ICE bei Bielefeld",
-      "excerpt": "Nach dem Zusammenstoß eines ICE-Zuges mit einem Auto an einem Bahnübergang in Brandenburg bleibt der Streckenabschnitt bei Potsdam bis auf Weiteres gesperrt.",
-      "url": "https://www.deutschlandfunk.de/streckenabschnitt-bei-potsdam-weiter-gesperrt-schwelbrand-in-ice-bei-bielefeld-100.html",
-      "publishedAt": "2026-12-19T20:09:13.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Jemen - Huthi berichten über neun Tote bei Luftangriffen Saudi-Arabiens",
-      "excerpt": "Die Huthi-Miliz im Jemen hat neue Luftangriffe Saudi-Arabiens auf die von ihr kontrollierte Hauptstadt Sanaa gemeldet.",
-      "url": "https://www.deutschlandfunk.de/huthi-berichten-ueber-neun-tote-bei-luftangriffen-saudi-arabiens-102.html",
-      "publishedAt": "2026-12-19T20:09:13.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Ukraine-Krieg - 66-jähriger Russe soll für Anschlag im Zentrums Kiews mit vier Toten verantwortlich sein",
-      "excerpt": "Rund eine Woche nach einem Bombenanschlag im Zentrum Kiews hat der ukrainische Geheimdienst einen Tatverdächtigen identifiziert.",
-      "url": "https://www.deutschlandfunk.de/66-jaehriger-russe-soll-fuer-anschlag-im-zentrums-kiews-mit-vier-toten-verantwortlich-sein-100.html",
-      "publishedAt": "2026-12-19T20:09:13.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Nahost - Syrien und Nepal drängen auf UNO-Untersuchung nach Tod von Blauhelmsoldaten",
-      "excerpt": "Nach dem Tod von vier Blauhelmsoldaten in Syrien durch israelischen Beschuss fordern Syrien und Nepal eine Untersuchung unter Führung der UNO.",
-      "url": "https://www.deutschlandfunk.de/syrien-und-nepal-draengen-auf-uno-untersuchung-nach-tod-von-blauhelmsoldaten-100.html",
-      "publishedAt": "2026-12-19T20:09:13.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Ukraine-Krieg - Rot-Kreuz-Komitee verzeichnet hohe Vermisstenzahlen",
-      "excerpt": "Das Internationale Komitee vom Roten Kreuz verzeichnet im russischen Krieg gegen die Ukraine so hohe Vermisstenzahlen wie seit dem Zweiten Weltkrieg nicht mehr. Monatlich würden rund 10.000 weitere Vermisste registriert,",
-      "url": "https://www.deutschlandfunk.de/rot-kreuz-komitee-verzeichnet-hohe-vermisstenzahlen-100.html",
-      "publishedAt": "2026-12-19T20:09:13.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Schwarzes Meer - Rumänien macht Russland für Drohnenangriffe auf Handelsschiffe verantwortlich",
-      "excerpt": "Rumänien hat Russland für Drohnenangriffe auf drei Handelsschiffe im Schwarzen Meer verantwortlich gemacht.",
-      "url": "https://www.deutschlandfunk.de/rumaenien-macht-russland-fuer-drohnenangriffe-auf-handelsschiffe-verantwortlich-100.html",
-      "publishedAt": "2026-12-19T20:09:13.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Politik - DGB-Chefin Fahimi fordert, Gewerkschaften bei Reformen stärker einzubinden",
-      "excerpt": "Die Vorsitzende des Deutschen Gewerkschaftsbundes, Fahimi, hat die Bundesregierung aufgefordert, die Gewerkschaften stärker in die Reformdebatte einzubinden.",
-      "url": "https://www.deutschlandfunk.de/dgb-chefin-fahimi-fordert-gewerkschaften-bei-reformen-staerker-einzubinden-100.html",
-      "publishedAt": "2026-12-19T20:09:13.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Kongo - WHO-Chef Tedros ruft zu Waffenruhe auf, um Ebola besser bekämpfen zu können",
-      "excerpt": "Der Chef der Weltgesundheitsorganisation, Tedros, hat sich für eine Waffenruhe im Ostkongo eingesetzt, um den Ebola-Ausbruch dort besser bekämpfen zu können.",
-      "url": "https://www.deutschlandfunk.de/who-chef-tedros-ruft-zu-waffenruhe-auf-um-ebola-besser-bekaempfen-zu-koennen-100.html",
-      "publishedAt": "2026-12-19T20:09:13.000Z",
-      "category": "NACHRICHTEN"
     },
     {
       "source": "SPIEGEL.DE",
