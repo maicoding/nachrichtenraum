@@ -1,92 +1,12 @@
 {
-  "updatedAt": "2026-12-18T21:59:12.975Z",
+  "updatedAt": "2026-12-19T01:17:48.734Z",
   "messages": [
-    {
-      "source": "BILD.DE",
-      "title": "Von BILD gekürt - Gewinner & Verlierer",
-      "excerpt": "Hier gibt es die aktuellen Gewinner und Verlierer des Tages.",
-      "url": "https://www.bild.de/gewinner-verlierer-5c374fa54ae86300019b6bd4",
-      "publishedAt": "2026-12-18T21:59:12.835Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Finanzministerium warnt - Hacker bedrohen Deutschlands Banken!",
-      "excerpt": "In den ersten neun Monaten 2025 meldeten Finanzunternehmen 525 schwere IT-Vorfälle.",
-      "url": "https://www.bild.de/politik/inland/banken-im-visier-525-schwere-it-vorfaelle-bei-finanzfirmen-6b254ea64a81c74d09009e02",
-      "publishedAt": "2026-12-18T21:59:12.835Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Neue Regierung in Sachsen-Anhalt - AfD lockert Regeln zur Verfassungstreue",
-      "excerpt": "Staatsbedienstete müssen Mitgliedschaften in rechtsextremen Parteien nicht mehr mitteilen.",
-      "url": "https://www.bild.de/politik/inland/sachsen-anhalt-afd-lockert-regeln-zur-verfassungstreue-6b25730727544939c2f0eb87",
-      "publishedAt": "2026-12-18T21:59:12.835Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "„Sehr unangenehm mit diesem Mann“ - Merz-Zoff mit Heil! Altes Video kocht wieder hoch",
-      "excerpt": "Ein alter TV-Streit wirft Fragen zur Zusammenarbeit in der schwarz-roten Regierung auf.",
-      "url": "https://www.bild.de/politik/inland/merz-und-heil-alter-tv-zoff-wirft-fragen-auf-6b25793f9b79b6c7ac3e95f2",
-      "publishedAt": "2026-12-18T21:59:12.835Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Schwesig, Heil und Co. - Was würde Willy Brandt zu dieser SPD sagen?",
-      "excerpt": "Die Sozialdemokraten brauchen ein eigenes Zukunftsprogramm statt politischer Nostalgie.",
-      "url": "https://www.bild.de/politik/inland/schwesig-heil-und-co-was-wuerde-willy-brandt-zu-dieser-spd-sagen-6b254f0e8046f03a1d38c845",
-      "publishedAt": "2026-12-18T21:59:12.835Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Epstein-Veto, Nvidia-Skandal - Offene Republikaner-Revolte gegen Trump!",
-      "excerpt": "Der US-Kongress überstimmte das Veto zu Epstein-Akten mit überwältigender Mehrheit.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/donald-trump-republikaner-revolte-wegen-epstein-veto-6b25663827544939c2f0eac8",
-      "publishedAt": "2026-12-18T21:59:12.835Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Rauswerfen würde er sie trotzdem nicht - Sterne-Koch Tim Raue: Kein Catering für AfD und Linke!",
-      "excerpt": "Der Spitzenkoch würde Aufträge beider Parteien ablehnen, ihre Mitglieder aber bewirten.",
-      "url": "https://www.bild.de/politik/inland/tim-raue-kein-catering-fuer-afd-und-linke-6b2563088046f03a1d38ca7a",
-      "publishedAt": "2026-12-18T21:59:12.835Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Rehaugen-Affäre kocht wieder hoch - Top-Unternehmer: Özdemir hat bei mir Hausverbot",
-      "excerpt": "Wegen eines Wahlkampfclips verhängt Herrenknecht Hausverbot für Regierungschef Özdemir.",
-      "url": "https://www.bild.de/politik/inland/unternehmer-herrenknecht-oezdemir-hat-bei-mir-hausverbot-6b25609434f03482bf1db221",
-      "publishedAt": "2026-12-18T21:59:12.835Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Nur Stunden nach Bundesrats-Beschluss - Dobrindt macht nicht mit! AfD-Kommission vorm Aus",
-      "excerpt": "Bundesregierung lehnt eine Bund-Länder-Gruppe zum möglichen AfD-Parteiverbot ab.",
-      "url": "https://www.bild.de/politik/inland/afd-verbotsverfahren-dobrindt-macht-nicht-mit-kommission-vorm-aus-6b254ce68046f03a1d38c809",
-      "publishedAt": "2026-12-18T21:59:12.835Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Jens Spahn mit Kind im Bundestag - Schau mal, Georg! Hier arbeite ich",
-      "excerpt": "Jens Spahn zeigt seinem Sohn den Bundestag.",
-      "url": "https://www.bild.de/politik/inland/jens-spahn-mit-sohn-im-bundestag-schau-mal-georg-hier-arbeite-ich-6b2538fc8046f03a1d38c547",
-      "publishedAt": "2026-12-18T21:59:12.835Z",
-      "category": "POLITIK"
-    },
     {
       "source": "BILD.DE",
       "title": "Debatte um AfD - Was meint Özdemir mit „Teilverbot“?",
       "excerpt": "Der Grünen-Ministerpräsident fordert, ein Verbot für fünf AfD-Landesverbände zu prüfen.",
       "url": "https://www.bild.de/politik/inland/debatte-um-afd-was-meint-oezdemir-mit-teilverbot-6b252f0a27544939c2f0e3af",
-      "publishedAt": "2026-12-18T21:59:12.835Z",
+      "publishedAt": "2026-12-19T01:17:48.391Z",
       "category": "POLITIK"
     },
     {
@@ -94,7 +14,7 @@
       "title": "Bei WELT TV - AfD-Verbot: Siegmund will bei Prüfung behilflich sein",
       "excerpt": "Der Bundesrat hat beschlossen, ein Prüfverfahren für ein AfD-Verbotsverfahren einzuleiten.",
       "url": "https://www.bild.de/politik/inland/afdregierungschef-nach-laender-beschluss-pruefverfahren-siegmund-unterstuetzen-wir-6b24fc65c696b5361dcb38bd",
-      "publishedAt": "2026-12-18T21:59:12.835Z",
+      "publishedAt": "2026-12-19T01:17:48.391Z",
       "category": "POLITIK"
     },
     {
@@ -102,7 +22,7 @@
       "title": "AfD-Politiker hat eine Theorie - Siegmund wittert „taktisches Manöver“",
       "excerpt": "AfD-Politiker Ulrich Siegmund spricht über Politik und die Positionen seiner Partei.",
       "url": "https://www.bild.de/politik/erste-niederlage-fuer-afd-regierungschef-so-moderiert-siegmund-seine-schlappe-weg-6b2540624a81c74d09009be8",
-      "publishedAt": "2026-12-18T21:59:12.835Z",
+      "publishedAt": "2026-12-19T01:17:48.391Z",
       "category": "POLITIK"
     },
     {
@@ -110,7 +30,7 @@
       "title": "Ukraine schlägt erneut zu - Neue Angriffe auf Putins Krim-Brücke",
       "excerpt": "Nach mutmaßlichem Beschuss rollt der Zugverkehr auf der Eisenbahnbrücke wieder.",
       "url": "https://www.bild.de/politik/ausland-und-internationales/krim-bruecke-erneuter-angriff-gemeldet-verkehr-gestoppt-6b253fd38046f03a1d38c694",
-      "publishedAt": "2026-12-18T21:59:12.835Z",
+      "publishedAt": "2026-12-19T01:17:48.391Z",
       "category": "POLITIK"
     },
     {
@@ -118,7 +38,7 @@
       "title": "Siegmund nach Bundesratsentscheidung - Wir werden das Prüfverfahren unterstützen",
       "excerpt": "Im WELT Talk Spezial spricht Ulrich Siegmund über aktuelle Themen und AfD-Positionen.",
       "url": "https://www.bild.de/politik/siegmund-nach-bundesratsentscheidung-wir-werden-das-pruefverfahren-unterstuetzen-6b2537828046f03a1d38c510",
-      "publishedAt": "2026-12-18T21:59:12.835Z",
+      "publishedAt": "2026-12-19T01:17:48.391Z",
       "category": "POLITIK"
     },
     {
@@ -126,168 +46,264 @@
       "title": "AfD-Showdown im Bundesrat - Wer das Verbot prüfen will und wer nicht",
       "excerpt": "AfD-Verbot: Welche Bundesländer dafür und dagegen sind.",
       "url": "https://www.bild.de/politik/inland/afd-showdown-im-bundesrat-siegmund-hat-das-letzte-wort-der-ministerpraesidenten-6b24fc61c07b4235d01656c4",
-      "publishedAt": "2026-12-18T21:59:12.835Z",
+      "publishedAt": "2026-12-19T01:17:48.391Z",
       "category": "POLITIK"
     },
     {
       "source": "BILD.DE",
-      "title": "Kommission zur AfD-Verbotsprüfung beschlossen - So stimmten die Bundesländer ab",
-      "excerpt": "Eine Bund-Länder-Gruppe soll ein mögliches AfD-Verbotsverfahren prüfen.",
-      "url": "https://www.bild.de/politik/seo-seitentitel-bundesrat-beschliesst-pruefung-eines-moeglichen-afd-verbots-6b250de9c696b5361dcb3ba0",
-      "publishedAt": "2026-12-18T21:59:12.835Z",
+      "title": "Er war selbst am Einsatz beteiligt - US-Soldat wegen Wette auf Maduro-Sturz verurteilt",
+      "excerpt": "Ein Elitesoldat wurde wegen Betrugs mit Insiderwissen bei Wetten verurteilt.",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/us-elitesoldat-wettete-auf-maduro-sturz-urteil-wegen-betrugs-6b25c84b8046f03a1d38cf48",
+      "publishedAt": "2026-12-19T01:17:48.390Z",
       "category": "POLITIK"
     },
     {
       "source": "BILD.DE",
-      "title": "Ministerpräsident im BILD-Interview - Was meint Özdemir mit einem \"Teilverbot\" der AfD?",
-      "excerpt": "Cem Özdemir will die AfD nicht nur politisch stellen, sondern auch juristisch prüfen lassen: Das Bundesverfassungsgericht soll kläre...",
-      "url": "https://www.bild.de/politik/ministerpraesident-im-bild-interview-was-meint-oezdemir-mit-einem-teilverbot-der-afd-6b2533054a81c74d090099ab",
-      "publishedAt": "2026-12-18T21:59:12.835Z",
+      "title": "Zoff um AfD-Kommission - SPD-Spitzenpolitiker stellt sich gegen Dobrindt",
+      "excerpt": "Der Innenminister lehnt eine Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbots ab.",
+      "url": "https://www.bild.de/politik/inland/afd-verbot-dobrindt-blockiert-arbeitsgruppe-spd-macht-druck-6b25a5668046f03a1d38ce5c",
+      "publishedAt": "2026-12-19T01:17:48.390Z",
       "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Von BILD gekürt - Gewinner & Verlierer",
+      "excerpt": "Hier gibt es die aktuellen Gewinner und Verlierer des Tages.",
+      "url": "https://www.bild.de/gewinner-verlierer-5c374fa54ae86300019b6bd4",
+      "publishedAt": "2026-12-19T01:17:48.390Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Finanzministerium warnt - Hacker bedrohen Deutschlands Banken!",
+      "excerpt": "In den ersten neun Monaten 2025 meldeten Finanzunternehmen 525 schwere IT-Vorfälle.",
+      "url": "https://www.bild.de/politik/inland/banken-im-visier-525-schwere-it-vorfaelle-bei-finanzfirmen-6b254ea64a81c74d09009e02",
+      "publishedAt": "2026-12-19T01:17:48.390Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Neue Regierung in Sachsen-Anhalt - AfD lockert Regeln zur Verfassungstreue",
+      "excerpt": "Staatsbedienstete müssen Mitgliedschaften in rechtsextremen Parteien nicht mehr mitteilen.",
+      "url": "https://www.bild.de/politik/inland/sachsen-anhalt-afd-lockert-regeln-zur-verfassungstreue-6b25730727544939c2f0eb87",
+      "publishedAt": "2026-12-19T01:17:48.390Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "„Sehr unangenehm mit diesem Mann“ - Merz-Zoff mit Heil! Altes Video kocht wieder hoch",
+      "excerpt": "Ein alter TV-Streit wirft Fragen zur Zusammenarbeit in der schwarz-roten Regierung auf.",
+      "url": "https://www.bild.de/politik/inland/merz-und-heil-alter-tv-zoff-wirft-fragen-auf-6b25793f9b79b6c7ac3e95f2",
+      "publishedAt": "2026-12-19T01:17:48.390Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Schwesig, Heil und Co. - Was würde Willy Brandt zu dieser SPD sagen?",
+      "excerpt": "Die Sozialdemokraten brauchen ein eigenes Zukunftsprogramm statt politischer Nostalgie.",
+      "url": "https://www.bild.de/politik/inland/schwesig-heil-und-co-was-wuerde-willy-brandt-zu-dieser-spd-sagen-6b254f0e8046f03a1d38c845",
+      "publishedAt": "2026-12-19T01:17:48.390Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Epstein-Veto, Nvidia-Skandal - Offene Republikaner-Revolte gegen Trump!",
+      "excerpt": "Der US-Kongress überstimmte das Veto zu Epstein-Akten mit überwältigender Mehrheit.",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/donald-trump-republikaner-revolte-wegen-epstein-veto-6b25663827544939c2f0eac8",
+      "publishedAt": "2026-12-19T01:17:48.390Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Rauswerfen würde er sie trotzdem nicht - Sterne-Koch Tim Raue: Kein Catering für AfD und Linke!",
+      "excerpt": "Der Spitzenkoch würde Aufträge beider Parteien ablehnen, ihre Mitglieder aber bewirten.",
+      "url": "https://www.bild.de/politik/inland/tim-raue-kein-catering-fuer-afd-und-linke-6b2563088046f03a1d38ca7a",
+      "publishedAt": "2026-12-19T01:17:48.390Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Rehaugen-Affäre kocht wieder hoch - Top-Unternehmer: Özdemir hat bei mir Hausverbot",
+      "excerpt": "Wegen eines Wahlkampfclips verhängt Herrenknecht Hausverbot für Regierungschef Özdemir.",
+      "url": "https://www.bild.de/politik/inland/unternehmer-herrenknecht-oezdemir-hat-bei-mir-hausverbot-6b25609434f03482bf1db221",
+      "publishedAt": "2026-12-19T01:17:48.390Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Nur Stunden nach Bundesrats-Beschluss - Dobrindt macht nicht mit! AfD-Kommission vorm Aus",
+      "excerpt": "Bundesregierung lehnt eine Bund-Länder-Gruppe zum möglichen AfD-Parteiverbot ab.",
+      "url": "https://www.bild.de/politik/inland/afd-verbotsverfahren-dobrindt-macht-nicht-mit-kommission-vorm-aus-6b254ce68046f03a1d38c809",
+      "publishedAt": "2026-12-19T01:17:48.390Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Jens Spahn mit Kind im Bundestag - Schau mal, Georg! Hier arbeite ich",
+      "excerpt": "Jens Spahn zeigt seinem Sohn den Bundestag.",
+      "url": "https://www.bild.de/politik/inland/jens-spahn-mit-sohn-im-bundestag-schau-mal-georg-hier-arbeite-ich-6b2538fc8046f03a1d38c547",
+      "publishedAt": "2026-12-19T01:17:48.390Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "35 Jahre Haft für Luigi Mangione nach Mord an US-Krankenversicherungschef",
+      "excerpt": "Rund zwei Jahre nach den tödlichen Schüssen auf einen US-Krankenversicherungschef in Manhattan hat das Bundesgericht in New York sein Urteil gesprochen. Der 28-jährige Mangione muss für mehr als 35 Jahre ins Gefängnis. V",
+      "url": "https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html",
+      "publishedAt": "2026-12-19T01:06:33.000Z",
+      "category": "AUSLANDSPOLITIK"
     },
     {
       "source": "DLF",
       "title": "Bundesinnenminister - Dobrindt offenbar gegen Arbeitsgruppe zu AfD-Verbotsantrag, Kanzleramt kündigt Beratungen an",
       "excerpt": "Bundesinnenminister Dobrindt will die vom Bundesrat geforderte Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens laut einem Pressebericht nicht einberufen. Die \"Bild\"-Zeitung schreibt unter Berufung auf R",
-      "url": "https://www.deutschlandfunk.de/dobrindt-offenbar-gegen-arbeitsgruppe-zu-afd-verbotsantrag-kanzleramt-kuendigt-beratungen-an-100.html",
-      "publishedAt": "2026-12-18T21:42:32.000Z",
+      "url": "https://www.deutschlandfunk.de/dobrindt-offenbar-gegen-arbeitsgruppe-zu-afd-verbotsantrag-kanzleramt-kuendigt-beratungen-an-102.html",
+      "publishedAt": "2026-12-19T00:52:26.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "Nach überstandenen Misstrauensvoten - Frankreich hat einen Haushalt für 2027",
-      "excerpt": "Frankreich hat einen Staatshaushalt für das kommende Jahr.",
-      "url": "https://www.deutschlandfunk.de/frankreich-hat-einen-haushalt-fuer-100.html",
-      "publishedAt": "2026-12-18T21:42:32.000Z",
+      "title": "Regierung übersteht Misstrauensvoten - Frankreich hat einen Haushalt für 2027",
+      "excerpt": "In Frankreich ist der Staatshaushalt für das kommende Jahr beschlossen worden.",
+      "url": "https://www.deutschlandfunk.de/frankreich-hat-einen-haushalt-fuer-102.html",
+      "publishedAt": "2026-12-19T00:52:26.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "USA - Mord an Versicherungsmanager in New York: Täter Luigi Mangione zu mehr als 35 Jahren Haft verurteilt",
+      "excerpt": "Zwei Jahre nach dem Mord an einem Versicherungsmanager hat ein Gericht in New York den Täter zu 35 Jahren Haft verurteilt.",
+      "url": "https://www.deutschlandfunk.de/mord-an-versicherungsmanager-in-new-york-taeter-luigi-mangione-zu-mehr-als-35-jahren-haft-verurteilt-100.html",
+      "publishedAt": "2026-12-19T00:52:26.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
       "title": "Leistungsempfänger - Nullrunde bei Grundsicherung bis Mitte 2028",
-      "excerpt": "Für Empfängerinnen und Empfänger der Grundsicherung sollen die Leistungssätze bis Mitte 2028 eingefrorenen werden.",
-      "url": "https://www.deutschlandfunk.de/nullrunde-bei-grundsicherung-bis-mitte-100.html",
-      "publishedAt": "2026-12-18T21:42:32.000Z",
+      "excerpt": "Für Empfängerinnen und Empfänger der Grundsicherung sollen die Leistungssätze bis Mitte 2028 eingefroren werden.",
+      "url": "https://www.deutschlandfunk.de/nullrunde-bei-grundsicherung-bis-mitte-104.html",
+      "publishedAt": "2026-12-19T00:52:26.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "\"Offene Flanken\" - Passauer Bischof Oster wünscht sich Brandmauer der Kirche auch nach links",
+      "excerpt": "Der Passauer Bischof Oster fordert eine Abgrenzung der katholischen Kirche nicht nur zur AfD, sondern auch nach links.",
+      "url": "https://www.deutschlandfunk.de/passauer-bischof-oster-wuenscht-sich-brandmauer-der-kirche-auch-nach-links-100.html",
+      "publishedAt": "2026-12-19T00:52:26.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
       "title": "Rüstungsindustrie - Bund steigt mit 50 Prozent bei Panzerschmiede KNDS ein",
       "excerpt": "Der Bund steigt beim Rüstungskonzern KNDS ein.",
-      "url": "https://www.deutschlandfunk.de/bund-steigt-mit-50-prozent-bei-panzerschmiede-knds-ein-102.html",
-      "publishedAt": "2026-12-18T21:42:32.000Z",
+      "url": "https://www.deutschlandfunk.de/bund-steigt-mit-50-prozent-bei-panzerschmiede-knds-ein-104.html",
+      "publishedAt": "2026-12-19T00:52:26.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "Designierte SPD-Vorsitzende - Schwesig und Heil bekennen sich zur Bundesregierung: \"Gemeinsame Verantwortung\"",
-      "excerpt": "Die designierten SPD-Vorsitzenden Schwesig und Heil haben sich zur Koalition mit der Union bekannt. Beide äußerten sich in Berlin auf einer gemeinsamen Pressekonferenz. Neben der Bundesregierung äußerten sie sich auch zu",
-      "url": "https://www.deutschlandfunk.de/schwesig-und-heil-bekennen-sich-zur-bundesregierung-gemeinsame-verantwortung-100.html",
-      "publishedAt": "2026-12-18T21:42:32.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Tarifverhandlungen - Stahlindustrie: IG Metall weist Angebot der Arbeitgeber zurück",
-      "excerpt": "Für die Stahlindustrie im Nordwesten und im Osten haben Tarifverhandlungen begonnen.",
-      "url": "https://www.deutschlandfunk.de/stahlindustrie-ig-metall-weist-angebot-der-arbeitgeber-zurueck-100.html",
-      "publishedAt": "2026-12-18T21:42:32.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Militär - Türkei will russische Raketenabwehr zugunsten von US-Kampfjets aufgeben",
-      "excerpt": "Die Türkei will ihre russischen Raketenabwehrsysteme vom Typ S-400 ‌aufgeben, um ⁠moderne US-Kampfflugzeuge kaufen ⁠zu können.",
-      "url": "https://www.deutschlandfunk.de/tuerkei-will-russische-raketenabwehr-zugunsten-von-us-kampfjets-aufgeben-100.html",
-      "publishedAt": "2026-12-18T21:42:32.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "USA - Nach Angriff in New Yorker U-Bahn: Hunderte bei Trauerfeier für getöteten Chinesen",
-      "excerpt": "In New York haben hunderte Menschen bei einer Trauerveranstaltung eines von Jugendlichen totgeprügelten Chinesen gedacht.",
-      "url": "https://www.deutschlandfunk.de/nach-angriff-in-new-yorker-u-bahn-hunderte-bei-trauerfeier-fuer-getoeteten-chinesen-100.html",
-      "publishedAt": "2026-12-18T21:42:32.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Trotz Haushaltssperre - AfD-Regierung will Frauenhäuser in Sachsen-Anhalt weiter finanzieren",
-      "excerpt": "In Sachsen-Anhalt will die neue AfD-Regierung Frauenhäuser von der Haushaltssperre ausnehmen.",
-      "url": "https://www.deutschlandfunk.de/afd-regierung-will-frauenhaeuser-in-sachsen-anhalt-weiter-finanzieren-100.html",
-      "publishedAt": "2026-12-18T21:42:32.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Außenminister-Treffen - Wadephul: \"Deutschland bereit, zur Sicherung der freien Schifffahrt in der Straße von Hormus beizutragen\"",
-      "excerpt": "Nach einem Treffen mit sieben internationalen Amtskollegen hat Bundesaußenminister Wadephul die Bereitschaft Deutschlands bekräftigt, einen Beitrag zur Sicherung der freien Schifffahrt in der Straße von Hormus zu leisten",
-      "url": "https://www.deutschlandfunk.de/wadephul-deutschland-bereit-zur-sicherung-der-freien-schifffahrt-in-der-strasse-von-hormus-beizutrag-100.html",
-      "publishedAt": "2026-12-18T21:42:32.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Ukraine-Krieg - Putin ordnet erneut Aufstockung der russischen Armee an",
-      "excerpt": "Der russische Präsident Putin hat zum fünften Mal in diesem Jahr eine Aufstockung der Armee verfügt.",
-      "url": "https://www.deutschlandfunk.de/putin-ordnet-erneut-aufstockung-der-russischen-armee-an-100.html",
-      "publishedAt": "2026-12-18T21:42:32.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Schreiben an Bundestagspräsidentin Klöckner - CDU, CSU, SPD und Grünen schlagen Ilse Aigner offiziell für Amt der Bundespräsidentin vor",
-      "excerpt": "Die Vorsitzenden von CDU, CSU, SPD und Grünen haben Bayerns Landtagspräsidentin Aigner offiziell für das Bundespräsidentenamt vorgeschlagen.",
-      "url": "https://www.deutschlandfunk.de/cdu-csu-spd-und-gruenen-schlagen-ilse-aigner-offiziell-fuer-amt-der-bundespraesidentin-vor-100.html",
-      "publishedAt": "2026-12-18T21:42:32.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Siegmund - Sachsen-Anhalts AfD-Regierung will AfD-Einstufung als rechtsextremistisch prüfen lassen",
-      "excerpt": "In Sachsen-Anhalt will die neue Landesregierung innerhalb der nächsten zwei Wochen entscheiden, ob die Einstufung des AfD-Landesverbands als rechtsextremistisch aufgehoben wird. Ministerpräsident Siegmund sagte dem Porta",
-      "url": "https://www.deutschlandfunk.de/sachsen-anhalts-afd-regierung-will-afd-einstufung-als-rechtsextremistisch-pruefen-lassen-100.html",
-      "publishedAt": "2026-12-18T21:42:32.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Berlin - Bundesrat billigt Führerscheinreform - Kosten sollen gesenkt werden",
-      "excerpt": "Die Reform des Führerschein-Erwerbs ist endgültig beschlossen.",
-      "url": "https://www.deutschlandfunk.de/bundesrat-billigt-fuehrerscheinreform-kosten-sollen-gesenkt-werden-100.html",
-      "publishedAt": "2026-12-18T21:42:32.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Neue EU-Sanktionen - Schröder lässt Aufsichtsratsmandat bei russischer Supermarktkette Hyperglobus ruhen",
-      "excerpt": "Der frühere Bundeskanzler Schröder lässt sein Aufsichtsratsmandat bei der russischen Supermarktkette \"Hyperglobus' ruhen.",
-      "url": "https://www.deutschlandfunk.de/schroeder-laesst-aufsichtsratsmandat-bei-russischer-supermarktkette-hyperglobus-ruhen-102.html",
-      "publishedAt": "2026-12-18T21:42:32.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "\"Interview der Woche\" - Ischinger für geschlossene Reaktion auf russischen Schattenkrieg",
-      "excerpt": "Der Vorsitzende der Münchner Sicherheitskonferenz, Ischinger, hat eine geschlossene Reaktion des Westens auf die hybriden Bedrohungen durch Russland verlangt. Ischinger warnte im \"Interview der Woche\" des Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/ischinger-fuer-geschlossene-reaktion-auf-russischen-schattenkrieg-100.html",
-      "publishedAt": "2026-12-18T21:42:32.000Z",
+      "title": "Potsdam - Zwei Tote nach Zusammenstoß von ICE und Auto in Brandenburg",
+      "excerpt": "In Brandenburg sind beim Zusammenstoß eines ICE-Zuges mit einem Auto zwei Menschen ums Leben gekommen.",
+      "url": "https://www.deutschlandfunk.de/zwei-tote-nach-zusammenstoss-von-ice-und-auto-in-brandenburg-100.html",
+      "publishedAt": "2026-12-19T00:52:26.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
       "title": "EM - Deutsche Handballerinnen erreichen mit Sieg gegen Ungarn Finale - Gegner ist Frankreich",
       "excerpt": "Deutschlands Handballerinnen stehen erstmals seit 32 Jahren im Endspiel einer Europameisterschaft.",
-      "url": "https://www.deutschlandfunk.de/deutsche-handballerinnen-erreichen-mit-sieg-gegen-ungarn-finale-gegner-ist-frankreich-100.html",
-      "publishedAt": "2026-12-18T21:42:32.000Z",
+      "url": "https://www.deutschlandfunk.de/deutsche-handballerinnen-erreichen-mit-sieg-gegen-ungarn-finale-gegner-ist-frankreich-102.html",
+      "publishedAt": "2026-12-19T00:52:26.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
       "title": "Fußball-Bundesliga - Bayern schlagen Bremen mit 2:0",
       "excerpt": "Im Freitagsspiel der Fußball-Bundesliga hat der Deutsche Meister Bayern München gegen Werder Bremen mit 2:0 gewonnen.",
-      "url": "https://www.deutschlandfunk.de/bayern-schlagen-bremen-mit-2-104.html",
-      "publishedAt": "2026-12-18T21:42:32.000Z",
+      "url": "https://www.deutschlandfunk.de/bayern-schlagen-bremen-mit-2-114.html",
+      "publishedAt": "2026-12-19T00:52:26.000Z",
       "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Tarifverhandlungen - Stahlindustrie: IG Metall weist Angebot der Arbeitgeber zurück",
+      "excerpt": "Für die Stahlindustrie im Nordwesten und im Osten Deutschlands haben Tarifverhandlungen begonnen.",
+      "url": "https://www.deutschlandfunk.de/stahlindustrie-ig-metall-weist-angebot-der-arbeitgeber-zurueck-104.html",
+      "publishedAt": "2026-12-19T00:52:26.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Berlin - Gedenken an Terroranschlag auf den Weihnachtsmarkt an der Gedächtniskirche",
+      "excerpt": "Zehn Jahre nach dem islamistischen Terroranschlag auf den Weihnachtsmarkt an der Gedächtniskirche in Berlin erinnern heute Politiker und betroffene Menschen an die Opfer.",
+      "url": "https://www.deutschlandfunk.de/gedenken-an-terroranschlag-auf-den-weihnachtsmarkt-an-der-gedaechtniskirche-100.html",
+      "publishedAt": "2026-12-19T00:52:26.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Bayern - Nach Tod von Hubert Aiwanger: Freie Wähler bestimmen neue Parteiführung",
+      "excerpt": "Gut sechs Wochen nach dem Tod von Hubert Aiwanger wählen die bayerischen Freien Wähler heute eine neue Parteiführung.",
+      "url": "https://www.deutschlandfunk.de/nach-tod-von-hubert-aiwanger-freie-waehler-bestimmen-neue-parteifuehrung-100.html",
+      "publishedAt": "2026-12-19T00:52:26.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Designierte SPD-Vorsitzende - Schwesig und Heil bekennen sich zur Bundesregierung: \"Gemeinsame Verantwortung\"",
+      "excerpt": "Die designierten SPD-Vorsitzenden Schwesig und Heil haben sich zur Koalition mit der Union bekannt. Beide äußerten sich in Berlin auf einer gemeinsamen Pressekonferenz. Neben der Bundesregierung äußerten sie sich auch zu",
+      "url": "https://www.deutschlandfunk.de/schwesig-und-heil-bekennen-sich-zur-bundesregierung-gemeinsame-verantwortung-102.html",
+      "publishedAt": "2026-12-19T00:52:26.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "\"Interview der Woche\" - Ischinger für geschlossene Reaktion auf russischen Schattenkrieg",
+      "excerpt": "Der Vorsitzende der Münchner Sicherheitskonferenz, Ischinger, hat eine geschlossene Reaktion des Westens auf die hybriden Bedrohungen durch Russland verlangt. Ischinger warnte im \"Interview der Woche\" des Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/ischinger-fuer-geschlossene-reaktion-auf-russischen-schattenkrieg-106.html",
+      "publishedAt": "2026-12-19T00:52:26.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Militär - Türkei will russische Raketenabwehr zugunsten von US-Kampfjets aufgeben",
+      "excerpt": "Die Türkei will ihre russischen Raketenabwehrsysteme vom Typ S-400 ‌aufgeben, um ⁠moderne US-Kampfflugzeuge kaufen ⁠zu können.",
+      "url": "https://www.deutschlandfunk.de/tuerkei-will-russische-raketenabwehr-zugunsten-von-us-kampfjets-aufgeben-104.html",
+      "publishedAt": "2026-12-19T00:52:26.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "USA - Nach Angriff in New Yorker U-Bahn: Hunderte bei Trauerfeier für getöteten Chinesen",
+      "excerpt": "In New York haben hunderte Menschen bei einer Trauerveranstaltung eines von Jugendlichen totgeprügelten Chinesen gedacht.",
+      "url": "https://www.deutschlandfunk.de/nach-angriff-in-new-yorker-u-bahn-hunderte-bei-trauerfeier-fuer-getoeteten-chinesen-104.html",
+      "publishedAt": "2026-12-19T00:52:26.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Trotz Haushaltssperre - AfD-Regierung will Frauenhäuser in Sachsen-Anhalt weiter finanzieren",
+      "excerpt": "In Sachsen-Anhalt will die neue AfD-Regierung Frauenhäuser von der Haushaltssperre ausnehmen.",
+      "url": "https://www.deutschlandfunk.de/afd-regierung-will-frauenhaeuser-in-sachsen-anhalt-weiter-finanzieren-104.html",
+      "publishedAt": "2026-12-19T00:52:26.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Außenminister-Treffen - Wadephul: \"Deutschland bereit, zur Sicherung der freien Schifffahrt in der Straße von Hormus beizutragen\"",
+      "excerpt": "Nach einem Treffen mit sieben internationalen Amtskollegen hat Bundesaußenminister Wadephul die Bereitschaft Deutschlands bekräftigt, einen Beitrag zur Sicherung der freien Schifffahrt in der Straße von Hormus zu leisten",
+      "url": "https://www.deutschlandfunk.de/wadephul-deutschland-bereit-zur-sicherung-der-freien-schifffahrt-in-der-strasse-von-hormus-beizutrag-102.html",
+      "publishedAt": "2026-12-19T00:52:26.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Tschentscher: \"Ein starkes Signal an Dobrindt und die Regierung\"",
+      "excerpt": "Hamburgs Erster Bürgermeister sieht in dem Bundesrats-Votum zur AfD einen Auftrag an die Bundesregierung. Falls es zu einem Verbotsverfahren kommen sollte, müsse dies gut vorbereitet sein, sagte Tschentscher in den tages",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html",
+      "publishedAt": "2026-12-18T23:02:23.000Z",
+      "category": "INNENPOLITIK"
     },
     {
       "source": "SPIEGEL.DE",
@@ -651,14 +667,6 @@
     },
     {
       "source": "TAGESSCHAU.DE",
-      "title": "Krim-Brücke: Ukraine greift offenbar erneut an",
-      "excerpt": "Die Ukraine hat nach russischen Angaben erneut die Brücke zur annektierten Halbinsel Krim angegriffen. Der Verkehr wurde eingestellt. Die russische Armee transportiert über die Brücke unter anderem militärische Ausrüstun",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krimbruecke-104.html",
-      "publishedAt": "2026-12-18T09:14:17.000Z",
-      "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
       "title": "Außenministertreffen in Berlin: Was das Format E4-R4 erreichen will",
       "excerpt": "Kann dieses Treffen Bewegung in festgefahrene diplomatische Bemühungen bringen? Außenminister Wadephul empfängt heute seine Amtskollegen im Format E4-R4. Was sich hinter dem Kürzel verbirgt und was das Treffen bringen so",
       "url": "https://www.tagesschau.de/inland/innenpolitik/diplomatie-treffen-berlin-100.html",
@@ -767,14 +775,6 @@
       "excerpt": "Streaminganbieter wie Netflix oder Amazon Prime machen mit Kunden aus Deutschland gute Geschäfte. Davon sollen nun auch deutsche Produktionen profitieren. Der Bundestag beschloss eine Investitionspflicht - es geht um Mil",
       "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-beschliesst-investitionspflicht-fuer-streaminganbieter-100.html",
       "publishedAt": "2026-12-17T18:31:39.000Z",
-      "category": "INNENPOLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "Was das Duo Schwesig-Heil für die Koalition bedeuten könnte",
-      "excerpt": "Manuela Schwesig und Hubertus Heil stehen in den Startlöchern, um die neue SPD-Spitze zu bilden. Was könnte ihre Wahl für die Koalition in Berlin bedeuten? Und wie steht es um das Verhältnis von Schwesig zum Kanzler? Von",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-schwesig-102.html",
-      "publishedAt": "2026-12-17T18:30:17.000Z",
       "category": "INNENPOLITIK"
     },
     {
