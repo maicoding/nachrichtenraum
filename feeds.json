@@ -1,84 +1,36 @@
 {
-  "updatedAt": "2026-12-20T14:53:24.622Z",
+  "updatedAt": "2026-12-20T19:20:04.762Z",
   "messages": [
     {
       "source": "BILD.DE",
-      "title": "Wie sich die SPD für 2027 aufstellt - Manu und ihre Männer",
-      "excerpt": "Meck-Pomm-Regentin Manuela Schwesig will im Team „mit starken Männern“ SPD-Chefin werden.",
-      "url": "https://www.bild.de/politik/inland/wie-sich-die-spd-fuer-2027-aufstellt-manu-und-ihre-maenner-6b278a038046f03a1d38e286",
-      "publishedAt": "2026-12-20T14:53:24.401Z",
+      "title": "BILD exklusiv - Mauert Syrien beim vereinbarten Rückführungs-Deal?",
+      "excerpt": "Das BAMF prüft zuerst den Schutzstatus von Bürgergeld-Empfängern aus Syrien.",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/bild-exklusiv-mauert-syrien-beim-vereinbarten-rueckfuehrungs-deal-6b18fcdf37e774de9ed6aa7c",
+      "publishedAt": "2026-12-20T19:20:04.382Z",
       "category": "POLITIK"
     },
     {
       "source": "BILD.DE",
-      "title": "Bulli, Bulli, bling-bling - Dieser Glitzer-Korso macht gute Laune",
-      "excerpt": "Hannover (Niedersachsen) – Mehr als 400 geschmückte Oldtimer sind bei der 8. Twinkle Light Cruise durch die Innenstadt gerollt. Taus...",
-      "url": "https://www.bild.de/politik/inland/weihnachtszauber-auf-raedern-glitzer-korso-durch-hannover-6b277b06b95cbfb855accc60",
-      "publishedAt": "2026-12-20T14:53:24.401Z",
+      "title": "16 Tote in Serbien! - Steckt Putin hinter der Mega-Explosion?",
+      "excerpt": "Nach der Explosionskatastrophe mit 16 Toten in Serbien verdächtigen US-Geheimdienste Russland.",
+      "url": "https://www.bild.de/politik/inland/serbien-gru-soll-hinter-explosion-mit-16-toten-stecken-6b279f1c88e7817d80a9ef6f",
+      "publishedAt": "2026-12-20T19:20:04.382Z",
       "category": "POLITIK"
     },
     {
       "source": "BILD.DE",
-      "title": "Kommentar von BILD-Chefredakteur Schneider - Blamiert bis auf die Knochen",
-      "excerpt": "Dobrindt will die beschlossene AfD-Kommission nicht einberufen.",
-      "url": "https://www.bild.de/politik/meinung-kommentare-kolumnen/bild-chefredakteur-robert-schneider-ueber-afd-beschluss-blamiert-bis-auf-die-knochen-6b26af689bfc550e37085af1",
-      "publishedAt": "2026-12-20T14:53:24.401Z",
+      "title": "Staatsschutz ermittelt - Pflasterstein-Attacke auf SPD-Zentrale",
+      "excerpt": "Unbekannte beschädigten die Glasfront des Willy-Brandt-Hauses, der Staatsschutz ermittelt.",
+      "url": "https://www.bild.de/politik/inland/staatsschutz-ermittelt-parteizentrale-der-spd-mit-pflastersteinen-beworfen-6b27e3e0b95cbfb855acd6ed",
+      "publishedAt": "2026-12-20T19:20:04.382Z",
       "category": "POLITIK"
     },
     {
       "source": "BILD.DE",
-      "title": "Ausschreitungen in Israel - Netanjahu will Regierung mit Protesten stürzen",
-      "excerpt": "Bei gewaltsamen Demos in Israel wurden mehr als 40 Polizisten verletzt.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/ausschreitungen-in-israel-netanjahu-will-regierung-mit-protesten-stuerzen-6b278136b95cbfb855acccca",
-      "publishedAt": "2026-12-20T14:53:24.401Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Anti-Regierungs-Proteste in Israel - Schwere Ausschreitungen in Tel Aviv",
-      "excerpt": "Tel Aviv (Israel) – Bei gewaltsamen Anti-Regierungs-Protesten in Tel Aviv blockierten Hunderte Randalierer die Stadtautobahn und gri...",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/anti-regierungs-proteste-in-israel-schwere-ausschreitungen-in-tel-aviv-6b2790aeb95cbfb855acce09",
-      "publishedAt": "2026-12-20T14:53:24.401Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Trump-Vize pöbelt zurück - JD Vance von eigenen Leuten ausgebuht",
-      "excerpt": "Phoenix (USA) – Ausgerechnet bei den eigenen Leuten bekommt Trump-Vize J.D. Vance (42) sein Fett weg! Bei einem Treffen junger Repub...",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/j-d-vance-bei-republikanern-ausgebuht-komm-auf-die-buehne-6b27847c8046f03a1d38e215",
-      "publishedAt": "2026-12-20T14:53:24.401Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Innenminister Dobrindt - „Israel-Hasser haben hier nichts zu suchen!“",
-      "excerpt": "Der Bundesinnenminister verurteilt offenen Antisemitismus bei Demonstrationen.",
-      "url": "https://www.bild.de/politik/inland/dobrindt-wer-israels-existenzrecht-ablehnt-hat-hier-nichts-zu-suchen-6b276ebd8046f03a1d38e0c7",
-      "publishedAt": "2026-12-20T14:53:24.401Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Grünen-Ministerpräsident im BILD-Interview - So will Cem Özdemir die AfD schwächen",
-      "excerpt": "Baden-Württembergs Ministerpräsident Cem Özdemir warnt die Union im BILD-Interview eindringlich vor einer Zusammenarbeit mit der AfD...",
-      "url": "https://www.bild.de/politik/gruenen-landeschef-im-bild-interview-so-will-cem-oezdemir-die-afd-schwaechen-6b23e2a3551c32674851f53a",
-      "publishedAt": "2026-12-20T14:53:24.401Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Rekord-Ansturm zu Weihnachten - An diesen Tagen werden die Züge besonders voll",
-      "excerpt": "Mehr als fünf Millionen reisen über Weihnachten mit der Bahn, fünf Prozent mehr als 2025.",
-      "url": "https://www.bild.de/politik/inland/bahnreisen-an-weihnachten-an-diesen-drei-tagen-wird-es-besonders-voll-6b2636f127544939c2f0f347",
-      "publishedAt": "2026-12-20T14:53:24.401Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "18 Uhr gegen Frankreich - Immerhin wünscht Merz den Handball-Frauen Glück",
+      "title": "18 Uhr gegen Frankreich - Kanzler wünscht den Handball-Frauen Glück",
       "excerpt": "Deutschlands Handballerinnen kämpfen um EM-Gold, während Merz dem Finale fernbleibt.",
       "url": "https://www.bild.de/politik/inland/heute-18-uhr-gegen-frankreich-immerhin-wuenscht-der-kanzler-den-handball-frauen-glueck-6b27bf0388e7817d80a9f340",
-      "publishedAt": "2026-12-20T14:53:24.400Z",
+      "publishedAt": "2026-12-20T19:20:04.382Z",
       "category": "POLITIK"
     },
     {
@@ -86,7 +38,7 @@
       "title": "Dubiose Bargeldkasse und viel Geklüngel - Neues Gutachten zur AfD: Landeschef droht Rauswurf",
       "excerpt": "Ein Gutachten macht dem Chef der AfD Niedersachsen, Ansgar Schledde, schwere Vorwürfe.",
       "url": "https://www.bild.de/politik/inland/neues-gutachten-zur-afd-landeschef-aus-niedersachsen-droht-rauswurf-6b1c5b23c7eb3296e00eb25a",
-      "publishedAt": "2026-12-20T14:53:24.400Z",
+      "publishedAt": "2026-12-20T19:20:04.382Z",
       "category": "POLITIK"
     },
     {
@@ -94,7 +46,7 @@
       "title": "200 Drohnen und Raketen! - Putins Krim-Brücke unter Dauerfeuer",
       "excerpt": "Kiew will die Halbinsel mit einer monatelangen Operation militärisch isolieren.",
       "url": "https://www.bild.de/politik/ausland-und-internationales/krim-bruecke-kiew-will-die-halbinsel-systematisch-isolieren-6b27a1a688e7817d80a9efa9",
-      "publishedAt": "2026-12-20T14:53:24.400Z",
+      "publishedAt": "2026-12-20T19:20:04.382Z",
       "category": "POLITIK"
     },
     {
@@ -102,7 +54,7 @@
       "title": "Expertin äußert grausamen Verdacht - Putin erlaubt Kinderehen in besetztem Ukraine-Gebiet",
       "excerpt": "In Saporischschja können Minderjährige ab 14 in Ausnahmefällen heiraten.",
       "url": "https://www.bild.de/politik/ausland-und-internationales/saporischschja-heirat-ab-14-unter-russischer-besatzung-6b27772a8046f03a1d38e145",
-      "publishedAt": "2026-12-20T14:53:24.400Z",
+      "publishedAt": "2026-12-20T19:20:04.382Z",
       "category": "POLITIK"
     },
     {
@@ -110,7 +62,7 @@
       "title": "Geht das nur mir so? - Weihnachten wünsche ich mir einen zuverlässigen Staat",
       "excerpt": "Unfassbar, mit welcher Selbstverständlichkeit der Staat seine Probleme zu unseren macht.",
       "url": "https://www.bild.de/politik/meinung-kommentare-kolumnen/geht-das-nur-mir-so-weihnachten-wuensche-ich-mir-einen-zuverlaessigen-staat-6b266b777609bcda37716b49",
-      "publishedAt": "2026-12-20T14:53:24.400Z",
+      "publishedAt": "2026-12-20T19:20:04.382Z",
       "category": "POLITIK"
     },
     {
@@ -118,7 +70,7 @@
       "title": "Die wichtigsten Fragen und Antworten - Wie wahrscheinlich ist ein AfD-Verbot?",
       "excerpt": "Rund 500 Abgeordnete verlören bei einem erfolgreichen Verfahren ihre Mandate.",
       "url": "https://www.bild.de/politik/inland/afd-verbot-was-experten-sagen-und-was-es-fuer-weidel-siegmund-hiesse-6b26b1c25b72af4e45edab4a",
-      "publishedAt": "2026-12-20T14:53:24.400Z",
+      "publishedAt": "2026-12-20T19:20:04.382Z",
       "category": "POLITIK"
     },
     {
@@ -126,7 +78,7 @@
       "title": "Streit im Umgang mit der AfD - Das Spiel mit dem Feuer",
       "excerpt": "Der Bundesrat will ein AfD-Verbot prüfen lassen, doch Dobrindt bremst.",
       "url": "https://www.bild.de/politik/inland/afd-verbot-nach-bundesrats-beschluss-tobt-streit-in-union-und-spd-6b26a48b9bfc550e37085a44",
-      "publishedAt": "2026-12-20T14:53:24.400Z",
+      "publishedAt": "2026-12-20T19:20:04.382Z",
       "category": "POLITIK"
     },
     {
@@ -134,7 +86,7 @@
       "title": "Blamage für US-Vize - JD Vance von eigenen Anhängern ausgebuht",
       "excerpt": "Diese Rede des US-Vizepräsidenten auf einer Konferenz der rechtspopulistischen Organisation „Turning Point USA“ läuft nicht wie gepl...",
       "url": "https://www.bild.de/politik/ausland-und-internationales/blamage-fuer-us-vize-jd-vance-von-eigenen-anhaengern-ausgebuht-6b27a0b5b95cbfb855accf8f",
-      "publishedAt": "2026-12-20T14:53:24.400Z",
+      "publishedAt": "2026-12-20T19:20:04.382Z",
       "category": "POLITIK"
     },
     {
@@ -142,15 +94,95 @@
       "title": "Neue Kommission einberufen - CDU in Sachsen-Anhalt prüft AfD-Brandmauer",
       "excerpt": "Eine der sensibelsten politischen Fragen für die Union wird in Magdeburg diskutiert.",
       "url": "https://www.bild.de/politik/inland/umgang-mit-der-afd-cdu-sachsen-anhalt-ueberprueft-zukunft-der-brandmauer-6b27756c8046f03a1d38e12c",
-      "publishedAt": "2026-12-20T14:53:24.400Z",
+      "publishedAt": "2026-12-20T19:20:04.382Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Wie sich die SPD für 2027 aufstellt - Manu und ihre Männer",
+      "excerpt": "Meck-Pomm-Regentin Manuela Schwesig will im Team „mit starken Männern“ SPD-Chefin werden.",
+      "url": "https://www.bild.de/politik/inland/wie-sich-die-spd-fuer-2027-aufstellt-manu-und-ihre-maenner-6b278a038046f03a1d38e286",
+      "publishedAt": "2026-12-20T19:20:04.382Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Bulli, Bulli, bling-bling - Dieser Glitzer-Korso macht gute Laune",
+      "excerpt": "Hannover (Niedersachsen) – Mehr als 400 geschmückte Oldtimer sind bei der 8. Twinkle Light Cruise durch die Innenstadt gerollt. Taus...",
+      "url": "https://www.bild.de/politik/inland/weihnachtszauber-auf-raedern-glitzer-korso-durch-hannover-6b277b06b95cbfb855accc60",
+      "publishedAt": "2026-12-20T19:20:04.382Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Kommentar von BILD-Chefredakteur Schneider - Blamiert bis auf die Knochen",
+      "excerpt": "Dobrindt will die beschlossene AfD-Kommission nicht einberufen.",
+      "url": "https://www.bild.de/politik/meinung-kommentare-kolumnen/bild-chefredakteur-robert-schneider-ueber-afd-beschluss-blamiert-bis-auf-die-knochen-6b26af689bfc550e37085af1",
+      "publishedAt": "2026-12-20T19:20:04.382Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Ausschreitungen in Israel - Netanjahu will Regierung mit Protesten stürzen",
+      "excerpt": "Bei gewaltsamen Demos in Israel wurden mehr als 40 Polizisten verletzt.",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/ausschreitungen-in-israel-netanjahu-will-regierung-mit-protesten-stuerzen-6b278136b95cbfb855acccca",
+      "publishedAt": "2026-12-20T19:20:04.382Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Anti-Regierungs-Proteste in Israel - Schwere Ausschreitungen in Tel Aviv",
+      "excerpt": "Tel Aviv (Israel) – Bei gewaltsamen Anti-Regierungs-Protesten in Tel Aviv blockierten Hunderte Randalierer die Stadtautobahn und gri...",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/anti-regierungs-proteste-in-israel-schwere-ausschreitungen-in-tel-aviv-6b2790aeb95cbfb855acce09",
+      "publishedAt": "2026-12-20T19:20:04.382Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Trump-Vize pöbelt zurück - JD Vance von eigenen Leuten ausgebuht",
+      "excerpt": "Phoenix (USA) – Ausgerechnet bei den eigenen Leuten bekommt Trump-Vize J.D. Vance (42) sein Fett weg! Bei einem Treffen junger Repub...",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/j-d-vance-bei-republikanern-ausgebuht-komm-auf-die-buehne-6b27847c8046f03a1d38e215",
+      "publishedAt": "2026-12-20T19:20:04.382Z",
       "category": "POLITIK"
     },
     {
       "source": "DLF",
-      "title": "Sachsen-Anhalt - Magdeburg erinnert an die Opfer des Anschlags auf den Weihnachtsmarkt 2024",
-      "excerpt": "Zwei Jahre nach dem Anschlag auf den Weihnachtsmarkt in Magdeburg wird heute an die Opfer erinnert.",
-      "url": "https://www.deutschlandfunk.de/magdeburg-erinnert-an-die-opfer-des-anschlags-auf-den-weihnachtsmarkt-104.html",
-      "publishedAt": "2026-12-20T14:50:24.000Z",
+      "title": "Europameisterschaft - Deutsche Handballerinnen verlieren EM-Finale gegen Frankreich mit 18:28",
+      "excerpt": "Deutschlands Handballerinnen haben den ersten EM-Titel verpasst. Sie unterlagen im Finale der Europameisterschaft in Kattowitz gegen Frankreich mit 18:28. Für das deutsche Team war es die erste Niederlage bei dieser EM n",
+      "url": "https://www.deutschlandfunk.de/deutsche-handballerinnen-verlieren-em-finale-gegen-frankreich-mit-18-100.html",
+      "publishedAt": "2026-12-20T19:17:46.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Magdeburg - Gedenken an Opfer des Weihnachtsmarkt-Anschlags 2024",
+      "excerpt": "In Magdeburg ist an die Opfer des Anschlags auf den Weihnachtsmarkt vor zwei Jahren erinnert worden. An einem Gedenkgottesdienst in der Johanniskirche nahmen auch Ministerpräsident Siegmund und Oberbürgermeisterin Borris",
+      "url": "https://www.deutschlandfunk.de/gedenken-an-opfer-des-weihnachtsmarkt-anschlags-100.html",
+      "publishedAt": "2026-12-20T19:17:46.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Ringen um AfD-Prüfverfahren - Mehrere Ministerpräsidenten drängen auf Bund-Länder-Kompromiss",
+      "excerpt": "Nach dem Beschluss des Bundesrats zur Prüfung der Chancen eines AfD-Verbotsverfahrens ringen Länder und Bund um das weitere Vorgehen.",
+      "url": "https://www.deutschlandfunk.de/mehrere-ministerpraesidenten-draengen-auf-bund-laender-kompromiss-100.html",
+      "publishedAt": "2026-12-20T19:17:46.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Potsdam - Deutsche Bahn rechnet nach ICE-Unfall mit tagelangen Reparaturen an der Strecke",
+      "excerpt": "Nach dem ICE-Unfall bei Potsdam sind nach Angaben der Deutschen Bahn Reparaturarbeiten an der Unfallstelle nötig.",
+      "url": "https://www.deutschlandfunk.de/deutsche-bahn-rechnet-nach-ice-unfall-mit-tagelangen-reparaturen-an-der-strecke-100.html",
+      "publishedAt": "2026-12-20T19:17:46.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Libanon - Zehntausende Hisbollah-Anhänger demonstrieren in Beirut - Zwei Tote und mehrere Verletzte durch Schüsse",
+      "excerpt": "In der libanesischen Hauptstadt Beirut haben rund 200.000 Anhänger der Hisbollah gegen die Entscheidung der libanesischen Regierung demonstriert, die vom Iran unterstützte Hisbollah zu entwaffnen. Bei Schüssen wurden nac",
+      "url": "https://www.deutschlandfunk.de/zehntausende-hisbollah-anhaenger-demonstrieren-in-beirut-zwei-tote-und-mehrere-verletzte-durch-schue-100.html",
+      "publishedAt": "2026-12-20T19:17:46.000Z",
       "category": "NACHRICHTEN"
     },
     {
@@ -158,79 +190,63 @@
       "title": "Brandenburg - Tesla plant Tausende neue Mitarbeiter für Werksausbau in Grünheide",
       "excerpt": "Der US-Elektroautokonzern Tesla plant, für den Ausbau seines Werks im brandenburgischen Grünheide Tausende Mitarbeiter neu einzustellen. Werksleiter Thierig sagte der Deutschen Presse-Agentur, er gehe davon aus, dass zu ",
       "url": "https://www.deutschlandfunk.de/tesla-plant-tausende-neue-mitarbeiter-fuer-werksausbau-in-gruenheide-100.html",
-      "publishedAt": "2026-12-20T14:50:24.000Z",
+      "publishedAt": "2026-12-20T19:17:46.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "Nach Bundesratsbeschluss - AfD-Verbotsverfahren: Wüst (CDU) ruft Bund und Länder zu Kompromissbereitschaft auf",
-      "excerpt": "In der Diskussion über die Prüfung eines AfD-Verbotsverfahrens hat der nordrhein-westfälische Ministerpräsident Wüst einen Kompromiss zwischen Bund und Ländern angemahnt. Der CDU-Politiker sagte der \"Rheinischen Post\", d",
-      "url": "https://www.deutschlandfunk.de/afd-verbotsverfahren-wuest-cdu-ruft-bund-und-laender-zu-kompromissbereitschaft-auf-100.html",
-      "publishedAt": "2026-12-20T14:50:24.000Z",
+      "title": "Kanada, Schweiz, Australien - Neue Welle von Cyberangriffen: Hunderttausende sensbible Daten erbeutet",
+      "excerpt": "In der Schweiz haben Kriminelle offenbar die Daten von tausenden Polizisten, Richtern und anderen Staatsbediensteten abgegriffen. Auch aus Australien und Kanada wurden neue Cyberangriffe gemeldet.",
+      "url": "https://www.deutschlandfunk.de/neue-welle-von-cyberangriffen-hunderttausende-sensbible-daten-erbeutet-100.html",
+      "publishedAt": "2026-12-20T19:17:46.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "Mecklenburg-Vorpommern - Kritik an Ehrennadel-Auszeichnung für Politiker der rechtsextremen Partei \"Die Heimat\"",
+      "title": "Krieg in der Ukraine - Fünf Tote bei russischen Angriffen auf ukrainische Stadt Saporischschja - Ukraine attackiert erneut Krim-Brücke",
+      "excerpt": "Bei einem russischen Luftangriff auf die ukrainische Stadt Saporischschja sind mindestens fünf Menschen getötet worden.",
+      "url": "https://www.deutschlandfunk.de/fuenf-tote-bei-russischen-angriffen-auf-ukrainische-stadt-saporischschja-ukraine-attackiert-erneut-k-100.html",
+      "publishedAt": "2026-12-20T19:17:46.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Deutscher Fonds für Demokratie - Stiftungen und Vereine wollen zivilgesellschaftliche Projekte in Sachsen-Anhalt unterstützen",
+      "excerpt": "Vor dem Hintergrund der neuen AfD-Landesregierung in Sachsen-Anhalt wollen verschiedene Stiftungen und Vereine mit Spenden zivilgesellschaftliche Projekte in dem Bundesland unterstützen.",
+      "url": "https://www.deutschlandfunk.de/stiftungen-und-vereine-wollen-zivilgesellschaftliche-projekte-in-sachsen-anhalt-unterstuetzen-100.html",
+      "publishedAt": "2026-12-20T19:17:46.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Mecklenburg-Vorpommern - Kritik an Ehrennadel-Auszeichnung für rechtsextremen Politiker in Anklam",
       "excerpt": "In Mecklenburg-Vorpommern sorgt eine Auszeichnung für einen Kommunalpolitiker der rechtsextremen Partei \"Die Heimat\" für Diskussionen.",
-      "url": "https://www.deutschlandfunk.de/kritik-an-ehrennadel-auszeichnung-fuer-politiker-der-rechtsextremen-partei-die-heimat-102.html",
-      "publishedAt": "2026-12-20T14:50:24.000Z",
+      "url": "https://www.deutschlandfunk.de/kritik-an-ehrennadel-auszeichnung-fuer-rechtsextremen-politiker-in-anklam-100.html",
+      "publishedAt": "2026-12-20T19:17:46.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "Nach Wahlniederlage - CDU-Kommission in Sachsen-Anhalt soll ab Januar über Umgang mit AfD beraten",
+      "title": "Fußball-Bundesliga - Freiburg gewinnt gegen Stuttgart - Union Berlin verliert gegen Hoffenheim",
+      "excerpt": "In der Fußball-Bundesliga hat der SC Freiburg gegen den VfB Stuttgart 2:1 gewonnen und ist damit auf Platz zwei der Tabelle vorgerückt. Union Berlin verlor gegen Hoffenheim mit 1:5 und bleibt auf einem direkten Abstiegsp",
+      "url": "https://www.deutschlandfunk.de/freiburg-gewinnt-gegen-stuttgart-union-berlin-verliert-gegen-hoffenheim-100.html",
+      "publishedAt": "2026-12-20T19:17:46.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Sachsen-Anhalt - CDU-Kommission soll ab Januar über Umgang mit AfD beraten",
       "excerpt": "Eine Kommission der CDU in Sachsen-Anhalt soll ab Januar über den künftigen Umgang mit der AfD beraten. Der designierte Leiter der Kommission, der ehemalige Landesinnenminister Stahlknecht, forderte im Magazin \"Stern\" ei",
-      "url": "https://www.deutschlandfunk.de/cdu-kommission-in-sachsen-anhalt-soll-ab-januar-ueber-umgang-mit-afd-beraten-106.html",
-      "publishedAt": "2026-12-20T14:50:24.000Z",
+      "url": "https://www.deutschlandfunk.de/cdu-kommission-soll-ab-januar-ueber-umgang-mit-afd-beraten-100.html",
+      "publishedAt": "2026-12-20T19:17:46.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "Weihnachtsgeschäft - Mehrheit der Einzelhändler zum vierten Advent unzufrieden",
-      "excerpt": "Das ​Weihnachtsgeschäft bleibt für den Einzelhandel auch kurz vor den Feiertagen hinter den Erwartungen zurück.",
-      "url": "https://www.deutschlandfunk.de/mehrheit-der-einzelhaendler-zum-vierten-advent-unzufrieden-100.html",
-      "publishedAt": "2026-12-20T14:50:24.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Karibik - US-Militär greift Schnellboot an - Vier Tote",
-      "excerpt": "Das US-Militär hat nach eigenen Angaben in der Karibik ein Schnellboot zerstört.",
-      "url": "https://www.deutschlandfunk.de/us-militaer-greift-schnellboot-an-vier-tote-104.html",
-      "publishedAt": "2026-12-20T14:50:24.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Bangladesch - Tote bei Zusammenstößen von Sicherheitskräften und Anhängern von Ex-Regierungschefin Hasina",
-      "excerpt": "In Bangladesch hat es bei Zusammenstößen zwischen Sicherheitskräften und Anhängern der abgesetzten Regierungschefin Sheikh Hasina Tote und Verletzte gegeben.",
-      "url": "https://www.deutschlandfunk.de/tote-bei-zusammenstoessen-von-sicherheitskraeften-und-anhaengern-von-ex-regierungschefin-hasina-100.html",
-      "publishedAt": "2026-12-20T14:50:24.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Terrorismusvorwürfe - US-Regierung ermöglicht Abschiebungen von Somaliern ohne dauerhafte Aufenthaltserlaubnis",
-      "excerpt": "Die US-Regierung hat den Weg für die Abschiebung somalischer Flüchtlinge ohne dauerhaften Aufenthaltsstatus geebnet.",
-      "url": "https://www.deutschlandfunk.de/us-regierung-ermoeglicht-abschiebungen-von-somaliern-ohne-dauerhafte-aufenthaltserlaubnis-104.html",
-      "publishedAt": "2026-12-20T14:50:24.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Russische Behördenangaben - Ukraine greift erneut Krim-Brücke an",
-      "excerpt": "Die Ukraine hat nach russischen Behördenangaben erneut die Krim-Brücke angegriffen. Dabei seien mehr als 200 Drohnen und Raketen eingesetzt worden, teilte der von Moskau eingesetzte Gouverneur Aksjonow mit. Der Zugverkeh",
-      "url": "https://www.deutschlandfunk.de/ukraine-greift-erneut-krim-bruecke-an-110.html",
-      "publishedAt": "2026-12-20T14:50:24.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Libanon - Tausende Hisbollah-Anhänger folgen Protestaufruf in Beirut",
-      "excerpt": "In Beirut haben sich Zehntausende Anhänger der Hisbollah zu einer Großkundgebung gegen die libanesische Regierung versammelt.",
-      "url": "https://www.deutschlandfunk.de/tausende-hisbollah-anhaenger-folgen-protestaufruf-in-beirut-100.html",
-      "publishedAt": "2026-12-20T14:50:24.000Z",
+      "title": "Ausschreitungen in Israel - Ministerpräsident Eisenkot ruft zur Deeskalation auf",
+      "excerpt": "Nach den gewaltsamen Protesten gegen die Regierung in Israel hat Ministerpräsident Eisenkot die Opposition zur Mäßigung aufgerufen. Bei einer Kabinettssitzung in Jerusalem sagte er, wer Gewalt auf den Straßen schüre, um ",
+      "url": "https://www.deutschlandfunk.de/ministerpraesident-eisenkot-ruft-zur-deeskalation-auf-100.html",
+      "publishedAt": "2026-12-20T19:17:46.000Z",
       "category": "NACHRICHTEN"
     },
     {
@@ -238,23 +254,7 @@
       "title": "\"New York Times\" - US-Geheimdienste vermuten Russland hinter Explosionskatastrophe in serbischer Sprengstoff-Fabrik",
       "excerpt": "US-Geheimdienste vermuten Russland hinter der Explosionskatastrophe in Serbien. Die \"New York Times\" berichtet unter Berufung auf Geheimdienstkreise und US-Regierungsvertreter, dass der russische Militärgeheimdienst GRU ",
       "url": "https://www.deutschlandfunk.de/us-geheimdienste-vermuten-russland-hinter-explosionskatastrophe-in-serbischer-sprengstoff-fabrik-114.html",
-      "publishedAt": "2026-12-20T14:50:24.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Ausschreitungen in Israel - Eisenkot ruft zur Deeskalation auf",
-      "excerpt": "Nach den gewaltsamen Protesten gegen die Regierung in Israel hat Ministerpräsident Eisenkot die Opposition zur Mäßigung aufgerufen. Bei einer Kabinettssitzung in Jerusalem sagte er, wer Gewalt auf den Straßen schüre, um ",
-      "url": "https://www.deutschlandfunk.de/eisenkot-ruft-zur-deeskalation-auf-102.html",
-      "publishedAt": "2026-12-20T14:50:24.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Nach Bundesrat-Entscheidung - AfD-Verbotsverfahren: Özdemir (Grüne) appelliert an Bund und Länder",
-      "excerpt": "Baden-Württembergs Ministerpräsident Özdemir hat Bund und Länder zu Kompromissbereitschaft aufgefordert, was ein Prüfverfahren für ein AfD-Verbot anbelangt. Der Grünen-Politiker sagte der \"Bild am Sonntag\", die Länder hä",
-      "url": "https://www.deutschlandfunk.de/afd-verbotsverfahren-oezdemir-gruene-appelliert-an-bund-und-laender-100.html",
-      "publishedAt": "2026-12-20T14:50:24.000Z",
+      "publishedAt": "2026-12-20T19:17:46.000Z",
       "category": "NACHRICHTEN"
     },
     {
@@ -262,32 +262,200 @@
       "title": "Fernverkehr - Bundesverkehrsminister Bilger will Ticketschranken an deutsche Bahnhöfen testen - Kritik von Grünen",
       "excerpt": "Bundesverkehrsminister Bilger zeigt sich offen für Ticketschranken an deutschen Bahnhöfen.",
       "url": "https://www.deutschlandfunk.de/bundesverkehrsminister-bilger-will-ticketschranken-an-deutsche-bahnhoefen-testen-kritik-von-gruenen-100.html",
-      "publishedAt": "2026-12-20T14:50:24.000Z",
+      "publishedAt": "2026-12-20T19:17:46.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "Deutsche Bahn kauft Leipziger Hauptbahnhof zurück",
+      "title": "Weihnachtsgeschäft - Mehrheit der Einzelhändler unzufrieden",
+      "excerpt": "Das ​Weihnachtsgeschäft bleibt für den Einzelhandel auch kurz vor den Feiertagen hinter den Erwartungen zurück.",
+      "url": "https://www.deutschlandfunk.de/mehrheit-der-einzelhaendler-unzufrieden-100.html",
+      "publishedAt": "2026-12-20T19:17:46.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Digitale Gewalt - RTL-Moderatorin Höppner erstattet Anzeige wegen Deepfake-Video",
+      "excerpt": "Die TV-Moderatorin Mareile Höppner hat nach eigenen Angaben bei der Polizei Anzeige wegen eines sogenannten Deepfake-Videos erstattet.",
+      "url": "https://www.deutschlandfunk.de/rtl-moderatorin-hoeppner-erstattet-anzeige-wegen-deepfake-video-100.html",
+      "publishedAt": "2026-12-20T19:17:46.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Von Investor - Deutsche Bahn kauft Leipziger Hauptbahnhof zurück",
       "excerpt": "Die Deutsche Bahn kauft den Leipziger Hauptbahnhof zurück.",
       "url": "https://www.deutschlandfunk.de/deutsche-bahn-kauft-leipziger-hauptbahnhof-zurueck-100.html",
-      "publishedAt": "2026-12-20T14:50:24.000Z",
+      "publishedAt": "2026-12-20T19:17:46.000Z",
       "category": "NACHRICHTEN"
     },
     {
-      "source": "DLF",
-      "title": "Erinnerung an Breitscheidplatz-Attentat - Steinmeier beklagt Versagen des Staates",
-      "excerpt": "Bundespräsident Steinmeier hat bei der Gedenkfeier für die Opfer des Breitscheidplatz-Attentates in Berlin ein Versagen des Staates beklagt. Steinmeier sagte, den Angehörigen sei zu ihrem Verlust und ihren Traumata auch ",
-      "url": "https://www.deutschlandfunk.de/steinmeier-beklagt-versagen-des-staates-106.html",
-      "publishedAt": "2026-12-20T14:50:24.000Z",
-      "category": "NACHRICHTEN"
+      "source": "TAZ.DE",
+      "title": "Skispringen der Frauen: Die Hoffnungsträgerinnen",
+      "excerpt": "Das Erfolgsrezept für die Premiere der Vierschanzentournee lautet schlicht: „Kopf ausschalten“. Agnes Reisch könnte der erste Star der Schanze werden. mehr...",
+      "url": "https://taz.de/Skispringen-der-Frauen/!6240000/",
+      "publishedAt": "2026-12-20T18:39:00.000Z",
+      "category": "POLITIK"
     },
     {
-      "source": "DLF",
-      "title": "Diplomatie - Eisenkot spricht mit VAE-Präsident al-Nahjan",
-      "excerpt": "Israels neue Regierung und die Vereinigten Arabischen Emirate wollen weiter eng zusammenarbeiten.",
-      "url": "https://www.deutschlandfunk.de/eisenkot-spricht-mit-vae-praesident-al-nahjan-100.html",
-      "publishedAt": "2026-12-20T14:50:24.000Z",
-      "category": "NACHRICHTEN"
+      "source": "TAZ.DE",
+      "title": "Theaterpremiere am Berliner Maxim Gorki: Die Avantgarde bittet zur Kissenschlacht",
+      "excerpt": "Konsequent setzt Çagla Ilk als Gorki-Intendantin auf die betagte Avantgarde. Nun hatte Yvonne Rainers „Hellzapoppin: What about the bees?“ Premiere. mehr...",
+      "url": "https://taz.de/Theaterpremiere-am-Berliner-Maxim-Gorki/!6240047/",
+      "publishedAt": "2026-12-20T18:38:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Korkbranche im Klimastress: Wie lange können die Korken noch knallen?",
+      "excerpt": "Die Welt trinkt weniger Wein und braucht deshalb weniger Korken, klagt die Branche. Doch wegen der Klimakrise muss sie sich ohnehin umorientieren. mehr...",
+      "url": "https://taz.de/Korkbranche-im-Klimastress/!6239926/",
+      "publishedAt": "2026-12-20T18:37:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Tiktok und Meta: Selbst Schuld",
+      "excerpt": "Die EU kämpft vergeblich gegen Big Tech. Droht Regulierung, schieben TikTok und Meta die Verantwortung auf die User. mehr...",
+      "url": "https://taz.de/Tiktok-und-Meta/!6239986/",
+      "publishedAt": "2026-12-20T18:37:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Diskussion über AfD-Verbot: Eine wirklich ganz famose Idee!",
+      "excerpt": "Alexander Dobrindt (CSU) will die Arbeitsgruppe zum AfD-Verbot nicht einberufen. Dabei ist rechtsextrem schon per Definition verfassungsfeindlich. mehr...",
+      "url": "https://taz.de/Diskussion-ueber-AfD-Verbot/!6235474/",
+      "publishedAt": "2026-12-20T18:35:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Russlands hybride Kriegsführung: Stören, sabotieren, ins Wanken bringen",
+      "excerpt": "In Osteuropa häuft sich Sabotage, hinter der Russland stecken soll. In der Ostsee, im Schwarzen Meer – und in Serbien bei der Fabrikexplosion. mehr...",
+      "url": "https://taz.de/Russlands-hybride-Kriegsfuehrung/!6240059/",
+      "publishedAt": "2026-12-20T18:32:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Explosion in serbischer Munitionsfabrik: Zwischen den Fronten",
+      "excerpt": "Der Angriff auf ein Rüstungsunternehmen nahe Belgrad schwächt Serbien mitten im Machtwechsel. Die neue Regierung muss sich klar positionieren. mehr...",
+      "url": "https://taz.de/Explosion-in-serbischer-Munitionsfabrik/!6240060/",
+      "publishedAt": "2026-12-20T18:32:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Neuer ukrainischer Angriff auf Krim-Brücke",
+      "excerpt": "Das Prestige-Projekt von Kremlchef Putin ist erneut Ziel ukrainischer Angriffe geworden. 200 Drohnen und Raketen sollen nach russischen Angaben auf die Krim-Brücke abgeschossen worden sein.",
+      "url": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
+      "publishedAt": "2026-12-20T17:56:12.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Explosionen in Baric: Serbische Ermittler schweigen zur Rolle Russlands",
+      "excerpt": "War die Explosion der Sprengstofffabrik in Baric ein Anschlag des russischen Geheimdienstes? Ein Bericht der New York Times legt das unter Berufung auf US-Geheimdienste nahe. In Serbien sind die Reaktionen verhalten. Von",
+      "url": "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-102.html",
+      "publishedAt": "2026-12-20T17:01:32.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Hans Fallada am Deutschen Theater Berlin: Die Hölle aus deutschen Eichen ist wohltemperiert",
+      "excerpt": "Jette Steckel will am Deutschen Theater Hans Falladas „Jeder stirbt für sich allein“ ins Heute heben. Tolles Schauspiel, aber zu sehr wie Hollywood. mehr...",
+      "url": "https://taz.de/Hans-Fallada-am-Deutschen-Theater-Berlin/!6240002/",
+      "publishedAt": "2026-12-20T16:31:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Demonstrationen in Israel: Klare Kante gegen Rassisten",
+      "excerpt": "Israels neue Regierung hat einen politischen Wandel versprochen. Sie muss die Gewalt gegen die arabische Bevölkerung stoppen, will sie glaubhaft sein. mehr...",
+      "url": "https://taz.de/Demonstrationen-in-Israel/!6240016/",
+      "publishedAt": "2026-12-20T16:30:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Prüfung eines AfD-Verbotsantrags: Eine Alternative von Dobrindt",
+      "excerpt": "Die Bundesländer wollen die Erfolgsaussichten eines AfD-Verbotsantrags prüfen. Innenminister Dobrindt setzt stattdessen auf ein Expertengremium. mehr...",
+      "url": "https://taz.de/Pruefung-eines-AfD-Verbotsantrags/!6240027/",
+      "publishedAt": "2026-12-20T16:30:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Widerstand gegen neue Verordnung: Brandenburg setzt Unesco-Titel aufs Spiel",
+      "excerpt": "Im Biosphärenreservat Schorfheide-Chorin sollen in geschützen Gebieten Wohnungen gebaut werden dürfen. Folge könnte die Aberkennung des Unesco-Titels sein. mehr...",
+      "url": "https://taz.de/Widerstand-gegen-neue-Verordnung/!6238957/",
+      "publishedAt": "2026-12-20T16:28:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "SPIEGEL.DE",
+      "title": "Mecklenburg-Vorpommern: Ehrennadel für rechtsextremen Lokalpolitiker umstritten",
+      "excerpt": "Ein ehemaliger NPD-Anwalt und Rechtsextremist hat in Mecklenburg-Vorpommern eine Anerkennung für langjähriges Engagement erhalten. Der Bürgermeister von Anklam hält die Verleihung für »eine Schande«.",
+      "url": "https://www.spiegel.de/politik/deutschland/mecklenburg-vorpommern-ehrennadel-fuer-rechtsextremen-lokalpolitiker-umstritten-a-dad60385-d933-45b7-b301-a4e38b2300de#ref=rss",
+      "publishedAt": "2026-12-20T16:25:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "SPIEGEL.DE",
+      "title": "Die Linke: Seda Başay-Yıldız über ihre Chancen bei der Bundespräsidentinnen-Wahl",
+      "excerpt": "Seda Başay-Yıldız war Anwältin der NSU-Opfer, aber auch von IS-Anhängerinnen. Die Linke hat sie als Bundespräsidentin nominiert. Hier spricht sie über ihre Chancen gegen Ilse Aigner – und ihr Verhältnis zur AfD.",
+      "url": "https://www.spiegel.de/politik/deutschland/die-linke-seda-basay-yildiz-ueber-ihre-chancen-bei-der-bundespraesidentinnen-wahl-a-0488a841-b6bb-4190-97d1-77785bf558e1#ref=rss",
+      "publishedAt": "2026-12-20T16:19:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Ukraine, Vögel auf Euros, AfD: „Selenskyj, übernehmen Sie“",
+      "excerpt": "Diese Woche: über Machtwechsel in Kyjiw und Moskau, überfremdete Euroscheine und die AfD in Sachsen-Anhalt als Altpartei. mehr...",
+      "url": "https://taz.de/Ukraine-Voegel-auf-Euros-AfD/!6240004/",
+      "publishedAt": "2026-12-20T15:58:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Vermächtnis der Gegenkultur: Als die Zivilgesellschaft entstand",
+      "excerpt": "Leicht ist es, sich über das links-alternative Pathos der Selbstbefreiung in den 1970er Jahren lustig zu machen. Dabei könnte es derzeit wieder helfen. mehr...",
+      "url": "https://taz.de/Vermaechtnis-der-Gegenkultur/!6236321/",
+      "publishedAt": "2026-12-20T15:28:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Prozess wird neu aufgerollt: Totschlag oder doch Mord aus rassistischen Motiven?",
+      "excerpt": "Mahdi Ben Nacer wurde 2023 erschossen, ein AfD-Anhänger wurde dafür sehr milde verurteilt. Wegen rechtlicher Fehler beginnt nun ein Revisionsprozess. mehr...",
+      "url": "https://taz.de/Prozess-wird-neu-aufgerollt/!6240046/",
+      "publishedAt": "2026-12-20T15:18:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Bauamnestie in Italien: Gebaut, vergessen, bald legal",
+      "excerpt": "Rechtzeitig vor Weihnachten dürfte Freude bei Italiens Eigenheimbesitzern aufkommen. Ministerpräsidentin Meloni beschert ihnen eine „Bauamnestie“. mehr...",
+      "url": "https://taz.de/Bauamnestie-in-Italien/!6240058/",
+      "publishedAt": "2026-12-20T14:53:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Kulturelle Bildung in Berlin: Ein Haus für alle Kinder",
+      "excerpt": "Das Labyrinth Kindermuseum schafft Raum für Begegnung, Selbstbestimmung und gemeinsames Lernen. Doch die Sanierung stellt die Zukunft der Einrichtung infrage. mehr...",
+      "url": "https://taz.de/Kulturelle-Bildung-in-Berlin/!6239162/",
+      "publishedAt": "2026-12-20T14:30:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Vor Verhandlungsbeginn im Fall Lorenz A.: Die „entscheidenden Sekunden“ schon mal im Podcast",
+      "excerpt": "Im Fall Lorenz A. kündigt die „Nordwest Zeitung“ an, die Tatnacht anhand von Ermittlungsakten zu rekonstruieren. Der Prozess beginnt erst im Januar. mehr...",
+      "url": "https://taz.de/Vor-Verhandlungsbeginn-im-Fall-Lorenz-A/!6238995/",
+      "publishedAt": "2026-12-20T14:27:00.000Z",
+      "category": "POLITIK"
     },
     {
       "source": "TAGESSCHAU.DE",
@@ -298,91 +466,11 @@
       "category": "INNENPOLITIK"
     },
     {
-      "source": "TAGESSCHAU.DE",
-      "title": "Neuer ukrainischer Angriff auf Krim-Brücke",
-      "excerpt": "Das Prestige-Projekt von Kremlchef Putin ist erneut Ziel ukrainischer Angriffe geworden. 200 Drohnen und Raketen sollen nach russischen Angaben auf die Krim-Brücke abgeschossen worden sein.",
-      "url": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
-      "publishedAt": "2026-12-20T14:06:43.000Z",
-      "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Erinnerungskultur und Nationalismus: Vergessensweltmeister",
-      "excerpt": "Rechte Schlussstrichforderungen treffen auf linke Abgesänge auf die Erinnerungskultur: Über hilflose Antworten und Vergangenheitsverdrängung. mehr...",
-      "url": "https://taz.de/Erinnerungskultur-und-Nationalismus/!6239855/",
-      "publishedAt": "2026-12-20T13:59:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Neue Kämpfe in DR Kongo: UN-Blauhelme sollen ins Kriegsgebiet zurückkehren",
-      "excerpt": "Der UN-Sicherheitsrat stoppt den Abzug aus der DR Kongo: UN-Soldaten sollen nach Süd-Kivu zurück. Dort sind Kongos Rebellen erneut auf dem Vormarsch. mehr...",
-      "url": "https://taz.de/Neue-Kaempfe-in-DR-Kongo/!6240057/",
-      "publishedAt": "2026-12-20T13:49:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Tarifeinigung für Charité-Mitarbeiter: Endlich Entlastung für die Belegschaft",
-      "excerpt": "Monatelang verhandelten die Uni-Klinik Charité und Verdi über einen neuen Tarifvertrag, der vor allem die Belastung in den Blick nimmt. Nun gibt es eine Einigung. mehr...",
-      "url": "https://taz.de/Tarifeinigung-fuer-Charite-Mitarbeiter/!6240142/",
-      "publishedAt": "2026-12-20T13:40:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Popband U2: Man nimmt sie in Kauf wie Laubbläser im Herbst",
-      "excerpt": "Warum sollte U2 plötzlich gut sein, fragt sich unser Autor. Sind Supertramp und die Eagles jetzt auch cool? mehr...",
-      "url": "https://taz.de/Popband-U2/!6232803/",
-      "publishedAt": "2026-12-20T13:36:00.000Z",
-      "category": "POLITIK"
-    },
-    {
       "source": "TAZ.DE",
       "title": "Anti-Eisenkot-Proteste in Israel: Radikale Kraftprobe",
       "excerpt": "Erneut protestieren tausende Pro-Netanjahu-Anhänger:innen in Tel Aviv gewaltvoll gegen die neue israelische Regierung. Es droht politische Instabilität. mehr...",
       "url": "https://taz.de/Anti-Eisenkot-Proteste-in-Israel/!6239983/",
       "publishedAt": "2026-12-20T13:26:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Debatte um AfD-Verbot: NRW-Ministerpräsident Wüst dringt auf Einigung",
-      "excerpt": "Der Bundesrat fordert eine Bund-Länder-Arbeitsgruppe, um die Option eines Verbotsverfahrens auszuloten. Der Bundesinnenminister hält dagegen. Und nun? mehr...",
-      "url": "https://taz.de/Debatte-um-AfD-Verbot/!6240129/",
-      "publishedAt": "2026-12-20T13:14:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Neues Gesetz zur Vorratsdatenspeicherung: Es riecht nach Überwachungsstaat",
-      "excerpt": "Ein neues Gesetz verpflichtet Internet-Provider, IP-Adressen drei Monate lang zu speichern. Es gibt kaum Widerstand. mehr...",
-      "url": "https://taz.de/Neues-Gesetz-zur-Vorratsdatenspeicherung/!6240009/",
-      "publishedAt": "2026-12-20T13:09:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Toppspiel in der Bundesliga: Dortmund rettet Demichelis den Job",
-      "excerpt": "RB Leipzig taumelte Richtung Winterpause, gegen Borussia Dortmund zeigte die Mannschaft ihre beste Saisonleistung. Kehrt jetzt Ruhe in den Klub ein? mehr...",
-      "url": "https://taz.de/Toppspiel-in-der-Bundesliga/!6240028/",
-      "publishedAt": "2026-12-20T12:55:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Zwischen KI und Traditionskunst: Wie das Neue in die Welt kommt",
-      "excerpt": "Abstraktes auf Fotopapier und chilenisches Design aus besseren Zeiten, während die KI im Überfluss heraushaut: Ausstellungen in Frankfurt im Dezember. mehr...",
-      "url": "https://taz.de/Zwischen-KI-und-Traditionskunst/!6236224/",
-      "publishedAt": "2026-12-20T12:49:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Demonstration in Beirut: Tausende Hisbollah-Anhänger folgen Protestaufruf",
-      "excerpt": "Mit einer Großkundgebung in Beirut erhöht die Hisbollah weiter den Druck auf die Regierung. Wie weit wird der Machtkampf gehen? mehr...",
-      "url": "https://taz.de/Demonstration-in-Beirut/!6240124/",
-      "publishedAt": "2026-12-20T12:39:00.000Z",
       "category": "POLITIK"
     },
     {
@@ -394,16 +482,8 @@
       "category": "AUSLANDSPOLITIK"
     },
     {
-      "source": "TAZ.DE",
-      "title": "Der Politik-Podcast der taz: SPD im Krisenmodus – Ist Schwesig die Antwort?",
-      "excerpt": "Die SPD hat eine neue Spitze: Manuela Schwesig gilt als Hoffnungsträgerin, kann sie die SPD aus dem Umfragetief holen? Und wofür steht Hubertus Heil? mehr...",
-      "url": "https://taz.de/Der-Politik-Podcast-der-taz/!6240080/",
-      "publishedAt": "2026-12-20T12:33:00.000Z",
-      "category": "POLITIK"
-    },
-    {
       "source": "SPIEGEL.DE",
-      "title": "SPD schlägt Stellvertreter vor – Bremens Bürgermeister Andreas Bovenschulte soll Vize werden",
+      "title": "SPD: Andreas Bovenschulte soll Stellvertreter im Parteivorstand werden",
       "excerpt": "Mit Manuela Schwesig und Hubertus Heil hat die SPD eine neue designierte Parteispitze. Nun stehen auch die Namen der künftigen Stellvertreter fest, darunter Bremens Bürgermeister Andreas Bovenschulte.",
       "url": "https://www.spiegel.de/politik/deutschland/spd-schlaegt-stellvertreter-vor-bremens-buergermeister-andreas-bovenschulte-soll-vize-werden-a-32daf741-d439-4628-94e1-e859ddc26ad1#ref=rss",
       "publishedAt": "2026-12-20T12:27:00.000Z",
@@ -418,25 +498,9 @@
       "category": "WIRTSCHAFT & PREISE"
     },
     {
-      "source": "TAZ.DE",
-      "title": "Demokratische Projekte in Sachsen-Anhalt: Schöne Bescherung",
-      "excerpt": "Die AfD hat in Sachsen-Anhalt die kritische Zivilgesellschaft zum Gegner erklärt. Der springen nun Promis und Stiftungen zur Seite. Reicht das? mehr...",
-      "url": "https://taz.de/Demokratische-Projekte-in-Sachsen-Anhalt/!6236263/",
-      "publishedAt": "2026-12-20T12:17:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Natürliche CO₂-Speicherung: Gegen Klimawandel ist ein Moos gewachsen",
-      "excerpt": "Zur Klimaschutzstrategie Schleswig-Holsteins gehört die Wiedervernässung von Mooren. Es ist eine günstige Methode zur CO₂-Bindung und schützt die Natur. mehr...",
-      "url": "https://taz.de/Natuerliche-CO2-Speicherung/!6237604/",
-      "publishedAt": "2026-12-20T12:07:00.000Z",
-      "category": "POLITIK"
-    },
-    {
       "source": "TAGESSCHAU.DE",
       "title": "Özdemir drängt auf Kooperation für Arbeitsgruppe zu AfD-Verbotsverfahren",
-      "excerpt": "Nachdem der Bundesrat für eine Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens gestimmt hat, bremste Innenminister Dobrindt. Ministerpräsident Özdemir hält den Konflikt für lösbar. Und Ministerpräsident Wüst ruft z",
+      "excerpt": "Seit der Bundesrat für eine Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens gestimmt hat, bremst Innenminister Dobrindt. Ministerpräsident Özdemir hält den Konflikt für lösbar. Und Ministerpräsident Wüst ruft zum K",
       "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html",
       "publishedAt": "2026-12-20T11:36:08.000Z",
       "category": "INNENPOLITIK"
@@ -450,59 +514,11 @@
       "category": "AUSLANDSPOLITIK"
     },
     {
-      "source": "TAZ.DE",
-      "title": "Wintermeister Bayer Leverkusen: Gelungenes Täuschungsmanöver",
-      "excerpt": "Bayer Leverkusen wird plötzlich Winter- und Weihnachtsmeister. Im Saisonverlauf hat lange nichts darauf hingedeutet. Das Team aber ist hochwertig. mehr...",
-      "url": "https://taz.de/Wintermeister-Bayer-Leverkusen/!6239989/",
-      "publishedAt": "2026-12-20T10:57:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "US-Senat blockiert: Trumps Verteidigungshaushalt geht nicht durch",
-      "excerpt": "Der US-Präsident wollte Militärausgaben in Höhe von 1,15 Billionen US-Dollar. Im Kongress scheiterte das an Demokraten und auch eigenen Abgeordneten. mehr...",
-      "url": "https://taz.de/US-Senat-blockiert/!6240056/",
-      "publishedAt": "2026-12-20T10:48:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Freie Wähler in Bayern: In Aiwangers Fußstapfen",
-      "excerpt": "Nach dem Tod von Hubert Aiwanger küren die Freien Wähler eine neue Doppelspitze: Fabian Mehring und Sonja Rahm sollen die Partei führen. mehr...",
-      "url": "https://taz.de/Freie-Waehler-in-Bayern/!6240003/",
-      "publishedAt": "2026-12-20T10:23:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Darts-WM vor Weihnachten: Sinkende Sterne",
-      "excerpt": "Die erste Runde der Darts-WM 2027 ist durch, die zweite wird noch vor Weihnachten gespielt sein. Das Event platzt inzwischen aus allen Nähten. mehr...",
-      "url": "https://taz.de/Darts-WM-vor-Weihnachten/!6239988/",
-      "publishedAt": "2026-12-20T10:09:00.000Z",
-      "category": "POLITIK"
-    },
-    {
       "source": "TAGESSCHAU.DE",
       "title": "US-Militär tötet erneut mutmaßliche Drogenschmuggler",
       "excerpt": "Die US-Armee hat erneut ein mutmaßliches Boot von Drogenschmugglern vor der Küste Südamerikas angegriffen und vier Menschen getötet. Kritiker bezweifeln die Rechtmäßigkeit der Aktionen in internationalen Gewässern.",
       "url": "https://www.tagesschau.de/ausland/amerika/us-angriff-drogenboot-100.html",
       "publishedAt": "2026-12-20T09:35:21.000Z",
-      "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Neuer Wiesbaden-„Tatort“: Cluedo trifft Hamlet",
-      "excerpt": "Kommissar Murot verhandelt in Wiesbaden existenzielle Themen – wie den Tod. Das ist anrührend. Und die Frage ist: Ist der Tumor jetzt zurück? mehr...",
-      "url": "https://taz.de/Neuer-Wiesbaden-Tatort/!6236243/",
-      "publishedAt": "2026-12-20T09:30:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "Neue Welle von Cyberangriffen in Australien",
-      "excerpt": "In Australien häufen sich die Cyberattacken. Nach Angriffen auf die Supermarktkette Woolworth und den Discounter Aldi traf es jetzt das Innenministerium. Das sei noch nicht das Ende, warnen Experten.",
-      "url": "https://www.tagesschau.de/ausland/ozeanien/hackerangriff-australiern-100.html",
-      "publishedAt": "2026-12-20T08:17:01.000Z",
       "category": "AUSLANDSPOLITIK"
     },
     {
@@ -722,28 +738,12 @@
       "category": "AUSLANDSPOLITIK"
     },
     {
-      "source": "SPIEGEL.DE",
-      "title": "Ilse Aigner: CSU-Politikerin ist nun offiziell Kandidatin für das Amt der Bundespräsidentin",
-      "excerpt": "Im Januar soll die CSU-Politikerin Aigner von der Bundesversammlung in das höchste Amt im Staat gewählt werden. In einem Brief loben die Spitzen der Koalitionsparteien und der Grünen ihren »klaren Kompass«.",
-      "url": "https://www.spiegel.de/politik/deutschland/ilse-aigner-ist-nun-auch-offiziell-kandidatin-fuer-das-amt-der-bundespraesidentin-a-fd5da770-2e64-4374-a5ab-888ae098318d#ref=rss",
-      "publishedAt": "2026-12-18T16:44:00.000Z",
-      "category": "POLITIK"
-    },
-    {
       "source": "TAGESSCHAU.DE",
       "title": "Von Pflegereform bis Zuckersteuer: Was der Bundesrat noch gebilligt hat",
       "excerpt": "Von Pflegereform über Zuckersteuer bis Spritpreisdeckel: Der Bundesrat hat über zahlreiche Gesetze abgestimmt - einige greifen bereits ab Januar. Ein Überblick über alle beschlossenen Regelungen.",
       "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-pflege-organspende-zuckersteuer-100.html",
       "publishedAt": "2026-12-18T16:33:43.000Z",
       "category": "INNENPOLITIK"
-    },
-    {
-      "source": "SPIEGEL.DE",
-      "title": "Bundesrat stimmt für neue AfD-Arbeitsgruppe - Ministerpräsidenten kritisieren Siegmund",
-      "excerpt": "Eine große Mehrheit der Länder im Bundesrat stimmt für eine neue Arbeitsgruppe, die ein AfD-Verbot prüfen soll. Im Zentrum der Debatte: Sachsen-Anhalts Ministerpräsident Ulrich Siegmund.",
-      "url": "https://www.spiegel.de/politik/deutschland/bundesrat-stimmt-fuer-neue-afd-arbeitsgruppe-ministerpraesidenten-kritisieren-siegmund-a-48dd76b9-2527-4ebd-8128-a8b20a89acee#ref=rss",
-      "publishedAt": "2026-12-18T16:29:00.000Z",
-      "category": "POLITIK"
     },
     {
       "source": "TAGESSCHAU.DE",
