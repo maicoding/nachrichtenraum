@@ -1,28 +1,12 @@
 {
-  "updatedAt": "2026-12-25T01:51:43.606Z",
+  "updatedAt": "2026-12-25T09:00:46.007Z",
   "messages": [
     {
       "source": "BILD.DE",
-      "title": "Hass-Botschaft zu Weihnachten - Medwedew will Europas Politiker brennen sehen",
-      "excerpt": "Russlands Ex-Präsident fordert zu Weihnachten neue Scheiterhaufen der Inquisition.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/medwedjew-hetzt-gegen-merz-und-von-der-leyen-scheiterhaufen-6b2d7391a11b8fcd31848396",
-      "publishedAt": "2026-12-25T01:51:43.063Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Plötzlich ganz romantisch - KI ignoriert Auftrag und schreibt Oper über Liebe",
-      "excerpt": "OpenAI-Maschinen schufen Gedichte, Musik und Geschichten – ohne Beleg für eigene Gefühle.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/openai-ki-sollte-computerchips-verbessern-und-schrieb-eine-oper-ueber-liebe-6b2d4e3f5a25007e0a36a820",
-      "publishedAt": "2026-12-25T01:51:43.063Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Immobilien-Prognose für 2027 - Mieter zahlen drauf, Käufer können handeln",
-      "excerpt": "Frankfurt/Main – Die einen suchen verzweifelt eine bezahlbare Wohnung, die anderen bleiben auf ihren Häusern sitzen.",
-      "url": "https://www.bild.de/politik/inland/immobilien-prognose-fuer-2027-mieter-zahlen-drauf-kaeufer-koennen-handeln-6b2d4861a11b8fcd3184822a",
-      "publishedAt": "2026-12-25T01:51:43.063Z",
+      "title": "Streit um Weihnachtsansprache - Schröder spricht über Frieden, ohne Russland zu erwähnen",
+      "excerpt": "FDP-Politikerin Strack-Zimmermann kritisiert den Altkanzler für seine Weihnachtsbotschaft.",
+      "url": "https://www.bild.de/politik/inland/streit-um-weihnachtsansprache-schroeder-spricht-ueber-frieden-ohne-russland-zu-erwaehnen-6b2e1b83a11b8fcd318486b8",
+      "publishedAt": "2026-12-25T09:00:45.790Z",
       "category": "POLITIK"
     },
     {
@@ -30,7 +14,47 @@
       "title": "Polizei und Extremismusforscher schlagen Alarm - Experten warnen vor Unruhen bei AfD-Verbot",
       "excerpt": "Experten sind sich einig: Ein Parteiverbot könnte Proteste gewaltsam eskalieren lassen.",
       "url": "https://www.bild.de/politik/polizei-und-extremismusforscher-schlagen-alarm-experten-warnen-vor-unruhen-bei-afd-verbot-6b2a438f66f4895ef19b86a2",
-      "publishedAt": "2026-12-25T01:51:43.063Z",
+      "publishedAt": "2026-12-25T09:00:45.790Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "US-Gesetz sorgt für Empörung - Kopiert Trump bald Schwarzwälder Schinken?",
+      "excerpt": "Ein US-Gesetz könnte Europas Schutz regionaler Lebensmittel gefährden.",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/amerikanisches-gesetz-sorgt-fuer-empoerung-droht-jetzt-schwarzwaelder-schinken-aus-amerika-6b2e0bb6a11b8fcd3184860d",
+      "publishedAt": "2026-12-25T09:00:45.790Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Exklusiv - Sicherheitslücke bei Afghanistan-Migranten aufgedeckt!",
+      "excerpt": "Zehntausende Afghanen hat Deutschland seit 2021 über Aufnahmeprogramme geholt. Die Fakten.",
+      "url": "https://www.bild.de/politik/exklusiv-sicherheitsluecke-bei-afghanistan-migranten-aufgedeckt-6b2aa2d225b94238ad838f09",
+      "publishedAt": "2026-12-25T09:00:45.790Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Hass-Botschaft zu Weihnachten - Medwedew will Europas Politiker brennen sehen",
+      "excerpt": "Russlands Ex-Präsident fordert zu Weihnachten neue Scheiterhaufen der Inquisition.",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/medwedjew-hetzt-gegen-merz-und-von-der-leyen-scheiterhaufen-6b2d7391a11b8fcd31848396",
+      "publishedAt": "2026-12-25T09:00:45.790Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Plötzlich ganz romantisch - KI ignoriert Auftrag und schreibt Oper über Liebe",
+      "excerpt": "OpenAI-Maschinen schufen Gedichte, Musik und Geschichten – ohne Beleg für eigene Gefühle.",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/openai-ki-sollte-computerchips-verbessern-und-schrieb-eine-oper-ueber-liebe-6b2d4e3f5a25007e0a36a820",
+      "publishedAt": "2026-12-25T09:00:45.790Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Immobilien-Prognose für 2027 - Mieter zahlen drauf, Käufer können handeln",
+      "excerpt": "Frankfurt/Main – Die einen suchen verzweifelt eine bezahlbare Wohnung, die anderen bleiben auf ihren Häusern sitzen.",
+      "url": "https://www.bild.de/politik/inland/immobilien-prognose-fuer-2027-mieter-zahlen-drauf-kaeufer-koennen-handeln-6b2d4861a11b8fcd3184822a",
+      "publishedAt": "2026-12-25T09:00:45.790Z",
       "category": "POLITIK"
     },
     {
@@ -38,7 +62,7 @@
       "title": "Verstörender EInblick in Putins Armee - Russen-Soldaten plündern Konten toter Kameraden",
       "excerpt": "Hohe Einmalzahlungen sollen Freiwillige in die Armee locken. Doch der Preis ist hoch.",
       "url": "https://www.bild.de/politik/ausland-und-internationales/putins-armee-russen-soldaten-pluendern-konten-toter-kameraden-6b2aa01b5a25007e0a367f92",
-      "publishedAt": "2026-12-25T01:51:43.063Z",
+      "publishedAt": "2026-12-25T09:00:45.790Z",
       "category": "POLITIK"
     },
     {
@@ -46,7 +70,7 @@
       "title": "KOMMENTAR - Fragen wir, solange es noch geht!",
       "excerpt": "Weihnachten ist das Fest der Familie. Wir sitzen zusammen und erzählen von früher. Viele Geschichten kennen wir längst. Doch über ma...",
       "url": "https://www.bild.de/politik/meinung-kommentare-kolumnen/kommentar-fragen-wir-solange-es-noch-geht-6b25561f34f03482bf1db0fa",
-      "publishedAt": "2026-12-25T01:51:43.063Z",
+      "publishedAt": "2026-12-25T09:00:45.790Z",
       "category": "POLITIK"
     },
     {
@@ -54,7 +78,7 @@
       "title": "„Legitimer Akt des Widerstands“ - Mitarbeiter wollten AfD mit Datenlöschung bremsen",
       "excerpt": "Ehemalige Sprecher löschten Archivdaten, um dem AfD-Minister den Zugriff zu erschweren.",
       "url": "https://www.bild.de/politik/inland/sachsen-anhalt-mitarbeiter-erklaeren-loeschaktion-vor-afd-wahl-6b2d3b0ed0000c42ffa731da",
-      "publishedAt": "2026-12-25T01:51:43.063Z",
+      "publishedAt": "2026-12-25T09:00:45.790Z",
       "category": "POLITIK"
     },
     {
@@ -62,7 +86,7 @@
       "title": "Frohe Weihnachten, Heimat! - Hier grüßen unsere Soldaten aus aller Welt",
       "excerpt": "Die große BILD-Weihnachtstradition auch in 2026: Grüße unserer Soldaten im Auslandseinsatz.",
       "url": "https://www.bild.de/politik/inland/bundeswehr-weihnachtsgruesse-unserer-soldaten-im-ausland-6b28fe6a1be86a0cc7505c11",
-      "publishedAt": "2026-12-25T01:51:43.063Z",
+      "publishedAt": "2026-12-25T09:00:45.790Z",
       "category": "POLITIK"
     },
     {
@@ -70,7 +94,7 @@
       "title": "Weihnachtsgrüße vom Bundeskanzler - Merz dankt den Soldaten im Auslandseinsatz",
       "excerpt": "Bundeskanzler Friedrich Merz richtet zu Weihnachten eine persönliche Dankesbotschaft an die Soldatinnen und Soldaten der Bundeswehr.",
       "url": "https://www.bild.de/politik/inland/weihnachtsgruesse-vom-bundeskanzler-merz-dankt-den-soldaten-im-auslandseinsatz-6b2d1d165a25007e0a36a5a3",
-      "publishedAt": "2026-12-25T01:51:43.063Z",
+      "publishedAt": "2026-12-25T09:00:45.790Z",
       "category": "POLITIK"
     },
     {
@@ -78,7 +102,7 @@
       "title": "„Stille Nacht, Heilige Nacht“ - Erzbischof singt sein liebstes Weihnachtslied",
       "excerpt": "Bei Pegidas erreichte laut Heiner Koch niemand die zweite Strophe.",
       "url": "https://www.bild.de/politik/inland/stille-nacht-heilige-nacht-erzbischof-singt-sein-liebstes-weihnachtslied-6b28f768d2f7b28c0d09f3fb",
-      "publishedAt": "2026-12-25T01:51:43.063Z",
+      "publishedAt": "2026-12-25T09:00:45.790Z",
       "category": "POLITIK"
     },
     {
@@ -86,7 +110,7 @@
       "title": "Ernährungsminister im Interview - Wie viele Schnäpse sind Weihnachten erlaubt?",
       "excerpt": "Alois Rainer über Lebensmittelpreise, Erbschaftsteuer und Schnaps an Weihnachten.",
       "url": "https://www.bild.de/politik/inland/alois-rainer-im-interview-herr-ernaehrungsminister-wie-viele-schnaepse-sind-weihnachten-erlaubt-6b2bc0cd5a25007e0a36925f",
-      "publishedAt": "2026-12-25T01:51:43.063Z",
+      "publishedAt": "2026-12-25T09:00:45.790Z",
       "category": "POLITIK"
     },
     {
@@ -94,7 +118,7 @@
       "title": "Viele Suizide bei Bauern - Minister Rainer: „Es ist keine Schwäche, sich Hilfe zu holen!“",
       "excerpt": "Bauern haben eine mehr als sechsmal so hohe Suizidrate wie andere Beschäftigte.",
       "url": "https://www.bild.de/politik/inland/alois-rainer-an-bauern-in-not-hilfe-zu-holen-ist-staerke-6b2b966605caa4d61c095e2f",
-      "publishedAt": "2026-12-25T01:51:43.063Z",
+      "publishedAt": "2026-12-25T09:00:45.790Z",
       "category": "POLITIK"
     },
     {
@@ -102,7 +126,7 @@
       "title": "Wirtschaftsweise fordert - Wer Pflege braucht, soll sein Haus verkaufen",
       "excerpt": "Ökonomin Monika Schnitzer will den Entlastungsbetrag von 131 Euro streichen.",
       "url": "https://www.bild.de/politik/inland/wirtschaftsweise-fordert-pflegebeduerftige-sollen-haus-verkaufen-6b2cb7e1a11b8fcd31847a15",
-      "publishedAt": "2026-12-25T01:51:43.063Z",
+      "publishedAt": "2026-12-25T09:00:45.790Z",
       "category": "POLITIK"
     },
     {
@@ -110,55 +134,47 @@
       "title": "Mindestens 20 Tote vor der Waffenruhe in Ukraine - Hier schlägt gleich Putins Rakete ein",
       "excerpt": "Nach schweren russischen Angriffen begann eine Feuerpause zwischen Russland und der Ukraine.",
       "url": "https://www.bild.de/politik/ausland-und-internationales/nach-russischer-angriffswelle-jetzt-sollen-48-stunden-die-waffen-schweigen-6b2caf025a25007e0a369e4d",
-      "publishedAt": "2026-12-25T01:51:43.063Z",
+      "publishedAt": "2026-12-25T09:00:45.790Z",
       "category": "POLITIK"
     },
     {
       "source": "BILD.DE",
-      "title": "Bischöfe in der Zwickmühle - Kirche sucht Distanz zu AfD und Linken",
-      "excerpt": "Berlins Erzbischof Heiner Koch geht auf Distanz zu AfD und Linkspartei, sucht aber Dialog.",
-      "url": "https://www.bild.de/politik/inland/bischoefe-in-der-zwickmuehle-kirche-sucht-distanz-zu-afd-und-linken-6b2688c1b95cbfb855acc273",
-      "publishedAt": "2026-12-25T01:51:43.063Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Fast 2 Jahre in Sachsen - Asyl-Klagen dauern immer länger",
-      "excerpt": "Gerichte benötigen für Klagen gegen Bamf-Bescheide im Schnitt 15,5 Monate.",
-      "url": "https://www.bild.de/politik/inland/fast-2-jahre-in-sachsen-asylklagen-dauern-immer-laenger-6b2cdd90a11b8fcd31847c74",
-      "publishedAt": "2026-12-25T01:51:43.063Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Pflege, Reha, Minijobs - Das ändert sich 2027 bei der Rente",
-      "excerpt": "2027 steigen Altersgrenzen und Reha-Zuzahlungen; die Minijob-Grenze wächst auf 633 Euro.",
-      "url": "https://www.bild.de/politik/inland/pflege-reha-rente-das-aendert-sich-bei-der-rente-im-neuen-jahr-6b2cc2955a25007e0a369f21",
-      "publishedAt": "2026-12-25T01:51:43.063Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "BILD macht KI-Check - Spott für das Weihnachtsfoto der Trumps",
-      "excerpt": "Melanias Weihnachtsporträt sorgt für Spott, doch KI-Tests finden keine Hinweise auf KI.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/spott-ueber-weihnachtsportraet-was-ist-denn-mit-diesem-foto-der-trumps-los-6b2cc131a11b8fcd31847a73",
-      "publishedAt": "2026-12-25T01:51:43.063Z",
+      "title": "Richterbund warnt vor Einflussnahme - Sorge um Unabhängigkeit der Justiz in Sachsen-Anhalt",
+      "excerpt": "Das AfD-geführte Ministerium weist Vorwürfe politischer Einflussnahme auf Gerichte zurück.",
+      "url": "https://www.bild.de/politik/inland/richterbund-warnt-vor-einflussnahme-sorge-um-unabhaengigkeit-der-justiz-in-sachsen-anhalt-6b2e26ab7f14aa643066bacb",
+      "publishedAt": "2026-12-25T09:00:45.789Z",
       "category": "POLITIK"
     },
     {
       "source": "DLF",
-      "title": "Vereinbarte Feuerpause - Lage im Ukraine-Krieg am ersten Tag der Waffenruhe weitgehend ruhig",
-      "excerpt": "Die zweitägige Waffenruhe im Ukraine-Krieg wird nach Angaben beider Seiten weitgehend eingehalten.",
-      "url": "https://www.deutschlandfunk.de/lage-im-ukraine-krieg-am-ersten-tag-der-waffenruhe-weitgehend-ruhig-100.html",
-      "publishedAt": "2026-12-25T01:43:41.000Z",
+      "title": "Vereinbarte Feuerpause - Vereinzelt Luftalarm in der Ukraine, Ukrainisches Militär meldet Gefechte an der Front",
+      "excerpt": "In der Ukraine gibt es trotz der zweitägigen Waffenruhe Berichte über vereinzelte Gefechte an der Front. Der ukrainische Generalstab teilte mit, Russland habe seit gestern mehr als 600 Mal Stellungen und Ortschaften besc",
+      "url": "https://www.deutschlandfunk.de/vereinzelt-luftalarm-in-der-ukraine-ukrainisches-militaer-meldet-gefechte-an-der-front-100.html",
+      "publishedAt": "2026-12-25T08:48:23.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Sachsen-Anhalt - AfD-geführtes Justizministerium: Kein politischer Druck auf Justiz - Kritik von Richterbund",
+      "excerpt": "Das AfD-geführte Justizministerium in Sachsen-Anhalt hat Befürchtungen einer politischen Einflussnahme auf die Justiz zurückgewiesen.",
+      "url": "https://www.deutschlandfunk.de/afd-gefuehrtes-justizministerium-kein-politischer-druck-auf-justiz-kritik-von-richterbund-100.html",
+      "publishedAt": "2026-12-25T08:48:23.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "USA - Winterstürme behindern Reiseverkehr an Weihnachten",
+      "excerpt": "Schwere Unwetter beeinträchtigen den Reiseverkehr in den USA an den Weihnachtstagen.",
+      "url": "https://www.deutschlandfunk.de/winterstuerme-behindern-reiseverkehr-an-weihnachten-100.html",
+      "publishedAt": "2026-12-25T08:48:23.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
       "title": "Weihnachten - Millionen Christen feiern weltweit Heiligabend",
-      "excerpt": "Christen auf der ganzen Welt haben Heiligabend gefeiert. In vielen Ländern erinnertern sie mit Gottesdiensten und Prozessionen an die Geburt Jesu Christi. In Bethlehem im Westjordanland kam eine traditionelle Prozession ",
+      "excerpt": "Christen auf der ganzen Welt haben Heiligabend gefeiert. In vielen Ländern erinnerten sie mit Gottesdiensten und Prozessionen an die Geburt Jesu Christi. Papst Leo XIV. rief zu Nächstenliebe auf. In Bethlehem im Westjord",
       "url": "https://www.deutschlandfunk.de/millionen-christen-feiern-weltweit-heiligabend-116.html",
-      "publishedAt": "2026-12-25T01:43:41.000Z",
+      "publishedAt": "2026-12-25T08:48:23.000Z",
       "category": "NACHRICHTEN"
     },
     {
@@ -166,15 +182,31 @@
       "title": "Heiligabend - Weihnachtsfeiern für Wohnungslose und Bedürftige in mehreren Städten",
       "excerpt": "In mehreren deutschen Städten haben zu Heiligabend Weihnachtsfeiern für wohnungslose, bedürftige oder einsame Menschen stattgefunden.",
       "url": "https://www.deutschlandfunk.de/weihnachtsfeiern-fuer-wohnungslose-und-beduerftige-in-mehreren-staedten-102.html",
-      "publishedAt": "2026-12-25T01:43:41.000Z",
+      "publishedAt": "2026-12-25T08:48:23.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "Spanien - König Felipe warnt in Weihnachtsansprache vor \"Konfrontation und Spaltung\"",
-      "excerpt": "Spaniens König Felipe hat vor einer weiteren politischen Spaltung seines Landes gewarnt.",
-      "url": "https://www.deutschlandfunk.de/koenig-felipe-warnt-in-weihnachtsansprache-vor-konfrontation-und-spaltung-102.html",
-      "publishedAt": "2026-12-25T01:43:41.000Z",
+      "title": "Türkei - Deutsche-Welle-Journalistin Tekerek aus U-Haft entlassen",
+      "excerpt": "In der Türkei hat ein Gericht die Journalistin Tuğba Tekerek aus der Untersuchungshaft entlassen.",
+      "url": "https://www.deutschlandfunk.de/deutsche-welle-journalistin-tekerek-aus-u-haft-entlassen-100.html",
+      "publishedAt": "2026-12-25T08:48:23.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Koalition - Hessens Ministerpräsident Rhein fordert bessere Kommunikation von Union und SPD",
+      "excerpt": "Hessens Ministerpräsident Rhein sieht bei der Kommunikation der Bundesregierung Nachbesserungsbedarf. Der CDU-Politiker sagte der Deutschen Presse-Agentur, es müsse anders werden im Umgang miteinander, das gelinge andere",
+      "url": "https://www.deutschlandfunk.de/hessens-ministerpraesident-rhein-fordert-bessere-kommunikation-von-union-und-spd-100.html",
+      "publishedAt": "2026-12-25T08:48:23.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Wirtschaft - Arbeitsagentur: Osten weiter auf Zuwanderung angewiesen",
+      "excerpt": "Die Bundesagentur für Arbeit hält Zuwanderung in Sachsen-Anhalt und Thüringen weiter für unverzichtbar. Die beiden Länder hätten die deutschlandweit größten demografischen Herausforderungen zu bewältigen, sagte der Vorsi",
+      "url": "https://www.deutschlandfunk.de/arbeitsagentur-osten-weiter-auf-zuwanderung-angewiesen-104.html",
+      "publishedAt": "2026-12-25T08:48:23.000Z",
       "category": "NACHRICHTEN"
     },
     {
@@ -182,15 +214,31 @@
       "title": "Handelspolitik - KfW-Chefvolkswirt Schumacher fordert mehr Härte gegenüber China",
       "excerpt": "Der Chefvolkswirt der staatlichen Förderbank KfW, Schumacher, fordert ‌im Handelskonflikt ⁠mit China ⁠ein härteres Vorgehen Europas.",
       "url": "https://www.deutschlandfunk.de/kfw-chefvolkswirt-schumacher-fordert-mehr-haerte-gegenueber-china-100.html",
-      "publishedAt": "2026-12-25T01:43:41.000Z",
+      "publishedAt": "2026-12-25T08:48:23.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Warnung an Havanna - Trump erhöht Druck auf Kuba",
+      "excerpt": "​US-Präsident Trump schließt ein militärisches Eingreifen der Vereinigten Staaten in Kuba nicht explizit ⁠aus. Auf die Frage von Reportern, ob ein Sturz der Regierung in Havanna das Ziel seiner Politik sei, sagte Trump l",
+      "url": "https://www.deutschlandfunk.de/trump-erhoeht-druck-auf-kuba-100.html",
+      "publishedAt": "2026-12-25T08:48:23.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
       "title": "Handel - Kritik aus der EU an neuem US-Agrargesetz",
-      "excerpt": "Europäische Agrarvertreter haben ein neues US-Gesetz kritisiert, das den Schutz europäischer Herkunftsbezeichnungen aufweicht.",
+      "excerpt": "Europäische Agrarvertreter haben ein neues US-Gesetz kritisiert, das den Schutz europäischer Herkunftsbezeichnungen aufweicht. Das kurz vor Weihnachten von Präsident Trump unterzeichnete Agrargesetz enthält eine Bestimmu",
       "url": "https://www.deutschlandfunk.de/kritik-aus-der-eu-an-neuem-us-agrargesetz-102.html",
-      "publishedAt": "2026-12-25T01:43:41.000Z",
+      "publishedAt": "2026-12-25T08:48:23.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "El Niño - Zahl der Toten nach Erdrutsch in Peru gestiegen - Hochwasserlage in Südamerika weiter angespannt",
+      "excerpt": "Die Zahl der Toten nach dem Erdrutsch in den peruanischen Anden ist auf 64 gestiegen.",
+      "url": "https://www.deutschlandfunk.de/zahl-der-toten-nach-erdrutsch-in-peru-gestiegen-hochwasserlage-in-suedamerika-weiter-angespannt-100.html",
+      "publishedAt": "2026-12-25T08:48:23.000Z",
       "category": "NACHRICHTEN"
     },
     {
@@ -198,7 +246,7 @@
       "title": "Kurdin aus Syrien - Seit Wochen am Flughafen München gestrandet: UNO fordert Einreise für Mutter und Kind nach Deutschland",
       "excerpt": "Der UNO-Kinderrechtsausschuss hat Deutschland aufgefordert, die Einreise einer kurdischen Frau aus Syrien und ihrem Kind zu ermöglichen.",
       "url": "https://www.deutschlandfunk.de/seit-wochen-am-flughafen-muenchen-gestrandet-uno-fordert-einreise-fuer-mutter-und-kind-nach-deutschl-102.html",
-      "publishedAt": "2026-12-25T01:43:41.000Z",
+      "publishedAt": "2026-12-25T08:48:23.000Z",
       "category": "NACHRICHTEN"
     },
     {
@@ -206,15 +254,23 @@
       "title": "Wirtschaft - Trump will Exportkontrollgesetz unterschreiben",
       "excerpt": "US-Präsident Trump hat seine Unterschrift unter das von der EU kritisierte Exportkontrollgesetz für Hochleistungschips angekündigt.",
       "url": "https://www.deutschlandfunk.de/trump-will-exportkontrollgesetz-unterschreiben-108.html",
-      "publishedAt": "2026-12-25T01:43:41.000Z",
+      "publishedAt": "2026-12-25T08:48:23.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "Tabakbranche - 36-Milliarden-Übernahme: Macher von Marlboro und Camel wollen Gauloises-Hersteller schlucken",
+      "title": "Spanien - König Felipe warnt in Weihnachtsansprache vor \"Konfrontation und Spaltung\"",
+      "excerpt": "Spaniens König Felipe hat vor einer weiteren politischen Spaltung seines Landes gewarnt.",
+      "url": "https://www.deutschlandfunk.de/koenig-felipe-warnt-in-weihnachtsansprache-vor-konfrontation-und-spaltung-102.html",
+      "publishedAt": "2026-12-25T08:48:23.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Tabakbranche - Macher von Marlboro und Camel wollen Gauloises-Hersteller übernehmen",
       "excerpt": "In der Tabakbranche bahnt sich eine Übernahme im Volumen von umgerechnet rund 36 Milliarden Euro an.",
-      "url": "https://www.deutschlandfunk.de/36-milliarden-uebernahme-macher-von-marlboro-und-camel-wollen-gauloises-hersteller-schlucken-104.html",
-      "publishedAt": "2026-12-25T01:43:41.000Z",
+      "url": "https://www.deutschlandfunk.de/macher-von-marlboro-und-camel-wollen-gauloises-hersteller-uebernehmen-100.html",
+      "publishedAt": "2026-12-25T08:48:23.000Z",
       "category": "NACHRICHTEN"
     },
     {
@@ -222,7 +278,7 @@
       "title": "Raumfahrt - Astronauten absolvieren an Heiligabend Außeneinsatz zur Reparatur der ISS",
       "excerpt": "Zwei Astronauten der Internationalen Raumstation haben an Heiligabend einen Außeneinsatz absolviert.",
       "url": "https://www.deutschlandfunk.de/astronauten-absolvieren-an-heiligabend-ausseneinsatz-zur-reparatur-der-iss-104.html",
-      "publishedAt": "2026-12-25T01:43:41.000Z",
+      "publishedAt": "2026-12-25T08:48:23.000Z",
       "category": "NACHRICHTEN"
     },
     {
@@ -230,87 +286,71 @@
       "title": "Alpen - Zweithöchste Lawinengefahr für Teile Bayerns, Österreichs und Südtirol ausgerufen",
       "excerpt": "In den Alpen gilt erhöhte Lawinengefahr.",
       "url": "https://www.deutschlandfunk.de/zweithoechste-lawinengefahr-fuer-teile-bayerns-oesterreichs-und-suedtirol-ausgerufen-104.html",
-      "publishedAt": "2026-12-25T01:43:41.000Z",
+      "publishedAt": "2026-12-25T08:48:23.000Z",
       "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Familienstreit, Einsamkeit, psychische Krise - Weihnachten ist für viele eine sehr schwere Zeit: Hilfsangebote erwarten großen Zulauf",
-      "excerpt": "Einsamkeit oder Probleme mit der Familie beschäftigen viele Menschen rund um Weihnachten.",
-      "url": "https://www.deutschlandfunk.de/weihnachten-ist-fuer-viele-eine-sehr-schwere-zeit-hilfsangebote-erwarten-grossen-zulauf-102.html",
-      "publishedAt": "2026-12-25T01:43:41.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Weihnachtsansprache - Bundespräsident Steinmeier würdigt gesellschaftliches Engagement",
-      "excerpt": "Bundespräsident Steinmeier hat in seiner Weihnachtsansprache den Wert gesellschaftlichen Engagements für die Demokratie gewürdigt. Es ist seine letzte Ansprache als Staatsoberhaupt. Steinmeiers Amtszeit endet im März.",
-      "url": "https://www.deutschlandfunk.de/bundespraesident-steinmeier-wuerdigt-gesellschaftliches-engagement-102.html",
-      "publishedAt": "2026-12-25T01:43:41.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Flug- und Straßenverkehr - Schneestürme in den USA durchkreuzen an Weihnachten Reisepläne von Millionen Menschen",
-      "excerpt": "Schwere Unwetter beeinträchtigen den Reiseverkehr in den USA auch an Heiligabend.",
-      "url": "https://www.deutschlandfunk.de/schneestuerme-in-den-usa-durchkreuzen-an-weihnachten-reiseplaene-von-millionen-menschen-102.html",
-      "publishedAt": "2026-12-25T01:43:41.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Afrika - Libyens Hauptstadt-Flughafen nach über einem Jahrzehnt wiedereröffnet",
-      "excerpt": "​Der internationale Flughafen der libyschen Hauptstadt Tripolis ist nach mehr als einem Jahrzehnt ‌wieder für kommerzielle Flüge ⁠geöffnet worden.",
-      "url": "https://www.deutschlandfunk.de/libyens-hauptstadt-flughafen-nach-ueber-einem-jahrzehnt-wiedereroeffnet-104.html",
-      "publishedAt": "2026-12-25T01:43:41.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Stadtteil Mazza - Drei Tote bei Sprengstoff-Explosion in syrischer Hauptstadt Damaskus",
-      "excerpt": "In der syrischen Hauptstadt Damaskus sind bei der Explosion eines Autos drei Menschen getötet worden.",
-      "url": "https://www.deutschlandfunk.de/drei-tote-bei-sprengstoff-explosion-in-syrischer-hauptstadt-damaskus-104.html",
-      "publishedAt": "2026-12-25T01:43:41.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Afrika - 115 Tote diese Woche bei Überschwemmungen in Kongos Hauptstadt Kinshasa",
-      "excerpt": "Bei Überschwemmungen in der Demokratischen Republik ⁠Kongo sind mindestens 115 Menschen ums Leben gekommen.",
-      "url": "https://www.deutschlandfunk.de/115-tote-diese-woche-bei-ueberschwemmungen-in-kongos-hauptstadt-kinshasa-106.html",
-      "publishedAt": "2026-12-25T01:43:41.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Belgien - Ungewöhnlich deutliche Worte: König Philippe fordert in Weihnachtsansprache Ende der Krise",
-      "excerpt": "Belgiens König Philippe hat in seiner Weihnachtsansprache ein rasches Ende der politischen Krise im Land gefordert.",
-      "url": "https://www.deutschlandfunk.de/ungewoehnlich-deutliche-worte-koenig-philippe-fordert-in-weihnachtsansprache-ende-der-krise-104.html",
-      "publishedAt": "2026-12-25T01:43:41.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "Papst Leo XIV. ruft bei Christmette zu Frieden in der Welt auf",
-      "excerpt": "Am späten Abend hat Papst Leo XIV im Petersdom die Christmette gefeiert. In seiner Predigt formulierte er keine direkten politischen Apelle, zog aber Parallelen zur Gegenwart. Von A. Giordano.",
-      "url": "https://www.tagesschau.de/ausland/europa/papst-christmette-136.html",
-      "publishedAt": "2026-12-25T01:00:15.000Z",
-      "category": "AUSLANDSPOLITIK"
     },
     {
       "source": "TAGESSCHAU.DE",
       "title": "Folgen von El Niño: Südamerika erwartet weitere Überschwemmungen",
       "excerpt": "Steigende Pegelstände, überflutete Straßen: In mehreren Ländern Südamerikas kämpfen die Menschen mit den Folgen verheerender Überschwemmungen. Es gibt zahlreiche Tote. In Paraguay wurde der Notstand ausgerufen.",
       "url": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html",
-      "publishedAt": "2026-12-25T00:40:22.000Z",
+      "publishedAt": "2026-12-25T08:33:08.000Z",
       "category": "AUSLANDSPOLITIK"
     },
     {
       "source": "TAGESSCHAU.DE",
-      "title": "DR Kongo: Mindestens 115 Tote nach schwerem Regen in Kinshasa",
-      "excerpt": "Mindestens 115 Menschen sind in den vergangenen Tagen in Kinshasa nach heftigen Regenfällen gestorben. Neben Angst vor neuen Unwettern wächst in der Hauptstadt der Demokratischen Republik Kongo die Sorge vor Krankheiten.",
-      "url": "https://www.tagesschau.de/ausland/afrika/kongo-unwetter-regen-tote-100.html",
-      "publishedAt": "2026-12-24T20:11:33.000Z",
+      "title": "Schwarz-rote Bilanz für 2026: Gesundheit, Pflege, Rente - was ist geschafft, was nicht?",
+      "excerpt": "Trotz häufiger Meinungsverschiedenheiten und mühsamer Kompromisse: Die schwarz-rote Koalition hat 2026 auch vieles auf den Weg gebracht. Wo kam die Bundesregierung voran - und welche Brocken stehen noch bevor? Von Nicole",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/schwarz-rot-reformen-bilanz-100.html",
+      "publishedAt": "2026-12-25T08:23:47.000Z",
+      "category": "INNENPOLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Schneestürme und Unwetter erschweren Reisen zu Weihnachten in den USA",
+      "excerpt": "Gestrichene Flüge, geflutete oder verschneite Straßen: An den Weihnachtstagen sorgen Unwetter in den USA für große Probleme im Reiseverkehr. Und in einigen Teilen des Landes drohen aufgrund des Starkregens nun noch Sturz",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-wetter-chaos-100.html",
+      "publishedAt": "2026-12-25T08:10:08.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Astronauten im Außeneinsatz zur Reparatur der ISS",
+      "excerpt": "An der Internationalen Raumstation gibt es einen Defekt. Astronauten mussten deshalb an Heiligabend unerwartet zum Außeneinsatz aufbrechen - konnten das Problem aber noch nicht lösen.",
+      "url": "https://www.tagesschau.de/ausland/amerika/iss-astronauten-ausseneinsatz-100.html",
+      "publishedAt": "2026-12-25T08:05:40.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Trump will Gesetz zu KI-Chipexporten zustimmen - China droht mit Gegenmaßnahmen",
+      "excerpt": "Mehrfach hat US-Präsident Trump vor negativen Folgen eines geplanten Gesetzes gewarnt, durch das der Export von KI-Chips eingeschränkt werden soll. Unterzeichnen will er es trotzdem. Damit steht die Annäherung an China w",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html",
+      "publishedAt": "2026-12-25T07:40:55.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
+      "excerpt": "An der Frontlinie scheint es trotz Waffenruhe sporadisch zu Kampfhandlungen zu kommen - sowohl Präsident Selenskyj als auch Kremlchef Putin beschuldigten sich gegenseitig. In der Nacht gab es in der Ukraine vereinzelt Lu",
+      "url": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html",
+      "publishedAt": "2026-12-25T06:40:54.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Gaza-Krieg überschattet Mitternachtsmesse in Bethlehem",
+      "excerpt": "In Bethlehem haben Einheimische und Besucher aus aller Welt die Mitternachtsmesse gefeiert. Trotz festlicher Stimmung überschatteten der Gaza-Krieg und seine Folgen den traditionellen Gottesdienst. Von Bettina Meier.",
+      "url": "https://www.tagesschau.de/ausland/asien/weihnachten-bethlehem-mitternachtsmesse-100.html",
+      "publishedAt": "2026-12-25T06:12:52.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Papst Leo XIV. ruft bei Christmette zu Frieden in der Welt auf",
+      "excerpt": "Am späten Abend hat Papst Leo XIV im Petersdom die Christmette gefeiert. In seiner Predigt formulierte er keine direkten politischen Appelle, zog aber Parallelen zur Gegenwart. Von A. Giordano.",
+      "url": "https://www.tagesschau.de/ausland/europa/papst-christmette-136.html",
+      "publishedAt": "2026-12-25T01:00:15.000Z",
       "category": "AUSLANDSPOLITIK"
     },
     {
@@ -328,22 +368,6 @@
       "url": "https://www.spiegel.de/politik/deutschland/bundeswehr-viele-junge-maenner-wollen-vorsorglich-den-kriegsdienst-verweigern-wie-das-geht-a-41368635-91a8-4c2d-ad06-3de7a1644c38#ref=rss",
       "publishedAt": "2026-12-24T18:08:00.000Z",
       "category": "POLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "Aus Oleschky evakuiert: \"Der Hund ist mir von meiner Frau geblieben\"",
-      "excerpt": "Die ukrainische Stadt Oleschky war monatelang unter Beschuss und von der Außenwelt abgeschnitten. Iwan Filipows Frau wurde dort beim Einkaufen von einer Drohne getötet. Er ist mittlerweile evakuiert. Geblieben ist ihm nu",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-oleschky-evakuierung-100.html",
-      "publishedAt": "2026-12-24T18:00:35.000Z",
-      "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
-      "excerpt": "Die Waffenruhe zwischen Russland und der Ukraine wird offenbar weitgehend eingehalten, auch wenn beide Seiten Verstöße melden. Zwei Tage lang sollen die Kämpfe ruhen. Mehrere EU-Regierungschef fordern eine Verlängerung.",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
-      "publishedAt": "2026-12-24T16:31:03.000Z",
-      "category": "AUSLANDSPOLITIK"
     },
     {
       "source": "TAZ.DE",
@@ -458,14 +482,6 @@
       "category": "POLITIK"
     },
     {
-      "source": "TAGESSCHAU.DE",
-      "title": "Schneestürme und Unwetter erschweren Reisen zu Weihnachten in den USA",
-      "excerpt": "Gestrichene Flüge, geflutete oder verschneite Straßen: Unwetter sorgen in den USA kurz vor Weihnachten für große Probleme im Reiseverkehr. In New Jersey wurde der Notstand ausgerufen. Die Menschen sollen zu Hause bleiben",
-      "url": "https://www.tagesschau.de/ausland/amerika/usa-wetter-chaos-100.html",
-      "publishedAt": "2026-12-24T11:35:39.000Z",
-      "category": "AUSLANDSPOLITIK"
-    },
-    {
       "source": "TAZ.DE",
       "title": "Arbeitsmarkt und KI: Chattie, gibt es wirklich noch Jobs?",
       "excerpt": "Alle reden darüber, dass KI die Menschen überflüssig macht, dabei sitzt diese bisher vor allem in den Köpfen. Das meint nicht nur unsere Autorin. mehr...",
@@ -536,14 +552,6 @@
       "url": "https://taz.de/Christliche-Bildkunst/!6238484/",
       "publishedAt": "2026-12-24T08:36:00.000Z",
       "category": "POLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "Mindestens 25 Bergleute aus überfluteter Goldmine in Bolivien gerettet",
-      "excerpt": "Mehr als 30 Bergleute wurden in Bolivien infolge einer Sturzflut in einer Goldmine eingeschlossen. Einsatzkräfte konnten bisher mindestens 25 Kumpel retten. Das Unglück wird auf die Auswirkungen von El Niño zurückgeführt",
-      "url": "https://www.tagesschau.de/ausland/amerika/bolivien-rettung-bergleute-goldmine-ueberschwemmungen-elnino-100.html",
-      "publishedAt": "2026-12-24T08:03:46.000Z",
-      "category": "AUSLANDSPOLITIK"
     },
     {
       "source": "SPIEGEL.DE",
@@ -903,14 +911,6 @@
       "excerpt": "Der Bundesrat fordert die Bundesregierung auf, eine Arbeitsgruppe zum rechtlichen Umgang mit der AfD einzurichten. Innenminister Dobrindt hält diese aber für \"wenig sinnvoll\" - und will der Forderung offenbar nicht nachk",
       "url": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html",
       "publishedAt": "2026-12-18T19:25:47.000Z",
-      "category": "INNENPOLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "Aigner offiziell für Amt der Bundespräsidentin vorgeschlagen",
-      "excerpt": "Ilse Aigner soll Frank-Walter Steinmeier nachfolgen: Die Spitzen von Union, SPD und Grünen haben Bayerns Landtagspräsidentin offiziell für das Bundespräsidentenamt vorgeschlagen. Ihre Wahl am 30. Januar gilt als sicher.",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/aigner-kandidatur-bundespraesidentin-100.html",
-      "publishedAt": "2026-12-18T18:53:05.000Z",
       "category": "INNENPOLITIK"
     },
     {
