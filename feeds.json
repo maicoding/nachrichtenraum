@@ -1,12 +1,76 @@
 {
-  "updatedAt": "2026-12-29T02:24:14.306Z",
+  "updatedAt": "2026-12-29T10:02:14.495Z",
   "messages": [
+    {
+      "source": "BILD.DE",
+      "title": "Direkt an der Nordsee - So sieht die einzige intakte deutsche Festung aus",
+      "excerpt": "Das Fort liegt zwischen dem Deich der Nordsee und dem Wald. Es ist bis heute erhalten.",
+      "url": "https://www.bild.de/regional/niedersachsen/direkt-an-der-nordsee-so-sieht-die-einzige-intakte-deutsche-festung-aus-6b30e90a74e1f287882e8f01",
+      "publishedAt": "2026-12-29T10:02:14.188Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Weltweite Proteste nach Militärschlag - US-Angriff hinterlässt schwere Zerstörung in Kuba",
+      "excerpt": "Neue Satellitenbilder zeigen das Ausmaß der Schäden am Marinehafen Kubas.",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/weltweite-proteste-nach-militaerschlag-us-angriff-hinterlaesst-schwere-zerstoerung-in-kuba-6b3360025a25007e0a36f517",
+      "publishedAt": "2026-12-29T10:02:14.188Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Soll „Friedenspräsident“ werden - BSW will Ex-General zum Bundespräsidenten machen",
+      "excerpt": "Harald Kujat soll für Wagenknechts Partei Staatsoberhaupt werden.",
+      "url": "https://www.bild.de/politik/inland/harald-kujat-bsw-will-ex-general-zum-bundespraesidenten-machen-6b335c37a4f50cb842f6b808",
+      "publishedAt": "2026-12-29T10:02:14.188Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Angst vor US-Gefangenschaft - Raúl Castro gibt Tötungsbefehl an seine Familie",
+      "excerpt": "Kubas Ex-Präsident will offenbar nicht lebend in amerikanische Gefangenschaft geraten.",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/raul-castro-soll-familie-angewiesen-haben-ihn-zu-toeten-6b334da5a11b8fcd3184ce84",
+      "publishedAt": "2026-12-29T10:02:14.188Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "15 Jahre Kim Jong-un - Wie Nordkorea mit Angst und Schrecken regiert",
+      "excerpt": "Seit nun 15 Jahren regiert Kim Jong-un Nordkorea. Die BILD-Analyse seiner bisherigen Ära.",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/15-jahre-kim-jong-un-wie-nordkorea-mit-angst-und-schrecken-politik-macht-6b0ecaf4741a4ef947858934",
+      "publishedAt": "2026-12-29T10:02:14.188Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Umfrage - Fast jeder Zweite glaubt an Merz-Aus bis Ende 2027",
+      "excerpt": "Bundeskanzler Friedrich Merz muss sich das Vertrauen der Bürger wieder erarbeiten.",
+      "url": "https://www.bild.de/politik/inland/friedrich-merz-48-prozent-sehen-ihn-ende-2027-nicht-mehr-im-amt-6b3353d95a25007e0a36f436",
+      "publishedAt": "2026-12-29T10:02:14.188Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Nach US-Angriff auf Kuba - Machte sich Rubio hier zum Trump-Nachfolger?",
+      "excerpt": "Der US-Außenminister profitiert von Vances Problemen und gilt als Kandidat für 2028.",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/marco-kroenung-macht-kuba-schlag-rubio-zum-heimlichen-sieger-6b32bd41a11b8fcd3184ca08",
+      "publishedAt": "2026-12-29T10:02:14.188Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Militärschlag war nur „Phase eins“ - Trumps wahrer Kuba-Plan",
+      "excerpt": "Nach dem US-Angriff auf den Karibikstaat vermutet ein Experte, dass ein Regimewechsel herbeigeführt werden soll.",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/kuba-us-angriff-koennte-laut-experte-auf-regimewechsel-zielen-6b32b2145a25007e0a36ef27",
+      "publishedAt": "2026-12-29T10:02:14.188Z",
+      "category": "POLITIK"
+    },
     {
       "source": "BILD.DE",
       "title": "Live-Ticker - Kuba-Präsident schwört Bevölkerung auf Widerstand ein",
       "excerpt": "Donald Trump meldet einen erfolgreichen Angriff auf Kubas Militäranlagen.",
       "url": "https://www.bild.de/politik/ausland-und-internationales/us-angriff-auf-kuba-trump-droht-mit-haerteren-militaeraktionen-6b321691d4ca574e749cbb73",
-      "publishedAt": "2026-12-29T02:24:14.006Z",
+      "publishedAt": "2026-12-29T10:02:14.188Z",
       "category": "POLITIK"
     },
     {
@@ -14,7 +78,7 @@
       "title": "„Begreift, dass ihr verloren habt!“ - Fidel Castros Tochter wendet sich an Kubaner",
       "excerpt": "Nach US-Angriff auf Kuba sagt Alina Fernández ihren Verwandten: „Ihr habt verloren.“",
       "url": "https://www.bild.de/politik/ausland-und-internationales/fidel-castros-tochter-wendet-sich-nach-us-angriff-an-kubaner-6b32e2e25a25007e0a36f128",
-      "publishedAt": "2026-12-29T02:24:14.006Z",
+      "publishedAt": "2026-12-29T10:02:14.188Z",
       "category": "POLITIK"
     },
     {
@@ -22,7 +86,7 @@
       "title": "Kommentar von Politik-Chefreporter - Der arme Autofahrer fährt frustriert ins neue Jahr",
       "excerpt": "Der Spritpreis-Deckel kommt, aber erst nach dem Preisschock zum Jahreswechsel. Und seine Wirkung ist sehr zweifelhaft.",
       "url": "https://www.bild.de/politik/meinung-kommentare-kolumnen/kommentar-von-poltik-chefreporter-der-arme-autofahrer-faehrt-frustriert-ins-neue-jahr-6b3135a35a25007e0a36d313",
-      "publishedAt": "2026-12-29T02:24:14.006Z",
+      "publishedAt": "2026-12-29T10:02:14.188Z",
       "category": "POLITIK"
     },
     {
@@ -30,7 +94,7 @@
       "title": "Von BILD gekürt - Gewinner & Verlierer",
       "excerpt": "Hier gibt es die aktuellen Gewinner und Verlierer des Tages.",
       "url": "https://www.bild.de/gewinner-verlierer-5c374fa54ae86300019b6bd4",
-      "publishedAt": "2026-12-29T02:24:14.006Z",
+      "publishedAt": "2026-12-29T10:02:14.188Z",
       "category": "POLITIK"
     },
     {
@@ -38,7 +102,7 @@
       "title": "Ob wir ihm das glauben können? - Putin bedauert Marschflugkörper über Finnland",
       "excerpt": "Russland räumt ein, dass eine Rakete wegen eines Defekts in fremden Luftraum geriet.",
       "url": "https://www.bild.de/politik/ausland-und-internationales/technische-stoerung-putin-bedauert-marschflugkoerper-ueber-finnland-6b32a3005a25007e0a36ee30",
-      "publishedAt": "2026-12-29T02:24:14.006Z",
+      "publishedAt": "2026-12-29T10:02:14.188Z",
       "category": "POLITIK"
     },
     {
@@ -46,7 +110,7 @@
       "title": "Trump bombardiert Havanna - Wie gefährlich sind die Kuba-Drohnen wirklich?",
       "excerpt": "US-Präsident Donald Trump lässt Kuba mit F-35-Kampfjets angreifen. Als Begründung nennt er eine angebliche Bedrohung durch kubanisch...",
       "url": "https://www.bild.de/politik/trump-greift-kuba-an-wie-gefaehrlich-sind-die-drohnen-wirklich-6b329413a11b8fcd3184c69f",
-      "publishedAt": "2026-12-29T02:24:14.006Z",
+      "publishedAt": "2026-12-29T10:02:14.188Z",
       "category": "POLITIK"
     },
     {
@@ -54,15 +118,7 @@
       "title": "Führung bleibt im Land - Kubas Machthaber wollen bis zum Tod kämpfen",
       "excerpt": "Die Führung in Havanna kündigt nach US-Angriffen Widerstand an und lehnt ein Exil ab.",
       "url": "https://www.bild.de/politik/ausland-und-internationales/kuba-nach-us-angriff-fuehrung-kuendigt-widerstand-bis-zum-tod-an-6b32be325a25007e0a36efcb",
-      "publishedAt": "2026-12-29T02:24:14.006Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Nach US-Angriff auf Kuba - Machte sich Rubio heute zum Trump-Nachfolger?",
-      "excerpt": "Der US-Außenminister profitiert von Vances Problemen und gilt als Kandidat für 2028.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/marco-kroenung-macht-kuba-schlag-rubio-zum-heimlichen-sieger-6b32bd41a11b8fcd3184ca08",
-      "publishedAt": "2026-12-29T02:24:14.006Z",
+      "publishedAt": "2026-12-29T10:02:14.188Z",
       "category": "POLITIK"
     },
     {
@@ -70,7 +126,7 @@
       "title": "Peter Neumann bei RONZHEIMER - Warum Trump Kuba wirklich angreift",
       "excerpt": "Nach Venezuela und dem Iran greift Donald Trump nun auch Kuba an. Paul Ronzheimer spricht mit dem Sicherheitsexperten Peter Neumann ...",
       "url": "https://www.bild.de/politik/peter-neumann-bei-ronzheimer-warum-trump-kuba-wirklich-angreift-6b32af045a25007e0a36eef2",
-      "publishedAt": "2026-12-29T02:24:14.006Z",
+      "publishedAt": "2026-12-29T10:02:14.188Z",
       "category": "POLITIK"
     },
     {
@@ -78,7 +134,7 @@
       "title": "Kommentar - Wann lernt Trump endlich dazu?",
       "excerpt": "Aus Fehlern wird man klug, sagt der Volksmund – für Donald Trump scheint dieser Satz nicht zu gelten.",
       "url": "https://www.bild.de/politik/meinung-kommentare-kolumnen/kommentar-wann-lernt-trump-endlich-dazu-6b329358c4219ced89dc82fa",
-      "publishedAt": "2026-12-29T02:24:14.006Z",
+      "publishedAt": "2026-12-29T10:02:14.188Z",
       "category": "POLITIK"
     },
     {
@@ -86,87 +142,87 @@
       "title": "Nato-Bündnisfall - Müssen wir in den Krieg, wenn Kuba zurückschlägt?",
       "excerpt": "Bei einem Gegenschlag Kubas wäre Artikel 5 laut Völkerrechtler nicht anwendbar.",
       "url": "https://www.bild.de/politik/ausland-und-internationales/nato-buendnisfall-muessen-wir-in-den-krieg-wenn-kuba-zurueckschlaegt-6b3273d1c4219ced89dc7fb6",
-      "publishedAt": "2026-12-29T02:24:14.006Z",
+      "publishedAt": "2026-12-29T10:02:14.188Z",
       "category": "POLITIK"
     },
     {
-      "source": "BILD.DE",
-      "title": "Nach US-Angriff auf Kuba - Krah-Warnung! AfD soll Trump nicht kritisieren",
-      "excerpt": "Die USA haben Kuba mit Kampfjets angegriffen, Militäranlagen zerstört. ...",
-      "url": "https://www.bild.de/politik/inland/afd-zu-kuba-angriffen-krah-warnt-vor-aerger-mit-trump-6b3295f6d4ca574e749cc9ad",
-      "publishedAt": "2026-12-29T02:24:14.006Z",
+      "source": "TAZ.DE",
+      "title": "Gaststätte für alle: Bockwurst muss sein",
+      "excerpt": "Die Café-Bar Thälmanns im brandenburgischen Müncheberg stellt sich gegen die gesellschaftliche Spaltung. Angefeindet wird sie trotzdem. mehr...",
+      "url": "https://taz.de/Gaststaette-fuer-alle/!6231652/",
+      "publishedAt": "2026-12-29T09:55:00.000Z",
       "category": "POLITIK"
     },
     {
-      "source": "BILD.DE",
-      "title": "General erklärt Schlag gegen Kuba - „Um 1.25 Uhr gab Trump den Befehl zum Angriff“",
-      "excerpt": "US-General Dan Caine schildert den zeitlichen Ablauf des Angriffs auf Kuba. Er erklärt die einzelnen Phasen der militärischen Operat...",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/general-erklaert-schlag-gegen-kuba-1-25-uhr-gab-trump-den-befehl-zum-angriff-6b32823ac4219ced89dc8132",
-      "publishedAt": "2026-12-29T02:24:14.006Z",
+      "source": "TAZ.DE",
+      "title": "Rilke und die Einsamkeit: Wenn Sie Liebe haben zu dem Geringen",
+      "excerpt": "Einsamkeit ist die Krankheit der modernen Gesellschaft – aber nicht zwingend etwas Schlechtes, wusste Rainer Maria Rilke. Der Dichter starb vor 100 Jahren. mehr...",
+      "url": "https://taz.de/Rilke-und-die-Einsamkeit/!6241176/",
+      "publishedAt": "2026-12-29T09:54:00.000Z",
       "category": "POLITIK"
     },
     {
-      "source": "BILD.DE",
-      "title": "Trumps Angriff auf Kuba - „Ein verheerendes Signal an Putin und Xi“",
-      "excerpt": "Trumps Angriff auf Kuba können Putin und Xi als Freifahrtschein werten, ebenfalls zu machen, was sie wollen. Krieg gegen die Ukraine...",
-      "url": "https://www.bild.de/politik/trumps-angriff-auf-kuba-ein-verheerendes-signal-an-putin-und-xi-6b32837fa11b8fcd3184c4ff",
-      "publishedAt": "2026-12-29T02:24:14.006Z",
+      "source": "TAZ.DE",
+      "title": "SPD-Politiker Wiese: Er will die geheime Kanzlerwahl abschaffen",
+      "excerpt": "Die Kanzlerwahl im Bundestag ist bislang geheim. Doch Bür­ge­r:in­nen sollten wissen, wie ihre Abgeordneten abstimmen, meint SPD-Politiker Dirk Wiese. mehr...",
+      "url": "https://taz.de/SPD-Politiker-Wiese/!6241657/",
+      "publishedAt": "2026-12-29T09:48:00.000Z",
       "category": "POLITIK"
     },
     {
-      "source": "BILD.DE",
-      "title": "Weil Sanktionen Deutschland „schaden“ - Kretschmer will wieder russisches Gas importieren",
-      "excerpt": "CDU-Politiker Kretschmer fordert Gaslieferungen aus Russland bei einem Waffenstillstand.",
-      "url": "https://www.bild.de/politik/inland/ukraine-krieg-michael-kretschmer-will-wieder-gas-aus-russland-importieren-6b32908ad4ca574e749cc954",
-      "publishedAt": "2026-12-29T02:24:14.006Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "„Wir sind noch nicht fertig!“ - Trump droht Kuba mit weiteren Angriffen",
-      "excerpt": "Der Präsident nennt Waffenbestände als Grund für den Luftschlag und warnt vor Gegenwehr.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/wir-sind-noch-nicht-fertig-trump-droht-kuba-mit-weiteren-angriffen-6b327aa8d4ca574e749cc782",
-      "publishedAt": "2026-12-29T02:24:14.006Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Pressekonferenz in Palm Beach - Hier erklärt Trump den Kuba-Angriff",
-      "excerpt": "US-Präsident Donald Trump erklärt, warum die USA Kuba angegriffen haben. In der Pressekonferenz schildert er die Gründe für den Mili...",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/pressekonferenz-in-palm-beach-hier-erklaert-trump-den-kuba-angriff-6b327fc35a25007e0a36eb56",
-      "publishedAt": "2026-12-29T02:24:14.006Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Mysteriöse Drohnen und Lagerhallen - Diese Kuba-Waffen wollte Trump zerstören",
-      "excerpt": "Satellitenbilder und Fotos lassen offen, wie gefährlich die mutmaßlichen Drohnen waren.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/trump-was-seine-fotos-von-kubas-drohnen-wirklich-zeigen-6b324a88a11b8fcd3184be5e",
-      "publishedAt": "2026-12-29T02:24:14.006Z",
+      "source": "TAZ.DE",
+      "title": "Terminvergabe für Arzttermine: SPD-Fraktion fordert Diskriminierungsverbot",
+      "excerpt": "Privatpatienten sollen bei der Terminvergabe nicht bevorzugt werden, fordert SPD-Gesundheitspolitiker Pantazis. Entscheidend müsse die medizinische Dringlichkeit sein. mehr...",
+      "url": "https://taz.de/Terminvergabe-fuer-Arzttermine/!6241667/",
+      "publishedAt": "2026-12-29T09:47:00.000Z",
       "category": "POLITIK"
     },
     {
       "source": "DLF",
-      "title": "Nach US-Angriff auf Kuba - Sondersitzung des UNO-Sicherheitsrats - Proteste gegen US-Militärschlag",
-      "excerpt": "Der UNO-Sicherheitsrat kommt heute zu einer Dringlichkeitssitzung zusammen. Das teilte die russische Vertretung bei den Vereinten Nationen mit. Anlass ist der Angriff der USA auf Kuba. Beantragt wurde die Sitzung von Rus",
-      "url": "https://www.deutschlandfunk.de/sondersitzung-des-uno-sicherheitsrats-proteste-gegen-us-militaerschlag-102.html",
-      "publishedAt": "2026-12-29T02:19:44.000Z",
+      "title": "Nach Abschuss von Marschflugkörper über Finnland - Sicherheitsexperte: Telefonat von Putin mit Stubb zeigt, dass Putin für Gespräche erreichbar ist",
+      "excerpt": "Der Sicherheits- und Verteidigungsexperte Thiele glaubt nicht, dass Russland die NATO mit einem Marschflugkörper über Finnland provozieren wollte.",
+      "url": "https://www.deutschlandfunk.de/sicherheitsexperte-telefonat-von-putin-mit-stubb-zeigt-dass-putin-fuer-gespraeche-erreichbar-ist-100.html",
+      "publishedAt": "2026-12-29T09:42:23.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "Nach US-Angriff auf Kuba - EU-Länder fordern Deeskalation",
-      "excerpt": "Die Europäische Union hat angesichts des militärischen Vorgehens der USA gegen Kuba zur Deeskalation aufgerufen. ⁠",
-      "url": "https://www.deutschlandfunk.de/eu-laender-fordern-deeskalation-102.html",
-      "publishedAt": "2026-12-29T02:19:44.000Z",
+      "title": "Zeitungsbericht - Ukrainische Einheiten haben offenbar gegen Truppen des syrischen Machthabers Assad gekämpft",
+      "excerpt": "Die Ukraine hat offenbar aktiv in den syrischen Bürgerkrieg eingegriffen.",
+      "url": "https://www.deutschlandfunk.de/ukrainische-einheiten-haben-offenbar-gegen-truppen-des-syrischen-machthabers-assad-gekaempft-100.html",
+      "publishedAt": "2026-12-29T09:42:23.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Nach US-Angriff auf Ziele in Kuba - EU-Länder fordern Deeskalation - Nouripour kritisiert Reaktion der Bundesregierung",
+      "excerpt": "Die Europäische Union hat angesichts des militärischen Vorgehens der USA gegen Kuba zur Deeskalation aufgerufen. Man fordere beide Seiten zur maximalen Zurückhaltung auf, sagte die EU-Außenbeauftragte Kallas. Das Völkerr",
+      "url": "https://www.deutschlandfunk.de/eu-laender-fordern-deeskalation-nouripour-kritisiert-reaktion-der-bundesregierung-100.html",
+      "publishedAt": "2026-12-29T09:42:23.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Nach US-Angriff - Sondersitzung des UNO-Sicherheitsrats - Proteste gegen US-Militärschlag",
+      "excerpt": "Der UNO-Sicherheitsrat kommt heute zu einer Dringlichkeitssitzung zusammen. Das teilte die russische Vertretung bei den Vereinten Nationen mit. Anlass ist der Angriff der USA auf Ziele in Kuba. Beantragt wurde die Sitzun",
+      "url": "https://www.deutschlandfunk.de/sondersitzung-des-uno-sicherheitsrats-proteste-gegen-us-militaerschlag-102.html",
+      "publishedAt": "2026-12-29T09:42:23.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
       "title": "USA - Innenpolitische Kritik an Trump für Kuba-Angriffe",
-      "excerpt": "US-Präsident Trump sieht sich für die Luftangriffe auf Kuba innenpolitischer Kritik ausgesetzt.",
+      "excerpt": "US-Präsident Trump sieht sich für die Luftangriffe auf Ziele in Kuba innenpolitischer Kritik ausgesetzt.",
       "url": "https://www.deutschlandfunk.de/innenpolitische-kritik-an-trump-fuer-kuba-angriffe-106.html",
-      "publishedAt": "2026-12-29T02:19:44.000Z",
+      "publishedAt": "2026-12-29T09:42:23.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Ministerpräsidentenkonferenz Ost - Woidke macht Treffen von Kurs der AfD-Regierung in Sachsen-Anhalt abhängig",
+      "excerpt": "Brandenburgs Regierungschef Woidke knüpft den Fortbestand der Ministerpräsidentenkonferenz Ost nach dem Start der AfD-Regierung in Sachsen-Anhalt an Bedingungen.",
+      "url": "https://www.deutschlandfunk.de/woidke-macht-treffen-von-kurs-der-afd-regierung-in-sachsen-anhalt-abhaengig-102.html",
+      "publishedAt": "2026-12-29T09:42:23.000Z",
       "category": "NACHRICHTEN"
     },
     {
@@ -174,7 +230,31 @@
       "title": "Gesundheitsreform - Kassenärzte erwarten Verknappung bei Terminangebot",
       "excerpt": "Die Kassenärzte rechnen wegen der Milliarden-Einsparungen im Gesundheitswesen im neuen Jahr mit einem teilweise verknappten Terminangebot.",
       "url": "https://www.deutschlandfunk.de/kassenaerzte-erwarten-verknappung-bei-terminangebot-100.html",
-      "publishedAt": "2026-12-29T02:19:44.000Z",
+      "publishedAt": "2026-12-29T09:42:23.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Regierungsarbeit - Justizministerin Hubig findet Zusammenarbeit in der Koalition besser als sie erscheint",
+      "excerpt": "Die Zusammenarbeit in der schwarz-roten Regierungskoalition läuft aus Sicht von Bundesjustizministerin Hubig deutlich friedlicher ab als viele vermuten.",
+      "url": "https://www.deutschlandfunk.de/justizministerin-hubig-findet-zusammenarbeit-in-der-koalition-besser-als-sie-erscheint-100.html",
+      "publishedAt": "2026-12-29T09:42:23.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Rückversicherungsdaten - Studie: Schäden von über 136 Milliarden US-Dollar durch zehn teuerste klimabedingte Katastrophen - Schäden in Deutschland werden sich erhöhen",
+      "excerpt": "Allein die zehn teuersten klimabedingten Katastrophen haben im zu Ende gehenden Jahr laut einer Studie Schäden von mehr als 136 Milliarden US-Dollar verursacht. An der Spitze der Liste stehen mit Kosten von 54 Milliarden",
+      "url": "https://www.deutschlandfunk.de/studie-schaeden-von-ueber-136-milliarden-us-dollar-durch-zehn-teuerste-klimabedingte-katastrophen-sc-100.html",
+      "publishedAt": "2026-12-29T09:42:23.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Buddhismus - Elfjähriger als geistliches Oberhaupt in der Mongolei eingesetzt",
+      "excerpt": "In der Mongolei ist ein elfjähriger Junge als geistliches Oberhaupt des tibetischen Buddhismus eingesetzt worden.",
+      "url": "https://www.deutschlandfunk.de/elfjaehriger-als-geistliches-oberhaupt-in-der-mongolei-eingesetzt-100.html",
+      "publishedAt": "2026-12-29T09:42:23.000Z",
       "category": "NACHRICHTEN"
     },
     {
@@ -182,31 +262,7 @@
       "title": "Israel - Ehemaliger Ministerpräsident Netanjahu ruft zu weiteren Protesten gegen neue Regierung auf",
       "excerpt": "Nach Ausschreitungen bei Protesten gegen Israels neue Regierung hat der frühere Ministerpräsident Netanjahu zu weiteren Demonstrationen aufgerufen.",
       "url": "https://www.deutschlandfunk.de/ehemaliger-ministerpraesident-netanjahu-ruft-zu-weiteren-protesten-gegen-neue-regierung-auf-102.html",
-      "publishedAt": "2026-12-29T02:19:44.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Daten von Rückversicherer AON - Studie: Schäden von über 136 Milliarden US-Dollar durch klimabedingte Katastrophen",
-      "excerpt": "Allein die zehn teuersten klimabedingten Katastrophen haben im zu Ende gehenden Jahr laut einer Studie Schäden von mehr als 136 Milliarden US-Dollar verursacht.",
-      "url": "https://www.deutschlandfunk.de/studie-schaeden-von-ueber-136-milliarden-us-dollar-durch-klimabedingte-katastrophen-100.html",
-      "publishedAt": "2026-12-29T02:19:44.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Rettungseinsatz - Polizei prüft nach Hauseinsturz in Leverkusen Fremdverschulden und sucht weiter nach Überlebenden",
-      "excerpt": "Nach dem Einsturz eines Hauses in Leverkusen prüft die Polizei, ob es Hinweise auf Fremdverschulden oder einen technischen Defekt gibt.",
-      "url": "https://www.deutschlandfunk.de/polizei-prueft-nach-hauseinsturz-in-leverkusen-fremdverschulden-und-sucht-weiter-nach-ueberlebenden-102.html",
-      "publishedAt": "2026-12-29T02:19:44.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Telefonat mit Stubb - Putin räumt Eindringen von russischem Flugkörper in finnischen Luftraum ein",
-      "excerpt": "Der russische Staatschef Putin hat eingeräumt, dass vergangene Woche ein russischer Flugkörper in den Luftraum Finnlands eingedrungen ist. Putin erklärte in einem Telefonat mit dem finnischen Präsidenten Stubb, er bedaue",
-      "url": "https://www.deutschlandfunk.de/putin-raeumt-eindringen-von-russischem-flugkoerper-in-finnischen-luftraum-ein-110.html",
-      "publishedAt": "2026-12-29T02:19:44.000Z",
+      "publishedAt": "2026-12-29T09:42:23.000Z",
       "category": "NACHRICHTEN"
     },
     {
@@ -214,15 +270,31 @@
       "title": "Wirtschaft - Sachsens Ministerpräsident Kretschmer will wieder russisches Gas und Öl beziehen",
       "excerpt": "Sachsens Ministerpräsident Kretschmer hat erneut eine Änderung im wirtschaftlichen Umgang mit Russland gefordert.",
       "url": "https://www.deutschlandfunk.de/sachsens-ministerpraesident-kretschmer-will-wieder-russisches-gas-und-oel-beziehen-100.html",
-      "publishedAt": "2026-12-29T02:19:44.000Z",
+      "publishedAt": "2026-12-29T09:42:23.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "JahreswechselFeuerwerk für Silvester darf verkauft werden",
+      "title": "Telefonat mit Stubb - Putin räumt Eindringen von russischem Flugkörper in finnischen Luftraum ein",
+      "excerpt": "Der russische Staatschef Putin hat eingeräumt, dass vergangene Woche ein russischer Flugkörper in den Luftraum Finnlands eingedrungen ist. Putin erklärte in einem Telefonat mit dem finnischen Präsidenten Stubb, er bedaue",
+      "url": "https://www.deutschlandfunk.de/putin-raeumt-eindringen-von-russischem-flugkoerper-in-finnischen-luftraum-ein-110.html",
+      "publishedAt": "2026-12-29T09:42:23.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Jahreswechsel - Feuerwerk für Silvester darf verkauft werden",
       "excerpt": "Ab heute dürfen in Deutschland Raketen und Böller für den Jahreswechsel verkauft werden.",
-      "url": "https://www.deutschlandfunk.de/jahreswechselfeuerwerk-fuer-silvester-darf-verkauft-werden-100.html",
-      "publishedAt": "2026-12-29T02:19:44.000Z",
+      "url": "https://www.deutschlandfunk.de/feuerwerk-fuer-silvester-darf-verkauft-werden-102.html",
+      "publishedAt": "2026-12-29T09:42:23.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "SPD - Fraktionsvorsitzender Miersch will erneut für das Amt kandidieren",
+      "excerpt": "Der Vorsitzende der SPD-Fraktion im Bundestag, Miersch, will für eine weitere Amtszeit kandidieren.",
+      "url": "https://www.deutschlandfunk.de/fraktionsvorsitzender-miersch-will-erneut-fuer-das-amt-kandidieren-102.html",
+      "publishedAt": "2026-12-29T09:42:23.000Z",
       "category": "NACHRICHTEN"
     },
     {
@@ -230,7 +302,7 @@
       "title": "Justiz - Verwaltungsgericht München: Mutter und Tochter trotz UNO-Appells rechtmäßig nach Syrien zurückgeführt",
       "excerpt": "Das Verwaltungsgericht München hat noch einmal zu der vor zwei Tagen erfolgten Rückführung einer Syrerin und ihrer Tochter Stellung bezogen.",
       "url": "https://www.deutschlandfunk.de/verwaltungsgericht-muenchen-mutter-und-tochter-trotz-uno-appells-rechtmaessig-nach-syrien-zurueckgef-106.html",
-      "publishedAt": "2026-12-29T02:19:44.000Z",
+      "publishedAt": "2026-12-29T09:42:23.000Z",
       "category": "NACHRICHTEN"
     },
     {
@@ -238,52 +310,132 @@
       "title": "Digitales - Verbraucherzentrale mahnt Meta wegen KI-Assistent \"Muse\" ab",
       "excerpt": "Verbraucherschützer kritisieren den KI-Agenten \"Muse\" des Meta-Konzerns.",
       "url": "https://www.deutschlandfunk.de/verbraucherzentrale-mahnt-meta-wegen-ki-assistent-muse-ab-106.html",
-      "publishedAt": "2026-12-29T02:19:44.000Z",
+      "publishedAt": "2026-12-29T09:42:23.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "Rettungseinsatz - Zwei Tote nach Einsturz von Haus in Leverkusen - Suche nach Vermissten dauert an",
-      "excerpt": "Nach dem Einsturz eines Hauses in Leverkusen suchen Einsatzkräfte weiter nach Vermissten. Ein Sprecher der Feuerwehr sagte dem WDR, man werde die ganze Nacht durcharbeiten. Dabei kämen neben Messtechnik auch Kameras und ",
-      "url": "https://www.deutschlandfunk.de/zwei-tote-nach-einsturz-von-haus-in-leverkusen-suche-nach-vermissten-dauert-an-110.html",
-      "publishedAt": "2026-12-29T02:19:44.000Z",
+      "title": "Hauseinsturz in Leverkusen - Einsatzleitung geht jetzt noch von sechs Vermissten aus",
+      "excerpt": "Nach dem Einsturz eines Mehrfamilienhauses in Leverkusen geht die Einsatzleitung jetzt davon aus, dass sich unter den Trümmern noch sechs Menschen befinden.",
+      "url": "https://www.deutschlandfunk.de/einsatzleitung-geht-jetzt-noch-von-sechs-vermissten-aus-102.html",
+      "publishedAt": "2026-12-29T09:42:23.000Z",
       "category": "NACHRICHTEN"
     },
     {
-      "source": "DLF",
-      "title": "Nach der Parlamentswahl - Spaniens König beginnt Gespräche zur Regierungsbildung",
-      "excerpt": "Rund einen Monat nach der Parlamentswahl in Spanien hat König Felipe VI. Konsultationen zur Bildung einer neuen Regierung aufgenommen.",
-      "url": "https://www.deutschlandfunk.de/spaniens-koenig-beginnt-gespraeche-zur-regierungsbildung-106.html",
-      "publishedAt": "2026-12-29T02:19:44.000Z",
-      "category": "NACHRICHTEN"
+      "source": "TAGESSCHAU.DE",
+      "title": "Ab 2027 fördert der Staat das Aktiensparen - so funktioniert es",
+      "excerpt": "Ab Januar fördert der Staat Wertpapiersparpläne als weitere Säule der Altersvorsorge. Das Aktiensparen soll die Riester-Rente ersetzen. Für wen ist das interessant - und was ist zu beachten? Von Bianca von der Au.",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/altersvorsortedepot-rente-aktienmarkt-100.html",
+      "publishedAt": "2026-12-29T09:33:37.000Z",
+      "category": "WIRTSCHAFT & PREISE"
     },
     {
-      "source": "DLF",
-      "title": "Vierschanzentournee der Frauen - Kvandal gewinnt Skispringen von Oberstorf - Deutsche Freitag wird Fünfte",
-      "excerpt": "Bei der Vierschanzentournee sind in diesem Jahr erstmals auch Frauen angetreten.",
-      "url": "https://www.deutschlandfunk.de/kvandal-gewinnt-skispringen-von-oberstorf-deutsche-freitag-wird-fuenfte-100.html",
-      "publishedAt": "2026-12-29T02:19:44.000Z",
-      "category": "NACHRICHTEN"
+      "source": "TAGESSCHAU.DE",
+      "title": "Arbeitsminister Schweitzer hält an abschlagsfreier Frührente fest",
+      "excerpt": "\"Die CDU wollte es auch\": Arbeitsminister Schweitzer will größtenteils an der abschlagsfreien Frührente festhalten. Gegenüber der Union zeigte sich der SPD-Politiker zwar kompromissbereit - auf Basis seines Gesetzentwurf",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/schweitzer-rente-reform-100.html",
+      "publishedAt": "2026-12-29T09:20:23.000Z",
+      "category": "INNENPOLITIK"
     },
     {
-      "source": "DLF",
-      "title": "Forschungsdatenbank - Moskitos an ihrem Sound erkennen",
-      "excerpt": "Das Summen von Mücken ist je nach Art durchaus unterschiedlich. Forscher wollen sich das zunutze machen.",
-      "url": "https://www.deutschlandfunk.de/moskitos-an-ihrem-sound-erkennen-106.html",
-      "publishedAt": "2026-12-29T02:19:44.000Z",
-      "category": "NACHRICHTEN"
+      "source": "TAZ.DE",
+      "title": "Umfrage zum Deutschlandticket: Zu teuer, zu nutzlos, zu Abo",
+      "excerpt": "Schlecht ausgebauter Nahverkehr, kein Interesse an einem Abonnement oder schlicht zu teuer: Laut Umfrage wollen wenige ein neues Deutschlandticket im nächsten Jahr. mehr...",
+      "url": "https://taz.de/Deutschlandticket/!6241651/",
+      "publishedAt": "2026-12-29T08:50:00.000Z",
+      "category": "POLITIK"
     },
     {
-      "source": "DLF",
-      "title": "Wetter - Meist bewölkt, 6 bis 11 Grad",
-      "excerpt": "Das Wetter: Am Tage meist bewölkt, im Norden und Nordosten Schauer, im Süden Auflockerungen. 6 bis 11 Grad. Morgen stark bewölkt, von Nordwesten her Regen, im Süden zeitweise Sonne. 6 bis 12 Grad.",
-      "url": "https://www.deutschlandfunk.de/meist-bewoelkt-6-bis-11-grad-100.html",
-      "publishedAt": "2026-12-29T02:19:44.000Z",
-      "category": "NACHRICHTEN"
+      "source": "TAZ.DE",
+      "title": "+++ Nachrichten im Ukraine-Krieg +++: Weiterer Austausch von Kriegsgefangenen noch diese Woche",
+      "excerpt": "Laut einem russischen Abgeordneten sollen jetzt 1.400 Abgeordnete freikommen. Putin entschuldigt sich für Luftraumverletzung bei Finnland. mehr...",
+      "url": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6241636/",
+      "publishedAt": "2026-12-29T08:36:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Eisenkot-Regierung in Israel: In der Zwickmühle",
+      "excerpt": "Gadi Eisenkot steckt in einem Dilemma: Er ist auf die arabischen Parteien angewiesen, um zu regieren. Aber auch auf ein Ende der rechten Proteste. mehr...",
+      "url": "https://taz.de/Eisenkot-Regierung-in-Israel/!6241194/",
+      "publishedAt": "2026-12-29T08:29:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Truppenabzug aus Somalia: Ein Land fährt gegen die Wand",
+      "excerpt": "Afrikanische Truppen schützen seit 20 Jahren Somalias schwache Zentralregierung. Ab dem Jahresende sollen sie abziehen. Was blüht dem Land dann? mehr...",
+      "url": "https://taz.de/Truppenabzug-aus-Somalia/!6241249/",
+      "publishedAt": "2026-12-29T08:19:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "+++ US-Angriff auf Kuba +++: UN-Sicherheitsrat setzt Sondersitzung zu Kuba an",
+      "excerpt": "Nach dem US-Militärschlag gegen Kuba fordern China, Russland und Kuba eine Sondersitzung des UN-Sicherheitsrates. Demokraten erhöhen Druck auf Trump. mehr...",
+      "url": "https://taz.de/-US-Angriff-auf-Kuba-/!6241635/",
+      "publishedAt": "2026-12-29T08:10:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Therapeut über ARD-Serie: „Liebe allein reicht manchmal nicht“",
+      "excerpt": "In der ARD-Serie „Paartherapie“ sprechen Paare vor einem Millionen­publikum mit dem Therapheuten Hegmann. Warum Therapie nicht jedes Paar retten kann. mehr...",
+      "url": "https://taz.de/Therapeut-ueber-ARD-Serie/!6235399/",
+      "publishedAt": "2026-12-29T08:02:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Wahl des Bundespräsidenten: BSW schickt Ex-General Kujat ins Rennen",
+      "excerpt": "Das BSW stellt einen eigenen Kandidaten für die Wahl des Bundespräsidenten oder der Bundespräsidentin im Februar auf. Harald Kujat, Ex-Generalinspekteur der Bundeswehr, dürfte aber nur geringe Chancen haben.",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-kujat-bundespraesident-100.html",
+      "publishedAt": "2026-12-29T07:58:31.000Z",
+      "category": "INNENPOLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "In welchen Ländern privates Böllern an Silvester verboten ist",
+      "excerpt": "Zuverlässig wie der Jahreswechsel kommt in Deutschland die Debatte über ein Böllerverbot in der Silvesternacht. Polizei, Ärzte und Rettungsdienste sind dafür - bislang ohne Erfolg. Wie sieht es in anderen Ländern aus? Ei",
+      "url": "https://www.tagesschau.de/ausland/europa/silvester-boellerverbote-international-100.html",
+      "publishedAt": "2026-12-29T06:36:44.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Erhebliche Zweifel an Bedrohung der USA durch Kuba",
+      "excerpt": "Die Trump-Regierung rechtfertigt die Angriffe auf Kuba mit einer unmittelbaren Bedrohung der USA. Doch Experten können keine Gefahr erkennen, die von dem Inselstaat ausgeht. Auch die Demokraten hegen starke Zweifel. Von ",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-einschaetzung-bedrohungslage-experten-100.html",
+      "publishedAt": "2026-12-29T06:23:56.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "SPD-Politiker Wiese will geheime Kanzlerwahl abschaffen",
+      "excerpt": "Den Kanzler wählt der Bundestag bisher in geheimer Abstimmung. Bei der Wahl von Friedrich Merz sorgte das vergangenes Jahr zunächst für eine Überraschung. Nun bereitet die SPD offenbar einen Antrag vor, um die Regeln zu ",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html",
+      "publishedAt": "2026-12-29T05:40:30.000Z",
+      "category": "INNENPOLITIK"
     },
     {
       "source": "SPIEGEL.DE",
-      "title": "SPD-Politiker Dirk Wiese will geheime Kanzlerwahl abschaffen",
+      "title": "News: USA greifen Ziele in Kuba an, Geschäfte mit KI-Apokalypse, Last-Minute-Erledigungen",
+      "excerpt": "Mit dem Angriff auf Havanna hat Trump die Annäherung an Kuba zerstört – und Putin und Xi ein Argument geliefert. Mit der KI-Apokalypse lässt sich gut abkassieren. Und: zehn digitale Last-minute-Erledigungen. Das ist die ",
+      "url": "https://www.spiegel.de/politik/deutschland/news-usa-greifen-ziele-in-kuba-an-geschaefte-mit-ki-apokalypse-last-minute-erledigungen-a-d4d738ed-84e8-4a59-8ca1-f80fc70fb474#ref=rss",
+      "publishedAt": "2026-12-29T04:47:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Jedes zwölfte Kind benötigt laut UNICEF humanitäre Hilfe",
+      "excerpt": "Mehr als 200 Millionen Kinder und Jugendliche werden laut UNICEF-Schätzungen im kommenden Jahr auf humanitäre Hilfe angewiesen sein. Besonders in Konfliktgebieten sei die Lage dramatisch. Gleichzeitig werden Hilfsmittel ",
+      "url": "https://www.tagesschau.de/ausland/unicef-kinder-humanitaere-hilfe-100.html",
+      "publishedAt": "2026-12-29T03:12:51.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "SPIEGEL.DE",
+      "title": "SPD: Dirk Wiese will geheime Kanzlerwahl abschaffen",
       "excerpt": "Bislang wählt der Bundestag den Regierungschef in geheimer Abstimmung. Der SPD-Politiker Dirk Wiese meint: Bürger sollten wissen, wie ihre Abgeordneten bei dieser wichtigen Personalie abstimmen.",
       "url": "https://www.spiegel.de/politik/spd-politiker-dirk-wiese-will-geheime-kanzlerwahl-abschaffen-a-4f812307-258e-4e0d-87fe-99bd37af9816#ref=rss",
       "publishedAt": "2026-12-29T02:17:00.000Z",
@@ -323,22 +475,6 @@
     },
     {
       "source": "TAZ.DE",
-      "title": "Vonovia-Vorstoß zu Sozialwohnungen: Ein vergiftetes Angebot",
-      "excerpt": "Der Immobilienriese Vonovia schlägt als Alternative zur Vergesellschaftung einkommensabhängige Mieten vor. Für Mie­te­r:in­nen wäre das ein mieser Deal. mehr...",
-      "url": "https://taz.de/Vonovia-Vorstoss-zu-Sozialwohnungen/!6241569/",
-      "publishedAt": "2026-12-28T18:59:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Umweltbundesamt und Pestizidzulassungen: „Renate Künast hat damit nichts zu tun“",
-      "excerpt": "Das Vetorecht des Umweltbundesamts bei der Zulassung von Pestiziden entstand mithilfe eines CSU-Ministers, sagt Mitinitiator Ingolf Spickschen. mehr...",
-      "url": "https://taz.de/Umweltbundesamt-und-Pestizidzulassungen/!6240703/",
-      "publishedAt": "2026-12-28T18:58:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
       "title": "Rassismus-Expertin zu Sachsen-Anhalt: „Niemand hat ein Patentrezept“",
       "excerpt": "Natalie Pawlik, Bundesmigrations- und Antirassismusbeauftragte, widerspricht Merz: Nach der Wahl eines AfD-Ministerpräsidenten dürfe man nicht zur Gelassenheit aufrufen. mehr...",
       "url": "https://taz.de/Rassismus-Expertin-zu-Sachsen-Anhalt/!6235314/",
@@ -352,22 +488,6 @@
       "url": "https://www.tagesschau.de/ausland/europa/telefonat-stubb-putin-100.html",
       "publishedAt": "2026-12-28T18:57:36.000Z",
       "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "US-Musiker Frank Ocean: Wer hat dir so wehgetan?",
-      "excerpt": "Der Musiker Frank Ocean meldet sich nach jahrelanger Funkstille zurück und singt voller Herzschmerz über die Weihnachtszeit. Was dahinter steckt. mehr...",
-      "url": "https://taz.de/US-Musiker-Frank-Ocean/!6241244/",
-      "publishedAt": "2026-12-28T18:56:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Queerer Künstler im Portrait: Der Neoliberalismus macht uns alle einsam",
-      "excerpt": "Zwischen Zuwendung und Andersheit: Mascha Naumann verhandelt künstlerisch die Grenzen von queerer Subkultur und Mainstream, Ästhetischem und Erträglichem. mehr...",
-      "url": "https://taz.de/Queerer-Kuenstler-im-Portrait/!6240968/",
-      "publishedAt": "2026-12-28T18:56:00.000Z",
-      "category": "POLITIK"
     },
     {
       "source": "SPIEGEL.DE",
@@ -386,16 +506,8 @@
       "category": "POLITIK"
     },
     {
-      "source": "TAGESSCHAU.DE",
-      "title": "Kommission soll sich mit Krawallen in Israel befassen",
-      "excerpt": "Immer wieder schlugen zuletzt Proteste gegen die Regierung Eisenkot in Gewalt um. Nun will der Premierminister reagieren. Eine Kommission soll sich mit den Ausschreitungen befassen.",
-      "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-212.html",
-      "publishedAt": "2026-12-28T17:22:16.000Z",
-      "category": "AUSLANDSPOLITIK"
-    },
-    {
       "source": "SPIEGEL.DE",
-      "title": "Michael Kretschmer will wieder Gas und Öl aus Russland beziehen",
+      "title": "Ukraine-Krieg: Michael Kretschmer will wieder Gas und Öl aus Russland beziehen",
       "excerpt": "Sachsens Ministerpräsident Kretschmer spricht sich dafür aus, im Umgang mit Moskau wirtschaftliche Interessen stärker zu gewichten. Dazu gehört für ihn auch eine Wiederaufnahme von Energielieferungen.",
       "url": "https://www.spiegel.de/politik/michael-kretschmer-will-aus-russland-wieder-gas-und-oel-beziehen-a-150089f2-f5be-40ee-a33a-1294fbe9d769#ref=rss",
       "publishedAt": "2026-12-28T17:14:00.000Z",
@@ -427,14 +539,6 @@
     },
     {
       "source": "TAZ.DE",
-      "title": "Das Tagebuch des Fifa-Präsidenten: Ein Segen für den Fußball",
-      "excerpt": "Gianni Infantino ist verzückt. Besser hätte das Fußballjahr 2026 gar nicht sein können. Und dennoch kommt das Beste erst noch! mehr...",
-      "url": "https://taz.de/Das-Tagebuch-des-Fifa-Praesidenten/!6241220/",
-      "publishedAt": "2026-12-28T16:31:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
       "title": "US-Reaktionen auf Angriff in Kuba: „Illegale, gefährliche Eskalation“",
       "excerpt": "Die Regierung Trump begründet den Angriff auf Kuba mit der nationalen Sicherheit. Von Republikanern wie Demokraten kommt scharfe Kritik. mehr...",
       "url": "https://taz.de/US-Reaktionen-auf-Angriff-in-Kuba/!6241227/",
@@ -450,30 +554,6 @@
       "category": "POLITIK"
     },
     {
-      "source": "TAGESSCHAU.DE",
-      "title": "Bundesregierung bezweifelt Einhaltung des Völkerrechts",
-      "excerpt": "Die Bundesregierung sieht im Angriff der US-Streitkräfte auf Kuba einen möglichen Völkerrechtsverstoß. Sie verweist unter anderem auf das in der UN-Charta verankerte Gewaltverbot. Deutliche Kritik kommt vom Vizekanzler.",
-      "url": "https://www.tagesschau.de/ausland/amerika/us-angriff-kuba-reaktionen-100.html",
-      "publishedAt": "2026-12-28T16:06:19.000Z",
-      "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Radsportjahr für Franziska Koch: „Nächstes Wochenende gewinnst du“",
-      "excerpt": "Die 26-jährige Deutsche Franziska Koch genießt dank ihres Teamwechsels mehr Freiheiten. So kann sie auch beim Klassiker Paris–Roubaix und der WM triumphieren. mehr...",
-      "url": "https://taz.de/Radsportjahr-fuer-Franziska-Koch/!6241186/",
-      "publishedAt": "2026-12-28T15:43:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Slowakische-russische Beziehungen: Fico sucht Rückhalt im Kreml",
-      "excerpt": "Der slowakische Regierungschef Robert Fico macht Russlands Präsident Wladimir Putin seine Aufwartung. Das hat vor allem auch innenpolitische Gründe. mehr...",
-      "url": "https://taz.de/Slowakische-russische-Beziehungen/!6241250/",
-      "publishedAt": "2026-12-28T15:17:00.000Z",
-      "category": "POLITIK"
-    },
-    {
       "source": "TAZ.DE",
       "title": "Schicksal jüdischer Kinder aus München: Ein Klassenfoto und seine Geschichte",
       "excerpt": "München im Mai 1937, ein Foto der dritten Klasse der Jüdischen Volksschule. Eine Ausstellung und ein Buch zeigen, was danach mit den Kindern geschah. mehr...",
@@ -482,42 +562,18 @@
       "category": "POLITIK"
     },
     {
-      "source": "TAZ.DE",
-      "title": "Präsidentschaftswahl in Serbien: Ein guter Kompromiss",
-      "excerpt": "Serbiens neuer Präsident ist kein Wunschkandidat Brüssels. Trotzdem könnte er das Land mit seinem Einsatz für den Rechtsstaat der EU näherbringen. mehr...",
-      "url": "https://taz.de/Praesidentschaftswahl-in-Serbien/!6241203/",
-      "publishedAt": "2026-12-28T15:04:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Rückkehr nach Bangladesch vereiteilt: Scheikh Hasina muss draußen bleiben",
-      "excerpt": "Die frühere langjährige Regierungschefin will trotz ihres Todesurteils nach Bangladesch zurückkehren. Die Regierung lässt sie aber nicht einreisen. mehr...",
-      "url": "https://taz.de/Rueckkehr-nach-Bangladesch-vereiteilt/!6241251/",
-      "publishedAt": "2026-12-28T15:01:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Gutachten über Ansgar Schledde: Was die AfD über ihren Niedersachsen-Chef rausgekriegt hat",
-      "excerpt": "Ein Gutachten im Auftrag der AfD-Bundesspitze bestätigt Vorwürfe finanzieller Zweckentfremdung und Postenschiebereien. Angeklagt ist Niedersachsens AfD-Chef auch schon. mehr...",
-      "url": "https://taz.de/Gutachten-ueber-Niedersachsens-AfD-Chef/!6240295/",
-      "publishedAt": "2026-12-28T12:33:00.000Z",
-      "category": "POLITIK"
-    },
-    {
       "source": "TAGESSCHAU.DE",
       "title": "Was ist beim Böllern erlaubt - und was nicht?",
-      "excerpt": "Morgen startet der Verkauf von Pyrotechnik für den Privatgebrauch. Welches Feuerwerk erlaubt ist, wo es verboten ist, und was passiert, wenn etwas schiefgeht: ein Überblick. Von Nikolai Vack.",
+      "excerpt": "Privates Feuerwerk steht zunehmend in der Kritik, ist aber weiterhin erlaubt. Wer an Silvester zünden darf, wo es verboten ist, und was passiert, wenn etwas schiefgeht: ein Überblick. Von Nikolai Vack.",
       "url": "https://www.tagesschau.de/inland/innenpolitik/boellern-feuerwerk-silvester-was-ist-erlaubt-100.html",
       "publishedAt": "2026-12-28T11:46:10.000Z",
       "category": "INNENPOLITIK"
     },
     {
       "source": "SPIEGEL.DE",
-      "title": "Patrick Schnieder: Ex-Bundesverkehrsminister weiß bis heute nicht, warum Kanzler Friedrich Merz ihn entlassen hat",
+      "title": "Patrick Schnieder weiß bis heute nicht, warum Friedrich Merz ihn entlassen hat",
       "excerpt": "Patrick Schnieder kam mit seinem Rücktritt im Juli dem Rauswurf des Kanzlers zuvor. Im Interview mit dem »Stern« spricht der CDU-Politiker über den Anruf, den er im Sommer von Friedrich Merz erhielt.",
-      "url": "https://www.spiegel.de/politik/deutschland/patrick-schnieder-ex-bundesverkehrsminister-weiss-bis-heute-nicht-warum-kanzler-friedrich-merz-ihn-entlassen-hat-a-4c75dfc2-6a4e-412b-a2db-5b840131cf6c#ref=rss",
+      "url": "https://www.spiegel.de/politik/deutschland/patrick-schnieder-weiss-bis-heute-nicht-warum-friedrich-merz-ihn-entlassen-hat-a-4c75dfc2-6a4e-412b-a2db-5b840131cf6c#ref=rss",
       "publishedAt": "2026-12-28T10:33:00.000Z",
       "category": "POLITIK"
     },
@@ -794,14 +850,6 @@
       "category": "POLITIK"
     },
     {
-      "source": "SPIEGEL.DE",
-      "title": "Kindergeld: Regierung schuldet Familien ab Neujahr acht Euro pro Kind und Monat, finden Grüne",
-      "excerpt": "Das Kindergeld sollte zum 1. Januar auf 267 Euro steigen. So hatte es die schwarz-rote Koalition angekündigt, doch die Umsetzung über den Jahreswechsel verschleppt. Jetzt macht die Opposition Druck.",
-      "url": "https://www.spiegel.de/politik/deutschland/regierung-schuldet-familien-ab-neujahr-acht-euro-pro-kind-und-monat-finden-gruene-a-714fa1f4-7841-419d-bb69-f08165b81b5d#ref=rss",
-      "publishedAt": "2026-12-24T10:19:00.000Z",
-      "category": "POLITIK"
-    },
-    {
       "source": "TAGESSCHAU.DE",
       "title": "Italien: Das Krippenspiel in der Höhlenstadt",
       "excerpt": "Matera in Süditalien ist bekannt für seine Höhlen, die noch in den 1950er-Jahren bewohnt waren. Heute ist die Stadt Touristenziel und Filmkulisse - zur Weihnachtszeit wird sie zu einem großen Krippenspiel. Von T. Kleinju",
@@ -823,14 +871,6 @@
       "excerpt": "Ursprünglich sollte die zweite Rund der Präsidentschaftswahl in Frankreich am 2. Mai stattfinden. Doch es gab Bedenken. Am Tag der Arbeit gibt es traditionell große Demonstrationen. Nun wurde ein neuer Termin bekanntgege",
       "url": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaftswahl-106.html",
       "publishedAt": "2026-12-23T17:11:52.000Z",
-      "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "Finnische Luftwaffe schießt Flugobjekt ab",
-      "excerpt": "Immer wieder kommt es in den baltischen Staaten, aber auch in Finnland zu Luftraumverletzungen. Nun hat die finnische Luftwaffe ein unbekanntes Flugobjekt verfolgt und abgewehrt. Offenbar kam es aus Richtung Russland.",
-      "url": "https://www.tagesschau.de/ausland/europa/finnland-schiesst-drohne-ab-100.html",
-      "publishedAt": "2026-12-23T16:13:14.000Z",
       "category": "AUSLANDSPOLITIK"
     },
     {
@@ -867,26 +907,10 @@
     },
     {
       "source": "TAGESSCHAU.DE",
-      "title": "Absage an Prüfung von AfD-Verbotsverfahren: Kritik an Kanzler Merz",
-      "excerpt": "Das Ringen um ein mögliches AfD-Verbotsverfahren geht weiter: Bundeskanzler Merz lehnt die vom Bundesrat geforderte Prüfung ab - und erntet dafür scharfe Kritik aus mehreren Parteien.",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-kritik-100.html",
-      "publishedAt": "2026-12-22T17:55:17.000Z",
-      "category": "INNENPOLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
       "title": "Absage an Bund-Länder-Gruppe: Ist ein AfD-Verbotsantrag jetzt vom Tisch?",
       "excerpt": "Kanzler Merz und Innenminister Dobrindt stellen sich gegen die Einsetzung einer Bund-Länder-Arbeitsgruppe zur AfD. Wie es jetzt weitergehen könnte, welche Rolle die Länder spielen und wie belastbar die bisherigen Erkennt",
       "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-bund-laender-100.html",
       "publishedAt": "2026-12-22T16:39:52.000Z",
-      "category": "INNENPOLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "Wirtschaftsministerin Reiche: Mit Energie anecken",
-      "excerpt": "Wirtschaftsministerin Reiche setzt auf mehr Marktwirtschaft und weniger staatliche Förderung in der Energiepolitik. Ihr Kurs sorgte in diesem Jahr mehrmals für Spannungen - auch innerhalb der schwarz-roten Koalition. Von",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/reiche-wirtschaftsministerin-bilanz-100.html",
-      "publishedAt": "2026-12-22T15:34:34.000Z",
       "category": "INNENPOLITIK"
     },
     {
@@ -896,14 +920,6 @@
       "url": "https://www.tagesschau.de/wirtschaft/verbraucher/mieten-kaufpreise-haeuser-wohnungen-100.html",
       "publishedAt": "2026-12-22T13:16:39.000Z",
       "category": "WIRTSCHAFT & PREISE"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "Aus für telefonische Krankschreibung - oder nicht?",
-      "excerpt": "Nach langer Debatte hatte sich Schwarz-Rot auf das Ende der Krankschreibung per Telefon geeinigt - eigentlich. Doch kurz vor dem Jahreswechsel ist unklar, ob sie zum 1. Januar wie geplant wegfällt. Kassenärzte kritisiere",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/unklarheit-zum-ende-der-telefonischen-krankschreibung-100.html",
-      "publishedAt": "2026-12-22T11:14:52.000Z",
-      "category": "INNENPOLITIK"
     },
     {
       "source": "TAGESSCHAU.DE",
@@ -1047,14 +1063,6 @@
       "excerpt": "Nur ein Drittel der Deutschen hat für den eigenen Tod vorgesorgt und ein Testament gemacht. Dabei lohnt es sich immer, Erbschaften schon im Vorfeld zu regeln - auch dann, wenn nur wenig Geld vererbt wird. Von L.-M. Hilts",
       "url": "https://www.tagesschau.de/wirtschaft/verbraucher/erbschaft-testament-freibetraege-steuern-100.html",
       "publishedAt": "2026-12-06T07:17:02.000Z",
-      "category": "WIRTSCHAFT & PREISE"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "Hintergrund: Irrtümer beim Stromsparen - und wie es richtig geht",
-      "excerpt": "In der kalten Jahreszeit steigt der Stromverbrauch. Wer Geld sparen will, sollte den Energieverbrauch seiner Haushaltsgeräte reduzieren. Verbraucherschützer sagen: Das ist oft ziemlich einfach. Von Philipp Wundersee.",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/stromsparen-heizen-tipps-100.html",
-      "publishedAt": "2026-12-05T15:10:56.000Z",
       "category": "WIRTSCHAFT & PREISE"
     },
     {
