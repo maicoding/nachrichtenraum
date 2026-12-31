@@ -1,132 +1,12 @@
 {
-  "updatedAt": "2026-12-31T00:04:59.371Z",
+  "updatedAt": "2026-12-31T06:22:07.976Z",
   "messages": [
     {
       "source": "BILD.DE",
-      "title": "Kommentar - Sie haben da was vergessen, Kanzler!",
-      "excerpt": "Merz spricht in seiner Neujahrsansprache nicht über die steigenden Lebenshaltungskosten.",
-      "url": "https://www.bild.de/politik/meinung-kommentare-kolumnen/kommentar-sie-haben-da-was-vergessen-kanzler-6b3517a405caf6f0d91260de",
-      "publishedAt": "2026-12-31T00:04:58.749Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Neujahrsansprache des Bundeskanzlers - Merz warnt vor unbezahlbarem Sozialstaat",
-      "excerpt": "In seiner Neujahrsansprache ruft der Kanzler zu Geduld, Zusammenhalt und Optimismus auf.",
-      "url": "https://www.bild.de/politik/inland/friedrich-merz-seien-wir-geduldig-wenn-demokratie-zeit-braucht-6b3511185a25007e0a37192f",
-      "publishedAt": "2026-12-31T00:04:58.749Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Brüssel schickt Steuergeld nach Havanna - EU stützt Kubas Regime mit 200 Millionen Euro",
-      "excerpt": "Für Havanna sind europäische Zuschüsse vorgesehen, auch für militärnahe Einrichtungen.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/eu-gelder-fuer-kuba-millionen-trotz-us-druck-6b355a4aa11b8fcd3184f938",
-      "publishedAt": "2026-12-31T00:04:58.749Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Von BILD gekürt - Gewinner & Verlierer",
-      "excerpt": "Hier gibt es die aktuellen Gewinner und Verlierer des Tages.",
-      "url": "https://www.bild.de/gewinner-verlierer-5c374fa54ae86300019b6bd4",
-      "publishedAt": "2026-12-31T00:04:58.749Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Nach mehr als 12 Jahren im Amt - Landrat tritt aus SPD aus und fordert Ende der Brandmauer",
-      "excerpt": "Markus Bauer kritisiert den Parteikurs und mangelnde Hilfe für Kommunen.",
-      "url": "https://www.bild.de/politik/inland/markus-bauer-verlaesst-spd-streit-um-kurs-und-afd-brandmauer-6b3549f8a11b8fcd3184f80b",
-      "publishedAt": "2026-12-31T00:04:58.749Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Trumps Rechtfertigung - Kuba-Angriff: Was sagen diese Beweise wirklich aus?",
-      "excerpt": "Trumps Angriff auf Kuba: Was die Drohnen-Fotos der USA wirklich beweisen",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/trumps-rechtfertigung-kuba-angriff-was-sagen-diese-beweise-wirklich-aus-6b34d4345a25007e0a371104",
-      "publishedAt": "2026-12-31T00:04:58.749Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Das passiert ab 0 Uhr an der Tanke - Die bittere Spritpreis-Prognose für die Silvesternacht",
-      "excerpt": "BILD erklärt, wie teuer der Sprit zum Jahreswechsel wirklich wird und wann sie am tanken.",
-      "url": "https://www.bild.de/politik/inland/tankrabatt-endet-sprit-koennte-bis-zu-30-cent-teurer-werden-6b34fdd65a25007e0a371723",
-      "publishedAt": "2026-12-31T00:04:58.749Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Diktatur statt Tropenparadies - „Ich bekam 25 Jahre Knast für ein Handyvideo!“",
-      "excerpt": "Nach langer Haft in Kuba kehrte Luis Frómeta Compte nach Dresden zurück.",
-      "url": "https://www.bild.de/politik/inland/luis-frometa-compte-nach-haft-in-kuba-zurueck-in-dresden-6b33aeb0a11b8fcd3184d9c7",
-      "publishedAt": "2026-12-31T00:04:58.749Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "„Größte Herausforderung“ aller Zeiten - Microsofts KI-Chef prophezeit, was KI 2027 ändern wird",
-      "excerpt": "Microsofts KI-Chef warnt, dass KI bald klüger sein könnte als jeder Mensch.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/mustafa-suleyman-ki-koennte-menschen-schon-2027-uebertreffen-6b34ea8b05caf6f0d9125bb2",
-      "publishedAt": "2026-12-31T00:04:58.749Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Es geht um 126.000 Euro - SPD-Frau bekommt volles Gehalt für halbe Arbeit",
-      "excerpt": "Im Sozialministerium gab es zwei Jahre bezahlte Freistellung; die CDU verlangt Aufklärung.",
-      "url": "https://www.bild.de/politik/inland/niedersachsen-halbe-arbeitszeit-volles-gehalt-6b352eb2c30273e51803ebdf",
-      "publishedAt": "2026-12-31T00:04:58.749Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "BILD-Rechner - Hier lohnt sich das Tanken im Ausland",
-      "excerpt": "Ab Januar steigen die Preise für Benzin und Diesel; ein Rechner vergleicht Fahrtkosten.",
-      "url": "https://www.bild.de/politik/inland/spritpreise-steigen-so-finden-sie-guenstige-tankstellen-im-ausland-6b3534805a25007e0a371c91",
-      "publishedAt": "2026-12-31T00:04:58.749Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Mehr Geld im Alter - Zum Start des Renten-Depots! Das raten die Experten",
-      "excerpt": "Ab 2027 fördert der Staat private Altersvorsorge; Experten warnen vor hohen Kosten.",
-      "url": "https://www.bild.de/politik/inland/altersvorsorgedepot-was-rentenexperten-jetzt-wirklich-raten-6b2a7f9485328b2dcf4ead7b",
-      "publishedAt": "2026-12-31T00:04:58.749Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Geld vom Staat - Das müssen Sie über das neue Renten-Depot wissen",
-      "excerpt": "Ab 2027 bezuschusst der Staat die private Altersvorsorge schon bei kleinen Einzahlungen.",
-      "url": "https://www.bild.de/politik/inland/altersvorsorgedepot-schon-10-euro-im-monat-bringen-foerderung-6b2a5919304ac5b55875fe7d",
-      "publishedAt": "2026-12-31T00:04:58.749Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Exklusiv! Taskforces gegen Reise-Frust - Was wird 2027 besser, Frau Bahn-Chefin?",
-      "excerpt": "Wichtigste Eigenschaft für Bahn-Fahrer: Geduld! Und das wird auch 2027 so bleiben.",
-      "url": "https://www.bild.de/politik/inland/bahn-chefin-palla-drei-service-plaene-fuer-2027-6b33affea11b8fcd3184d9f7",
-      "publishedAt": "2026-12-31T00:04:58.749Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Eine bessere Rente! - Was die neuen Vorsorgedepots bieten",
-      "excerpt": "Ab 2027 fördert der Staat das Altersvorsorgedepot mit bis zu 540 Euro jährlich.",
-      "url": "https://www.bild.de/politik/inland/altersvorsorgedepot-2027-bis-zu-540-euro-foerderung-anbieter-im-check-6b325c49a11b8fcd3184c0a6",
-      "publishedAt": "2026-12-31T00:04:58.749Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Wie stehen Sie da? Was können Sie heute tun? - Machen Sie jetzt Ihren Renten-Check!",
-      "excerpt": "Jeder hat jetzt eine echte Chance, die eigene Rente aufzubessern: mit Geld vom Staat. Checken Sie hier, wie gut Ihre Vorsorge bisher ist und was Sie jetzt verbessern können",
-      "url": "https://www.bild.de/politik/inland/bild-rentencheck-so-steht-es-um-ihre-rente-6b30e9f9af4ae44d7fcffe2b",
-      "publishedAt": "2026-12-31T00:04:58.749Z",
+      "title": "Insolvenz-Start 1. Januar - Diese 37 Galeria-Häuser stehen vor der Schließung",
+      "excerpt": "Galerias Insolvenzverfahren startet 2027; rund 5000 Arbeitsplätze sind gefährdet.",
+      "url": "https://www.bild.de/politik/inland/im-januar-entscheidet-sich-das-schicksal-von-37-galeria-kaufhaeusern-6b33aab65a25007e0a36fea6",
+      "publishedAt": "2026-12-31T06:22:07.591Z",
       "category": "POLITIK"
     },
     {
@@ -134,16 +14,304 @@
       "title": "Politik-Chefreporter Hans-Jörg Vehlewald - „Das sind die Gewinner und Verlierer des Jahres“",
       "excerpt": "Fünf Landtagswahlen, der AfD-Aufstieg und Unmut über die Bundesregierung prägten 2026.",
       "url": "https://www.bild.de/politik/politik-chefreporter-hans-joerg-vehlewald-das-sind-die-gewinner-und-verlierer-des-jahres-6b34f179a11b8fcd3184efc8",
-      "publishedAt": "2026-12-31T00:04:58.749Z",
+      "publishedAt": "2026-12-31T06:22:07.591Z",
       "category": "POLITIK"
     },
     {
       "source": "BILD.DE",
-      "title": "Internet-Rebellion in Russland - Hinter diesem Kaffee steckt Putin-Kritik",
-      "excerpt": "Clips aus Wohnvierteln zeigen Müll, marode Häuser und fehlende Infrastruktur.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/russlands-kaffeevideos-der-bittere-blick-hinter-den-becher-6b350448a11b8fcd3184f217",
-      "publishedAt": "2026-12-31T00:04:58.749Z",
+      "title": "Krisentreffen in Florida - Plant Trump den nächsten Iran-Schlag?",
+      "excerpt": "Der US-Präsident erwägt neue Angriffe, um Teheran zu Verhandlungen zu bewegen.",
+      "url": "https://www.bild.de/politik/trump-erwaegt-neue-angriffe-auf-den-iran-nach-treffen-in-florida-6b35c1b95a25007e0a372247",
+      "publishedAt": "2026-12-31T06:22:07.591Z",
       "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Kommentar - Sie haben da was vergessen, Kanzler!",
+      "excerpt": "Merz spricht in seiner Neujahrsansprache nicht über die steigenden Lebenshaltungskosten.",
+      "url": "https://www.bild.de/politik/meinung-kommentare-kolumnen/kommentar-sie-haben-da-was-vergessen-kanzler-6b3517a405caf6f0d91260de",
+      "publishedAt": "2026-12-31T06:22:07.591Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Neujahrsansprache des Bundeskanzlers - Merz warnt vor unbezahlbarem Sozialstaat",
+      "excerpt": "In seiner Neujahrsansprache ruft der Kanzler zu Geduld, Zusammenhalt und Optimismus auf.",
+      "url": "https://www.bild.de/politik/inland/friedrich-merz-seien-wir-geduldig-wenn-demokratie-zeit-braucht-6b3511185a25007e0a37192f",
+      "publishedAt": "2026-12-31T06:22:07.591Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Brüssel schickt Steuergeld nach Havanna - EU stützt Kubas Regime mit 200 Millionen Euro",
+      "excerpt": "Für Havanna sind europäische Zuschüsse vorgesehen, auch für militärnahe Einrichtungen.",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/eu-gelder-fuer-kuba-millionen-trotz-us-druck-6b355a4aa11b8fcd3184f938",
+      "publishedAt": "2026-12-31T06:22:07.591Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Von BILD gekürt - Gewinner & Verlierer",
+      "excerpt": "Hier gibt es die aktuellen Gewinner und Verlierer des Tages.",
+      "url": "https://www.bild.de/gewinner-verlierer-5c374fa54ae86300019b6bd4",
+      "publishedAt": "2026-12-31T06:22:07.591Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Nach mehr als 12 Jahren im Amt - Landrat tritt aus SPD aus und fordert Ende der Brandmauer",
+      "excerpt": "Markus Bauer kritisiert den Parteikurs und mangelnde Hilfe für Kommunen.",
+      "url": "https://www.bild.de/politik/inland/markus-bauer-verlaesst-spd-streit-um-kurs-und-afd-brandmauer-6b3549f8a11b8fcd3184f80b",
+      "publishedAt": "2026-12-31T06:22:07.591Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Trumps Rechtfertigung - Kuba-Angriff: Was sagen diese Beweise wirklich aus?",
+      "excerpt": "Trumps Angriff auf Kuba: Was die Drohnen-Fotos der USA wirklich beweisen",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/trumps-rechtfertigung-kuba-angriff-was-sagen-diese-beweise-wirklich-aus-6b34d4345a25007e0a371104",
+      "publishedAt": "2026-12-31T06:22:07.591Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Das passiert ab 0 Uhr an der Tanke - Die bittere Spritpreis-Prognose für die Silvesternacht",
+      "excerpt": "BILD erklärt, wie teuer der Sprit zum Jahreswechsel wirklich wird und wann sie am tanken.",
+      "url": "https://www.bild.de/politik/inland/tankrabatt-endet-sprit-koennte-bis-zu-30-cent-teurer-werden-6b34fdd65a25007e0a371723",
+      "publishedAt": "2026-12-31T06:22:07.591Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Diktatur statt Tropenparadies - „Ich bekam 25 Jahre Knast für ein Handyvideo!“",
+      "excerpt": "Nach langer Haft in Kuba kehrte Luis Frómeta Compte nach Dresden zurück.",
+      "url": "https://www.bild.de/politik/inland/luis-frometa-compte-nach-haft-in-kuba-zurueck-in-dresden-6b33aeb0a11b8fcd3184d9c7",
+      "publishedAt": "2026-12-31T06:22:07.591Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "„Größte Herausforderung“ aller Zeiten - Microsofts KI-Chef prophezeit, was KI 2027 ändern wird",
+      "excerpt": "Microsofts KI-Chef warnt, dass KI bald klüger sein könnte als jeder Mensch.",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/mustafa-suleyman-ki-koennte-menschen-schon-2027-uebertreffen-6b34ea8b05caf6f0d9125bb2",
+      "publishedAt": "2026-12-31T06:22:07.591Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Es geht um 126.000 Euro - SPD-Frau bekommt volles Gehalt für halbe Arbeit",
+      "excerpt": "Im Sozialministerium gab es zwei Jahre bezahlte Freistellung; die CDU verlangt Aufklärung.",
+      "url": "https://www.bild.de/politik/inland/niedersachsen-halbe-arbeitszeit-volles-gehalt-6b352eb2c30273e51803ebdf",
+      "publishedAt": "2026-12-31T06:22:07.591Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "BILD-Rechner - Hier lohnt sich das Tanken im Ausland",
+      "excerpt": "Ab Januar steigen die Preise für Benzin und Diesel; ein Rechner vergleicht Fahrtkosten.",
+      "url": "https://www.bild.de/politik/inland/spritpreise-steigen-so-finden-sie-guenstige-tankstellen-im-ausland-6b3534805a25007e0a371c91",
+      "publishedAt": "2026-12-31T06:22:07.591Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Mehr Geld im Alter - Zum Start des Renten-Depots! Das raten die Experten",
+      "excerpt": "Ab 2027 fördert der Staat private Altersvorsorge; Experten warnen vor hohen Kosten.",
+      "url": "https://www.bild.de/politik/inland/altersvorsorgedepot-was-rentenexperten-jetzt-wirklich-raten-6b2a7f9485328b2dcf4ead7b",
+      "publishedAt": "2026-12-31T06:22:07.591Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Geld vom Staat - Das müssen Sie über das neue Renten-Depot wissen",
+      "excerpt": "Ab 2027 bezuschusst der Staat die private Altersvorsorge schon bei kleinen Einzahlungen.",
+      "url": "https://www.bild.de/politik/inland/altersvorsorgedepot-schon-10-euro-im-monat-bringen-foerderung-6b2a5919304ac5b55875fe7d",
+      "publishedAt": "2026-12-31T06:22:07.591Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Exklusiv! Taskforces gegen Reise-Frust - Was wird 2027 besser, Frau Bahn-Chefin?",
+      "excerpt": "Wichtigste Eigenschaft für Bahn-Fahrer: Geduld! Und das wird auch 2027 so bleiben.",
+      "url": "https://www.bild.de/politik/inland/bahn-chefin-palla-drei-service-plaene-fuer-2027-6b33affea11b8fcd3184d9f7",
+      "publishedAt": "2026-12-31T06:22:07.591Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Eine bessere Rente! - Was die neuen Vorsorgedepots bieten",
+      "excerpt": "Ab 2027 fördert der Staat das Altersvorsorgedepot mit bis zu 540 Euro jährlich.",
+      "url": "https://www.bild.de/politik/inland/altersvorsorgedepot-2027-bis-zu-540-euro-foerderung-anbieter-im-check-6b325c49a11b8fcd3184c0a6",
+      "publishedAt": "2026-12-31T06:22:07.591Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "DLF",
+      "title": "Neujahrsansprache - Merz wirbt für Zuversicht und Geduld: \"Koalition wird Reformkurs fortsetzen\"",
+      "excerpt": "Bundeskanzler Merz dringt darauf, dass die Regierung im neuen ‌Jahr ihren Reformkurs fortsetzt. Andernfalls wäre der Sozialstaat für die nächste Generation nicht mehr bezahlbar, sagte Merz in seiner vorab veröffentlichte",
+      "url": "https://www.deutschlandfunk.de/merz-wirbt-fuer-zuversicht-und-geduld-koalition-wird-reformkurs-fortsetzen-100.html",
+      "publishedAt": "2026-12-31T06:17:19.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Kostenfalle - NRW-Gesundheitsminister Laumann (CDU) für Wohngeld auch in Pflegeheimen",
+      "excerpt": "Angesichts fortwährend steigender Kosten für Pflegebedürftige in Heimen bringt Nordrhein-Westfalens Gesundheits- und Sozialminister Laumann eine Entlastung über das Wohngeld ins Gespräch.",
+      "url": "https://www.deutschlandfunk.de/nrw-gesundheitsminister-laumann-cdu-fuer-wohngeld-auch-in-pflegeheimen-100.html",
+      "publishedAt": "2026-12-31T06:17:19.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Elektromobilität - Verkehrsminister Bilger: \"Gut jeder 4. Neuwagen war 2026 ein E-Auto\"",
+      "excerpt": "Bundesverkehrsminister Bilger sieht die Elektromobilität in Deutschland weiter auf Wachstumskurs.",
+      "url": "https://www.deutschlandfunk.de/verkehrsminister-bilger-gut-jeder-4-neuwagen-war-2026-ein-e-auto-102.html",
+      "publishedAt": "2026-12-31T06:17:19.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Kraftstoffe - Der Tankrabatt läuft aus, in einer Woche folgt der \"Spritpreisdeckel\"",
+      "excerpt": "Am heutigen Silvestertag endet der sogenannte Tankrabatt, also die befristete Senkung der Energiesteuer auf Kraftstoffe.",
+      "url": "https://www.deutschlandfunk.de/der-tankrabatt-laeuft-aus-in-einer-woche-folgt-der-spritpreisdeckel-100.html",
+      "publishedAt": "2026-12-31T06:17:19.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Regierungskoalition - SPD drängt erneut auf Reform der Erbschaftsteuer",
+      "excerpt": "Die SPD hat sich erneut für eine Reform der Erbschaftssteuer ausgesprochen.",
+      "url": "https://www.deutschlandfunk.de/spd-draengt-erneut-auf-reform-der-erbschaftsteuer-100.html",
+      "publishedAt": "2026-12-31T06:17:19.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Berufswelt - DGB-Chefin Fahimi: \"Jeder Betrieb sollte schnell Einsatz von KI am Arbeitsplatz regeln\"",
+      "excerpt": "Die Vorsitzende des Deutschen Gewerkschaftsbundes, Fahimi, fordert alle Unternehmen auf, klare Richtlinien zum Einsatz Künstlicher Intelligenz am Arbeitsplatz aufzustellen.",
+      "url": "https://www.deutschlandfunk.de/dgb-chefin-fahimi-jeder-betrieb-sollte-schnell-einsatz-von-ki-am-arbeitsplatz-regeln-100.html",
+      "publishedAt": "2026-12-31T06:17:19.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Nach US-Angriff - Kuba: \"Kein formeller Dialog mit Washington\"",
+      "excerpt": "Kubas kommunistische Führung hat bestritten, nach dem US-Militärschlag von Montag einen formellen Dialog mit Washington zu führen.",
+      "url": "https://www.deutschlandfunk.de/kuba-kein-formeller-dialog-mit-washington-100.html",
+      "publishedAt": "2026-12-31T06:17:19.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Israel - Präsident Herzog bezeichnet Angriffe auf Bürger der arabischen Minderheit als abstoßend",
+      "excerpt": "Israels Präsident Herzog hat Gewalt gegen die arabische Minderheit im Land als abstoßend verurteilt.",
+      "url": "https://www.deutschlandfunk.de/praesident-herzog-bezeichnet-angriffe-auf-buerger-der-arabischen-minderheit-als-abstossend-106.html",
+      "publishedAt": "2026-12-31T06:17:19.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Krise am Golf - Berichte: Trumps Sicherheitsberater berieten über weiteres Vorgehen gegen den Iran",
+      "excerpt": "In den USA haben führende Sicherheitsberater von Präsident Trump das ‌weitere Vorgehen ⁠im Konflikt ⁠mit dem Iran erörtert.",
+      "url": "https://www.deutschlandfunk.de/berichte-trumps-sicherheitsberater-berieten-ueber-weiteres-vorgehen-gegen-den-iran-100.html",
+      "publishedAt": "2026-12-31T06:17:19.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Ukraine-Krieg - Zweitägige Waffenruhe in Kraft getreten - erneut Gefangene ausgetauscht",
+      "excerpt": "Im Ukraine-Krieg ist eine zweitägige Waffenruhe zum Jahreswechsel in Kraft getreten. Sie begann am späten Abend um 22 Uhr und soll bis Freitag Abend gelten.",
+      "url": "https://www.deutschlandfunk.de/zweitaegige-waffenruhe-in-kraft-getreten-erneut-gefangene-ausgetauscht-100.html",
+      "publishedAt": "2026-12-31T06:17:19.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Erneuerbare Energien - Solarbranche zieht Rekordbilanz für 2026 bei Stromerzeugung",
+      "excerpt": "Die Solarbranche in Deutschland meldet für dieses Jahr Rekordwerte.",
+      "url": "https://www.deutschlandfunk.de/solarbranche-zieht-rekordbilanz-fuer-2026-bei-stromerzeugung-102.html",
+      "publishedAt": "2026-12-31T06:17:19.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Vor Silvester - Polizei beschlagnahmt vielerorts illegale Böller und Feuerwerkskörper",
+      "excerpt": "Vor Silvester hat die Polizei in Deutschland an zahlreichen Orten zum Teil illegales Feuerwerk beschlagnahmt.",
+      "url": "https://www.deutschlandfunk.de/polizei-beschlagnahmt-vielerorts-illegale-boeller-und-feuerwerkskoerper-110.html",
+      "publishedAt": "2026-12-31T06:17:19.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Kraftstoffe - Tankstellenverband erwartet Preissprung für Diesel und Benzin",
+      "excerpt": "Am heutigen Silvestertag endet der sogenannte Tankrabatt, also die befristete Senkung der Energiesteuer auf Benzin und Diesel.",
+      "url": "https://www.deutschlandfunk.de/tankstellenverband-erwartet-preissprung-fuer-diesel-und-benzin-104.html",
+      "publishedAt": "2026-12-31T06:17:19.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "KI-gestützte Cyberattacken - Welle von Hackerangriffen in Frankreich und Italien",
+      "excerpt": "In Frankreich haben Unbekannte die Webseiten der Nationalversammlung und der Parlamentswahlen gehackt.",
+      "url": "https://www.deutschlandfunk.de/welle-von-hackerangriffen-in-frankreich-und-italien-102.html",
+      "publishedAt": "2026-12-31T06:17:19.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Ukraine-Krieg - Auch baltische Sender boykottieren Wiener Neujahrskonzert wegen russischem Dirigenten",
+      "excerpt": "Nach der Ukraine haben nun auch Lettland, Estland und Litauen angekündigt, das Wiener Neujahrskonzert nicht über ihre Rundfunkanstalten zu übertragen.",
+      "url": "https://www.deutschlandfunk.de/auch-baltische-sender-boykottieren-wiener-neujahrskonzert-wegen-russischem-dirigenten-100.html",
+      "publishedAt": "2026-12-31T06:17:19.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Mosambik - Berichte über 34 enthauptete Christen lösen Entsetzen aus",
+      "excerpt": "Berichte über die Ermordung von Christen im Norden Mosambiks haben international Entsetzen ausgelöst.",
+      "url": "https://www.deutschlandfunk.de/berichte-ueber-34-enthauptete-christen-loesen-entsetzen-aus-100.html",
+      "publishedAt": "2026-12-31T06:17:19.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Nahost - Israelische Armee greift Bus im Libanon an",
+      "excerpt": "Die israelische Armee hat in der Nähe von Tripoli im Norden des Libanon einen Bus angegriffen.",
+      "url": "https://www.deutschlandfunk.de/israelische-armee-greift-bus-im-libanon-an-104.html",
+      "publishedAt": "2026-12-31T06:17:19.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Ukraine-Krieg - NATO-General: Russland will bis zu 4.000 weitere Soldaten nach Kaliningrad entsenden",
+      "excerpt": "Russland will in seiner Exklave Kaliningrad nach Informationen eines NATO-Generals tausende zusätzliche Soldaten stationieren.",
+      "url": "https://www.deutschlandfunk.de/nato-general-russland-will-bis-zu-4-000-weitere-soldaten-nach-kaliningrad-entsenden-104.html",
+      "publishedAt": "2026-12-31T06:17:19.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Silvesterfeier in New York: Wenn am Times Square die Kugel ins neue Jahr fällt",
+      "excerpt": "Seit 120 Jahren sinkt am Times Square in New York kurz vor Mitternacht eine leuchtende Kugel herab. Der Ball Drop ist legendär. Wer dabei sein will, braucht Geduld - und sollte vorher zur Toilette gehen. Von M. Ganslmeie",
+      "url": "https://www.tagesschau.de/ausland/amerika/neujahr-ball-drop-new-york-100.html",
+      "publishedAt": "2026-12-31T04:25:46.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Nach US-Angriff: Kubas mögliches Verhandlungskalkül mit dem Kapital",
+      "excerpt": "Wie geht es weiter nach dem US-Angriff auf Kuba? Die wirtschaftliche Not im Land wächst, Reformen geraten ins Stocken. Doch die Führung in Havanna könnte Investitionen und Privatisierungen als Verhandlungsmasse einsetzen",
+      "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-gespraeche-100.html",
+      "publishedAt": "2026-12-31T04:10:29.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Kalifornien kämpft mit Sturzfluten und Sturmböen",
+      "excerpt": "Ein Wintersturm mit heftigem Regen und Schneefall zieht über den US-Bundesstaat Kalifornien. Haushalte sind ohne Strom, einige Viertel wurden evakuiert. In Pasadena wurde die traditionsreiche Neujahrsparade verschoben.",
+      "url": "https://www.tagesschau.de/ausland/amerika/kalifornien-sturm-102.html",
+      "publishedAt": "2026-12-31T02:44:43.000Z",
+      "category": "AUSLANDSPOLITIK"
     },
     {
       "source": "TAGESSCHAU.DE",
@@ -156,7 +324,7 @@
     {
       "source": "SPIEGEL.DE",
       "title": "Friedrich Merz fordert in Neujahrsansprache »Geduld, Kompromissbereitschaft und Ausdauer«",
-      "excerpt": "Kanzler Merz bittet in seiner Neujahrsansprache um Verständnis für das schrittweise Angehen von Reformen. »Seien wir geduldig, wenn die Demokratie Zeit braucht«, heißt es laut vorab verbreitetem Redetext.",
+      "excerpt": "Kanzler Friedrich Merz bittet in seiner Neujahrsansprache um Verständnis für das schleppende Reformtempo. Laut vorab verbreitetem Redetext sagt er: »Seien wir geduldig, wenn die Demokratie Zeit braucht.«",
       "url": "https://www.spiegel.de/politik/deutschland/friedrich-merz-fordert-in-neujahrsansprache-geduld-kompromissbereitschaft-und-ausdauer-a-d30f5917-8bf3-4462-84f2-04f03fccf362#ref=rss",
       "publishedAt": "2026-12-30T23:07:00.000Z",
       "category": "POLITIK"
@@ -168,150 +336,6 @@
       "url": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
       "publishedAt": "2026-12-30T23:00:35.000Z",
       "category": "INNENPOLITIK"
-    },
-    {
-      "source": "DLF",
-      "title": "Ukraine-Krieg - Zweitägige Waffenruhe in Kraft getreten - erneut Gefangene ausgetauscht",
-      "excerpt": "Im Ukraine-Krieg ist eine zweitägige Waffenruhe zum Jahreswechsel in Kraft getreten. Sie begann am späten Abend um 22 Uhr und soll bis Freitag Abend gelten.",
-      "url": "https://www.deutschlandfunk.de/zweitaegige-waffenruhe-in-kraft-getreten-erneut-gefangene-ausgetauscht-100.html",
-      "publishedAt": "2026-12-30T22:43:41.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Neujahrsansprache - Bundeskanzler Merz: Schwarz-rote Koalition wird Reformkurs 2027 fortsetzen",
-      "excerpt": "Bundeskanzler Merz dringt darauf, dass die Regierung im neuen ‌Jahr ihren Reformkurs fortsetzt.",
-      "url": "https://www.deutschlandfunk.de/bundeskanzler-merz-schwarz-rote-koalition-wird-reformkurs-2027-fortsetzen-100.html",
-      "publishedAt": "2026-12-30T22:43:41.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Vor Silvester - Polizei beschlagnahmt vielerorts illegale Böller und Feuerwerkskörper",
-      "excerpt": "Vor Silvester hat die Polizei in Deutschland an zahlreichen Orten zum Teil illegales Feuerwerk beschlagnahmt.",
-      "url": "https://www.deutschlandfunk.de/polizei-beschlagnahmt-vielerorts-illegale-boeller-und-feuerwerkskoerper-110.html",
-      "publishedAt": "2026-12-30T22:43:41.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Kraftstoffe - Tankstellenverband erwartet Preissprung für Diesel und Benzin",
-      "excerpt": "Am heutigen Silvestertag endet der sogenannte Tankrabatt, also die befristete Senkung der Energiesteuer auf Benzin und Diesel.",
-      "url": "https://www.deutschlandfunk.de/tankstellenverband-erwartet-preissprung-fuer-diesel-und-benzin-104.html",
-      "publishedAt": "2026-12-30T22:43:41.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "KI-gestützte Cyberattacken - Welle von Hackerangriffen in Frankreich und Italien",
-      "excerpt": "In Frankreich haben Unbekannte die Webseiten der Nationalversammlung und der Parlamentswahlen gehackt.",
-      "url": "https://www.deutschlandfunk.de/welle-von-hackerangriffen-in-frankreich-und-italien-102.html",
-      "publishedAt": "2026-12-30T22:43:41.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Ukraine-Krieg - Auch baltische Sender boykottieren Wiener Neujahrskonzert wegen russischem Dirigenten",
-      "excerpt": "Nach der Ukraine haben nun auch Lettland, Estland und Litauen angekündigt, das Wiener Neujahrskonzert nicht über ihre Rundfunkanstalten zu übertragen.",
-      "url": "https://www.deutschlandfunk.de/auch-baltische-sender-boykottieren-wiener-neujahrskonzert-wegen-russischem-dirigenten-100.html",
-      "publishedAt": "2026-12-30T22:43:41.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Erneuerbare Energien - Solarbranche zieht Rekordbilanz für 2026 bei Stromerzeugung",
-      "excerpt": "Die Solarbranche in Deutschland meldet für dieses Jahr Rekordwerte.",
-      "url": "https://www.deutschlandfunk.de/solarbranche-zieht-rekordbilanz-fuer-2026-bei-stromerzeugung-102.html",
-      "publishedAt": "2026-12-30T22:43:41.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Nahost - Israelische Armee greift Bus im Libanon an",
-      "excerpt": "Die israelische Armee hat in der Nähe von Tripoli im Norden des Libanon einen Bus angegriffen.",
-      "url": "https://www.deutschlandfunk.de/israelische-armee-greift-bus-im-libanon-an-104.html",
-      "publishedAt": "2026-12-30T22:43:41.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Ukraine-Krieg - NATO-General: Russland will bis zu 4.000 weitere Soldaten nach Kaliningrad entsenden",
-      "excerpt": "Russland will in seiner Exklave Kaliningrad nach Informationen eines NATO-Generals tausende zusätzliche Soldaten stationieren.",
-      "url": "https://www.deutschlandfunk.de/nato-general-russland-will-bis-zu-4-000-weitere-soldaten-nach-kaliningrad-entsenden-104.html",
-      "publishedAt": "2026-12-30T22:43:41.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Telefonat - Trump spricht mit Putin über Ukraine-Krieg - Kreml: neue Beratungen in Abu Dhabi im Januar möglich",
-      "excerpt": "‌US-Präsident ⁠Trump hat mit Kremlchef Putin über den Krieg Russlands gegen die Ukraine gesprochen.",
-      "url": "https://www.deutschlandfunk.de/trump-spricht-mit-putin-ueber-ukraine-krieg-kreml-neue-beratungen-in-abu-dhabi-im-januar-moeglich-102.html",
-      "publishedAt": "2026-12-30T22:43:41.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Wettbewerb - VW-Manager sieht China bei Innovationen führend und will mehr Kooperationen",
-      "excerpt": "China hat nach Einschätzung von VW-Vorstandsmitglied Brandstätter eine Führungsrolle bei Innovationen eingenommen.",
-      "url": "https://www.deutschlandfunk.de/vw-manager-sieht-china-bei-innovationen-fuehrend-und-will-mehr-kooperationen-104.html",
-      "publishedAt": "2026-12-30T22:43:41.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "USA - Metas KI-Chef Wang entschuldigt sich für abfällige Äußerung über menschliche Intelligenz",
-      "excerpt": "Der KI-Chef des Facebook-Mutterkonzerns Meta, Wang, hat sich für eine abfällige Äußerung über die menschliche Intelligenz entschuldigt.",
-      "url": "https://www.deutschlandfunk.de/metas-ki-chef-wang-entschuldigt-sich-fuer-abfaellige-aeusserung-ueber-menschliche-intelligenz-106.html",
-      "publishedAt": "2026-12-30T22:43:41.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "USA - Schauplatz des rassistischen Tulsa-Massakers zum Nationaldenkmal erklärt",
-      "excerpt": "In den USA ist der Schauplatz des rassistischen Massakers in der Stadt Tulsa im Jahr 1921 zum nationalen Monument erklärt worden.",
-      "url": "https://www.deutschlandfunk.de/schauplatz-des-rassistischen-tulsa-massakers-zum-nationaldenkmal-erklaert-106.html",
-      "publishedAt": "2026-12-30T22:43:41.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Staatsanwaltschaft - Hauseinsturz in Leverkusen: Haftbefehl gegen beschuldigten Bewohner erlassen",
-      "excerpt": "Nach dem Hauseinsturz in Leverkusen hat die Staatsanwaltschaft einen Haftbefehl gegen den 56-jährigen Beschuldigten erlassen. Dieser laute unter anderem auf dringenden Verdacht des achtfachen Mordes sowie der Herbeiführu",
-      "url": "https://www.deutschlandfunk.de/hauseinsturz-in-leverkusen-haftbefehl-gegen-beschuldigten-bewohner-erlassen-102.html",
-      "publishedAt": "2026-12-30T22:43:41.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Sechs Provinzen - Ecuador verhängt im Kampf gegen Drogenkriminalität nächtliche Ausgangssperren",
-      "excerpt": "In Ecuador werden zur Bekämpfung der Drogenkriminalität in Teilen des Landes nächtliche Ausgangssperren verhängt.",
-      "url": "https://www.deutschlandfunk.de/ecuador-verhaengt-im-kampf-gegen-drogenkriminalitaet-naechtliche-ausgangssperren-102.html",
-      "publishedAt": "2026-12-30T22:43:41.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Demographische Entwicklung - 8,34 Milliarden Menschen auf der Erde zum Jahreswechsel",
-      "excerpt": "Zum Jahreswechsel werden rund 8,34 Milliarden Menschen auf der Erde leben.",
-      "url": "https://www.deutschlandfunk.de/8-34-milliarden-menschen-auf-der-erde-zum-jahreswechsel-108.html",
-      "publishedAt": "2026-12-30T22:43:41.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Berlin - Bundesregierung bekräftigt Zweifel an Völkerrechts-Konformität von US-Angriff auf Kuba",
-      "excerpt": "Die Bundesregierung hat ihre Zweifel an der Völkerrechts-Konformität des US-Angriffs auf Kuba bekräftigt. Ein Regierungssprecher sagte in Berlin, auf Grundlage des bisher Präsentierten komme die Bundesregierung nicht zum",
-      "url": "https://www.deutschlandfunk.de/bundesregierung-bekraeftigt-zweifel-an-voelkerrechts-konformitaet-von-us-angriff-auf-kuba-102.html",
-      "publishedAt": "2026-12-30T22:43:41.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Innere Sicherheit - Polizeigewerkschaft besorgt wegen Aufrufen zu \"Chaos\" in Silvesternacht",
-      "excerpt": "Die Gewerkschaft der Polizei warnt vor möglichen Ausschreitungen in der Silvesternacht.",
-      "url": "https://www.deutschlandfunk.de/polizeigewerkschaft-besorgt-wegen-aufrufen-zu-chaos-in-silvesternacht-102.html",
-      "publishedAt": "2026-12-30T22:43:41.000Z",
-      "category": "NACHRICHTEN"
     },
     {
       "source": "TAGESSCHAU.DE",
@@ -626,14 +650,6 @@
       "category": "INNENPOLITIK"
     },
     {
-      "source": "TAGESSCHAU.DE",
-      "title": "Nach US-Militärschlag in Kuba: Machtwechsel - aber \"keine Vorherrschaft\"?",
-      "excerpt": "Trump hat wiederholt klar gemacht, dass er den Sturz der kubanischen Führung will. Nun versichert US-Außenminister Rubio: \"Wir wollen keine Vorherrschaft.\" Offenbar gibt es Gespräche mit Kuba - doch wer könnte an die Spi",
-      "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-gespraeche-104.html",
-      "publishedAt": "2026-12-30T06:34:34.000Z",
-      "category": "AUSLANDSPOLITIK"
-    },
-    {
       "source": "SPIEGEL.DE",
       "title": "Rechtsextremismus: Wie AfD-Anhänger Journalistinnen am Wahlabend attackieren",
       "excerpt": "Die AfD und ihre Anhänger greifen die Pressefreiheit an. Auch wir beim SPIEGEL sind davon betroffen. Eine unserer Redakteurinnen wurde am Wahlabend in Sachsen-Anhalt von einem Streamer bedrängt. Sie weiß, welcher Strateg",
@@ -895,22 +911,6 @@
       "excerpt": "Bis zu einem Meter Neuschnee, dazu eine hohe Lawinengefahr - in Österreich sind deswegen einige Orte nicht mehr mit dem Auto zu erreichen. Am Dachstein wurden zwei Skifahrer verschüttet, konnten aber gerettet werden.",
       "url": "https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html",
       "publishedAt": "2026-12-26T07:21:56.000Z",
-      "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "EU: Sorgenvoller Blick auf viele Wahlen",
-      "excerpt": "In drei großen EU-Ländern wird 2027 gewählt - in Frankreich, Italien und Polen. In Brüssel stellt man sich darauf ein, dass EU-kritische Stimmen in den Wahlen gestärkt werden oder sich behaupten können. Von S. Fritz.",
-      "url": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html",
-      "publishedAt": "2026-12-25T19:21:23.000Z",
-      "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "Finnischer Grenzschutz: \"Es handelt sich um einen russischen Marschflugkörper\"",
-      "excerpt": "Nach Angaben des finnischen Grenzschutzes handelt es sich bei dem abgeschossenen Flugobjekt um einen russischen Marschflugkörper. Sein Land sei militärisch nicht bedroht gewesen, der Vorfall sei aber äußerst ernst, sagte",
-      "url": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html",
-      "publishedAt": "2026-12-25T18:09:04.000Z",
       "category": "AUSLANDSPOLITIK"
     },
     {
