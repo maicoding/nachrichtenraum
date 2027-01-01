@@ -1,12 +1,92 @@
 {
-  "updatedAt": "2027-01-01T02:10:10.869Z",
+  "updatedAt": "2027-01-01T09:46:45.635Z",
   "messages": [
+    {
+      "source": "BILD.DE",
+      "title": "Ukraine-Ex-Verteidigungsminister warnt - Wenn die Ukraine fällt, ist Deutschland dran",
+      "excerpt": "Resnikow warnt vor Gefahr für Deutschland, falls die Ukraine fällt.",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/resnikow-warnt-bei-niederlage-der-ukraine-droht-deutschland-gefahr-6b2ceed6a11b8fcd31847dab",
+      "publishedAt": "2027-01-01T09:46:45.047Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Nach großem Ansturm - Viele Tankstellen sind noch tagelang ohne Sprit",
+      "excerpt": "Nach dem Ende des Tankrabatts gibt es vielerorts bis Anfang Januar leere Zapfsäulen.",
+      "url": "https://www.bild.de/politik/inland/nach-grossem-ansturm-viele-tankstellen-sind-noch-tagelang-ohne-sprit-6b36129120b5bc5974c4ace9",
+      "publishedAt": "2027-01-01T09:46:45.047Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Belohnungssystem der Ukraine - Ein getöteter Russe bringt zwölf Punkte",
+      "excerpt": "Für bestätigte Einsätze erhalten Truppen Punkte, die sie gegen Ausrüstung eintauschen.",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/ukraine-armee-fuehrt-belohnungssystem-ein-ein-getoeteter-russe-bringt-zwoelf-punkte-6b2f98145a25007e0a36bcdc",
+      "publishedAt": "2027-01-01T09:46:45.047Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "„d-you“ startet am Samstag - Wie sicher ist die neue Ausweis-App der Regierung?",
+      "excerpt": "Manipulierte Apps können PINs abfangen und digitale Identitäten gefährden.",
+      "url": "https://www.bild.de/politik/inland/so-sicher-ist-die-neue-app-fuer-ausweise-d-you-von-der-bundesregierung-6b3652bd4c0bb151399da1bf",
+      "publishedAt": "2027-01-01T09:46:45.047Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Premier Magyar bricht Urlaub ab - Brutaler Mord an Mädchen (9) schockt Ungarn",
+      "excerpt": "In Ungarn soll ein Nachbar ein Kind getötet haben. War es ein rassistischer Mord?",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/brutaler-mord-an-roma-maedchen-9-schockt-ungarn-premier-magyar-bricht-urlaub-ab-6b3648ebd56e026981ee8b2e",
+      "publishedAt": "2027-01-01T09:46:45.047Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Drohung gegen Regime in Havanna - Trump schließt Bodentruppen auf Kuba nicht aus",
+      "excerpt": "Geheimdienste erwarten keinen baldigen Zusammenbruch des Regimes in Havanna.",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/donald-trump-schliesst-bodentruppen-auf-kuba-nicht-aus-6b374a011b31058e323d4395",
+      "publishedAt": "2027-01-01T09:46:45.047Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Überraschende Neujahrsansprache - Selenskyj verspottet Russland als „Huhn“",
+      "excerpt": "Die Ukraine-Armee habe Gelände zurückerobert und an der Front die Initiative übernommen.",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/ukraine-praesident-selenskyj-vergleicht-russland-mit-einem-huhn-6b373a87a11b8fcd31850ec9",
+      "publishedAt": "2027-01-01T09:46:45.047Z",
+      "category": "POLITIK"
+    },
     {
       "source": "BILD.DE",
       "title": "Tankrabatt weg, Steuern steigen - Nach Mitternacht kam der Tank-Schock",
       "excerpt": "Kraftstoff kostet wieder über zwei Euro; der Deckel dämpft nur Preisspitzen.",
       "url": "https://www.bild.de/politik/inland/tankrabatt-weg-steuern-steigen-nach-mitternacht-kam-der-tank-schock-6b3612781dbc9f294681e27d",
-      "publishedAt": "2027-01-01T02:10:10.704Z",
+      "publishedAt": "2027-01-01T09:46:45.047Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Autozölle steigen auf 35 Prozent! - Trump eskaliert im Handelsstreit mit Kanada",
+      "excerpt": "Abgaben auf Fahrzeuge und Teile belasten Autobauer und Zulieferer in Nordamerika.",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/usa-donald-trump-erhoeht-die-autozoelle-fuer-kanada-auf-35-prozent-6b3738ab5a25007e0a373543",
+      "publishedAt": "2027-01-01T09:46:45.047Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "BILD-Netto-Rechner - Wie viel teurer wird 2027 für meine Familie?",
+      "excerpt": "Höherer Mindestlohn und Rentenplus bringen Entlastung, doch Sprit und Abgaben kosten mehr.",
+      "url": "https://www.bild.de/politik/inland/aenderungen-2027-wo-mehr-geld-bleibt-und-was-teurer-wird-6b3631c6a11b8fcd3185023c",
+      "publishedAt": "2027-01-01T09:46:45.047Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Kriege, Skandale, Wahlniederlage - Trumps Jahr der bitteren Pleiten!",
+      "excerpt": "Kriege, Energiekrise und Wahlschlappen schwächten den US-Präsidenten.",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/kriege-skandale-wahlniederlage-trumps-jahr-der-bitteren-pleiten-6b35415cc30273e51803ed56",
+      "publishedAt": "2027-01-01T09:46:45.047Z",
       "category": "POLITIK"
     },
     {
@@ -14,7 +94,7 @@
       "title": "Großeinsatz der Polizei in Straßburg - Panik in Kirche nach „Allahu Akbar“-Rufen",
       "excerpt": "Die Polizei nahm zwei Männer fest; Ausrufe lösten am Straßburger Münster einen Einsatz aus.",
       "url": "https://www.bild.de/politik/ausland-und-internationales/grosseinsatz-der-polizei-in-strassburg-panik-in-kirche-nach-allahu-akbar-rufen-6b368a4fa11b8fcd318507de",
-      "publishedAt": "2027-01-01T02:10:10.704Z",
+      "publishedAt": "2027-01-01T09:46:45.047Z",
       "category": "POLITIK"
     },
     {
@@ -22,7 +102,7 @@
       "title": "Neujahrsansprache des Bundeskanzlers - Merz fordert Arbeit „mit Herz und Hand“",
       "excerpt": "Sehen Sie hier die Neujahrsansprache von Bundeskanzler Friedrich Merz.",
       "url": "https://www.bild.de/politik/inland/neujahrsansprache-des-bundeskanzlers-merz-fordert-arbeit-mit-herz-und-hand-6b350035c30273e51803e75a",
-      "publishedAt": "2027-01-01T02:10:10.704Z",
+      "publishedAt": "2027-01-01T09:46:45.047Z",
       "category": "POLITIK"
     },
     {
@@ -30,7 +110,7 @@
       "title": "Neue Ansprache, gleiche Botschaft im Video-Check - Wie Merz die Deutschen erneut vertröstet",
       "excerpt": "Seine Neujahrsrede enthält teils wortwörtliche Übereinstimmungen mit dem Vorjahr.",
       "url": "https://www.bild.de/politik/neue-ansprache-gleiche-botschaft-im-video-check-wie-merz-die-deutschen-erneut-vertroestet-6b364e735a25007e0a372a81",
-      "publishedAt": "2027-01-01T02:10:10.704Z",
+      "publishedAt": "2027-01-01T09:46:45.047Z",
       "category": "POLITIK"
     },
     {
@@ -38,7 +118,7 @@
       "title": "Iran-Krieg, Siegmund-Wahl, WM-Blamage - Das Jahr 2026 in Eilmeldungen",
       "excerpt": "Die Zahl der Kurznachrichten erreicht den höchsten Stand seit 17 Jahren.",
       "url": "https://www.bild.de/politik/inland/iran-krieg-siegmund-wahl-wm-blamage-das-jahr-2026-in-eilmeldungen-6b3672745a25007e0a372ca2",
-      "publishedAt": "2027-01-01T02:10:10.704Z",
+      "publishedAt": "2027-01-01T09:46:45.047Z",
       "category": "POLITIK"
     },
     {
@@ -46,7 +126,7 @@
       "title": "700 Ukrainer zurück aus Russen-Gefangenschaft - Ein Jahr des Leids endet in Freiheit",
       "excerpt": "700 ukrainische Kriegsgefangene sind aus russischer Haft zurückgekehrt.",
       "url": "https://www.bild.de/politik/ausland-und-internationales/700-ukrainer-zurueck-aus-russen-gefangenschaft-ein-jahr-des-leids-endet-in-freiheit-6b36539ea11b8fcd31850495",
-      "publishedAt": "2027-01-01T02:10:10.704Z",
+      "publishedAt": "2027-01-01T09:46:45.047Z",
       "category": "POLITIK"
     },
     {
@@ -54,7 +134,7 @@
       "title": "Teuer gebaut, streng bewacht - BND-Zentrale wird zur Knips-Verbotszone",
       "excerpt": "Ein beliebtes Foto-Motiv in der Hauptstadt Berlin ist für Schnappschüsse nun streng tabu.",
       "url": "https://www.bild.de/politik/inland/teuer-gebaut-streng-bewacht-bnd-zentrale-wird-zur-knips-verbotszone-6b366e2a5a25007e0a372c3d",
-      "publishedAt": "2027-01-01T02:10:10.704Z",
+      "publishedAt": "2027-01-01T09:46:45.047Z",
       "category": "POLITIK"
     },
     {
@@ -62,175 +142,127 @@
       "title": "BILD-Interview mit Cem Özdemir - Was an Ihnen ist schwäbisch, was anatolisch?",
       "excerpt": "Miriam Hollstein, Stellvertretende Ressortchefin Politik, fragt Cem Özdemir nach seinem Bildungsaufstieg und seinen Wurzeln: Wie vie...",
       "url": "https://www.bild.de/politik/bild-interview-mit-cem-oezdemir-was-an-ihnen-ist-schwaebisch-was-anatolisch-6b32a15aa11b8fcd3184c88e",
-      "publishedAt": "2027-01-01T02:10:10.704Z",
+      "publishedAt": "2027-01-01T09:46:45.047Z",
       "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Blick-Reporterin verbringt Silvester auf Kuba - Kubaner fürchten Hunger mehr als Bomben!",
-      "excerpt": "Kubaner wollen trotz Trumps Angriff Silvester feiern und hoffen auf Lebensmittel.",
-      "url": "https://www.bild.de/politik/silvester-in-kuba-die-menschen-versuchen-etwas-zu-essen-zu-bekommen-6b3658c1ef53c0d3c695f4a4",
-      "publishedAt": "2027-01-01T02:10:10.704Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Interne Fraktionsklausur - AfD plant Renten-Angriff auf Schwarz-Rot",
-      "excerpt": "Die AfD geht in der Rentenpolitik voll auf Konfrontationskurs mit der Regierung!",
-      "url": "https://www.bild.de/politik/inland/interne-fraktionsklausur-afd-plant-renten-angriff-auf-schwarz-rot-6b360ffb5a25007e0a3725c1",
-      "publishedAt": "2027-01-01T02:10:10.704Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Kongress nicht informiert - Wird der Kuba-Angriff für Trump zur Falle?",
-      "excerpt": "Der US-Präsident soll den Kongress vor dem Luftschlag nicht ausreichend informiert haben.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/kongress-nicht-informiert-wird-der-kuba-angriff-fuer-trump-zur-falle-6b33d84da11b8fcd3184de34",
-      "publishedAt": "2027-01-01T02:10:10.704Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Das könnte Ihr Bildungsurlaub sein - Lamas streicheln, Bier brauen, Clown sein",
-      "excerpt": "Sachsen führt 2027 drei bezahlte Weiterbildungstage für Beschäftigte ein.",
-      "url": "https://www.bild.de/politik/inland/lamas-streicheln-bier-brauen-das-alles-kann-bildungsurlaub-sein-6b326595d4ca574e749cc558",
-      "publishedAt": "2027-01-01T02:10:10.704Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Das passiert ab 0 Uhr an der Tanke - Die bittere Spritpreis-Prognose für die Silvesternacht",
-      "excerpt": "BILD erklärt, wie teuer der Sprit zum Jahreswechsel wirklich wird und wann sie am tanken.",
-      "url": "https://www.bild.de/politik/inland/tankrabatt-endet-sprit-koennte-bis-zu-30-cent-teurer-werden-6b34fdd65a25007e0a371723",
-      "publishedAt": "2027-01-01T02:10:10.704Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Wer hat sie dort angebracht? - Wirbel um Palästina-Flagge im Büro von Eralp",
-      "excerpt": "Die Frage ist: Wer hat die Flagge dort aufgehängt? Die Politikerin selbst schweigt bisher.",
-      "url": "https://www.bild.de/politik/inland/elif-eralp-will-berlin-regieren-wirbel-um-palaestina-flagge-in-ihrem-buero-6b35df555a25007e0a37233f",
-      "publishedAt": "2027-01-01T02:10:10.704Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Tausende Tote, Kokain-Schwemme - EU sagt Drogen-Kartellen für 2027 den Kampf an",
-      "excerpt": "Brüssel will Kartellbosse grenzübergreifend verfolgen und ihre Finanzströme austrocknen.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/eu-kommissar-brunner-jagd-auf-drogenbosse-ueber-grenzen-hinweg-6b36202a5a25007e0a372719",
-      "publishedAt": "2027-01-01T02:10:10.704Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Premier Magyar bricht Urlaub ab - Brutaler Mord an Mädchen (†9) schockt Ungarn",
-      "excerpt": "In Ungarn soll ein Nachbar ein Kind getötet haben. War es ein rassistischer Mord?",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/brutaler-mord-an-roma-maedchen-9-schockt-ungarn-premier-magyar-bricht-urlaub-ab-6b3648ebd56e026981ee8b2e",
-      "publishedAt": "2027-01-01T02:10:10.704Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Verkaufsverbot bis 2042 - Trump sperrt China-Autos aus!",
-      "excerpt": "Ein US-Gesetz verbietet chinesische Autos bis mindestens 2042.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/trump-sperrt-chinesische-autos-bis-mindestens-2042-aus-6b3653cea11b8fcd318504a1",
-      "publishedAt": "2027-01-01T02:10:10.704Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Sicherheitsbehörden warnen - Falsche Notrufe sollen Retter in Silvester-Falle locken",
-      "excerpt": "Sicherheitsbehörden warnen vor Angriffen in der Silvesternacht. Neueste Masche: fingierte Notrufe!",
-      "url": "https://www.bild.de/politik/inland/hinterhalt-falle-locken-chaoten-retter-mit-fake-notrufen-in-den-boeller-hagel-6b3628045a25007e0a3727ae",
-      "publishedAt": "2027-01-01T02:10:10.704Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "DLF",
-      "title": "Silvester - Große Feier am Brandenburger Tor - viele Länder begrüßten bereits 2027",
-      "excerpt": "Mit einem großen Feuerwerk am Brandenburger Tor hat Berlin ins neue Jahr gefeiert. Tausende Menschen begrüßten dort den Start des Jahres 2027.",
-      "url": "https://www.deutschlandfunk.de/grosse-feier-am-brandenburger-tor-viele-laender-begruessten-bereits-106.html",
-      "publishedAt": "2027-01-01T02:03:10.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Silvester-Demos - Gen Z-Proteste in mehreren Städten",
-      "excerpt": "Bundesweit hat es am Silvester-Abend in mehreren Städten Jugend-Proteste gegeben.",
-      "url": "https://www.deutschlandfunk.de/gen-z-proteste-in-mehreren-staedten-104.html",
-      "publishedAt": "2027-01-01T02:03:10.000Z",
-      "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
       "title": "Ende des Tankrabatts - Spritpreise dürften deutlich steigen",
       "excerpt": "Nach drei Monaten fällt der Tankrabatt in Deutschland heute wieder weg.",
       "url": "https://www.deutschlandfunk.de/spritpreise-duerften-deutlich-steigen-102.html",
-      "publishedAt": "2027-01-01T02:03:10.000Z",
+      "publishedAt": "2027-01-01T09:01:42.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "USA - Präsident Trump ernennt Lee Zeldin zum neuen US-Botschafter bei den Vereinten Nationen",
-      "excerpt": "US-Präsident Trump hat den Leiter der Umweltschutzbehörde, Zeldin, zum US-Botschafter bei den Vereinten Nationen ernannt.",
-      "url": "https://www.deutschlandfunk.de/praesident-trump-ernennt-lee-zeldin-zum-neuen-us-botschafter-bei-den-vereinten-nationen-104.html",
-      "publishedAt": "2027-01-01T02:03:10.000Z",
+      "title": "Energie - EU-Verbot von Flüssigerdgas-Importen aus Russland in Kraft getreten",
+      "excerpt": "Ab heute darf kein russisches Flüssigerdgas mehr in die EU importiert werden.",
+      "url": "https://www.deutschlandfunk.de/eu-verbot-von-fluessigerdgas-importen-aus-russland-in-kraft-getreten-102.html",
+      "publishedAt": "2027-01-01T09:01:42.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "Zollstreit - USA kündigen 35-Prozent-Zoll auf Autos aus Kanada an",
-      "excerpt": "Im Handelskonflikt mit Kanada will die US-Regierung wie angedroht höhere Zölle auf Autos und Autoteile verhängen.",
-      "url": "https://www.deutschlandfunk.de/usa-kuendigen-35-prozent-zoll-auf-autos-aus-kanada-an-100.html",
-      "publishedAt": "2027-01-01T02:03:10.000Z",
+      "title": "Neue Gesetze und Regeln in Europa - Gesetz für \"rauchfreie Generation\" in Großbritannien in Kraft getreten",
+      "excerpt": "In einigen europäischen Ländern sind zum Jahresbeginn neue Gesetze und Regeln in Kraft getreten. In Großbritannien etwa gilt seit heute ein Gesetz für eine rauchfreie Generation. Und: Als erstes EU-Land ist in Griechenla",
+      "url": "https://www.deutschlandfunk.de/gesetz-fuer-rauchfreie-generation-in-grossbritannien-in-kraft-getreten-100.html",
+      "publishedAt": "2027-01-01T09:01:42.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "EU-Ratspräsidentschaft - Litauen übernimmt Vorsitz",
-      "excerpt": "Litauen übernimmt heute turnusmäßig für sechs Monate die EU-Ratspräsidentschaft.",
-      "url": "https://www.deutschlandfunk.de/litauen-uebernimmt-vorsitz-100.html",
-      "publishedAt": "2027-01-01T02:03:10.000Z",
+      "title": "Jahreswechsel - Zwei Tote und mehrere Verletzte nach Feuerwerksunfällen - Polizei spricht von \"normalem\" Silvester",
+      "excerpt": "In der Silvesternacht sind in Deutschland mindestens zwei Menschen bei Unfällen mit Böllern ums Leben gekommen. Wie die Polizei mitteilte, erlitt in Niedersachsen ein 39-jähriger tödliche Kopfverletzungen.",
+      "url": "https://www.deutschlandfunk.de/zwei-tote-und-mehrere-verletzte-nach-feuerwerksunfaellen-polizei-spricht-von-normalem-silvester-102.html",
+      "publishedAt": "2027-01-01T09:01:42.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "Libanon - UNO-Mandat abgelaufen",
-      "excerpt": "Nach fast 50 Jahren ist das Mandat der UNO-Mission Unifil im Libanon abgelaufen.",
-      "url": "https://www.deutschlandfunk.de/uno-mandat-abgelaufen-100.html",
-      "publishedAt": "2027-01-01T02:03:10.000Z",
+      "title": "Silvester - Weltweit Feuerwerk und Lichtshows zum Jahreswechsel",
+      "excerpt": "Auch weltweit haben inzwischen die meisten Länder das neue Jahr eingeläutet. Auf dem Südsee-Atoll Kiribati wurde 2027 zuerst gefeiert, als erste Großstadt folgte Auckland in Neuseeland. Im australischen Sydney gab es am ",
+      "url": "https://www.deutschlandfunk.de/weltweit-feuerwerk-und-lichtshows-zum-jahreswechsel-102.html",
+      "publishedAt": "2027-01-01T09:01:42.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Gazastreifen - Mindestens zehn Tote nach israelischen Angriffen auf Palästinensergebiet",
+      "excerpt": "Bei israelischen Angriffen im Gazastreifen sind mindestens zehn Menschen getötet worden.",
+      "url": "https://www.deutschlandfunk.de/mindestens-zehn-tote-nach-israelischen-angriffen-auf-palaestinensergebiet-100.html",
+      "publishedAt": "2027-01-01T09:01:42.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Mögliche Sicherheitsmängel - BMW und Mercedes rufen in China rund 772.000 Autos zurück",
+      "excerpt": "In China rufen die deutschen Autohersteller BMW und Mercedes-Benz insgesamt mehr als 772.000 Fahrzeuge wegen möglicher Sicherheitsmängel zurück.",
+      "url": "https://www.deutschlandfunk.de/bmw-und-mercedes-rufen-in-china-rund-772-000-autos-zurueck-100.html",
+      "publishedAt": "2027-01-01T09:01:42.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Updates laufen aus - Cybersicherheit-Unternehmen Eset warnt vor Risiken durch Nutzung von Windows 10",
+      "excerpt": "Der Sicherheitssoftware-Anbieter Eset warnt vor Risiken durch veraltete Windows-Versionen.",
+      "url": "https://www.deutschlandfunk.de/cybersicherheit-unternehmen-eset-warnt-vor-risiken-durch-nutzung-von-windows-100.html",
+      "publishedAt": "2027-01-01T09:01:42.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Silvester-Demos - Gen Z-Proteste in mehreren Städten",
+      "excerpt": "Bundesweit hat es am Silvester-Abend in mehreren Städten Jugend-Proteste gegeben. In Leipzig beteiligten sich nach Angaben der Polizei knapp 1.000 Menschen an einer \"Gen Z\"-Demonstration. In Hamburg zogen mehr als tausen",
+      "url": "https://www.deutschlandfunk.de/gen-z-proteste-in-mehreren-staedten-104.html",
+      "publishedAt": "2027-01-01T09:01:42.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Österreich - Höhe Geldstrafen für Verkehrsdelikte ab Neujahr",
+      "excerpt": "In Österreich steigen im neuen Jahr die Geldstrafen bei Verkehrsdelikten.",
+      "url": "https://www.deutschlandfunk.de/hoehe-geldstrafen-fuer-verkehrsdelikte-ab-neujahr-100.html",
+      "publishedAt": "2027-01-01T09:01:42.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
       "title": "Jahrestag - Gedenken an Opfer der Brandkatastrophe im Schweizer Skiort Crans-Montana",
-      "excerpt": "Ein Jahr nach der Brandkatastrophe in Crans-Montana gedenken Angehörige, Freunde und Bewohner des Schweizer Ortes der Opfer.",
+      "excerpt": "Ein Jahr nach der Brandkatastrophe in Crans-Montana gedenken Angehörige, Freunde und Bewohner des Schweizer Ortes der Opfer. Zum Zeitpunkt des Ausbruchs des Feuers um 1 Uhr 26 versammelten sich rund 50 Angehörige und Bet",
       "url": "https://www.deutschlandfunk.de/gedenken-an-opfer-der-brandkatastrophe-im-schweizer-skiort-crans-montana-108.html",
-      "publishedAt": "2027-01-01T02:03:10.000Z",
+      "publishedAt": "2027-01-01T09:01:42.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "Vatikan - Papst ruft zum Jahresende zu Perspektivwechsel auf",
-      "excerpt": "Papst Leo XIV. hat zum Jahresende zu einem Perspektivwechsel aufgerufen.",
-      "url": "https://www.deutschlandfunk.de/papst-ruft-zum-jahresende-zu-perspektivwechsel-auf-104.html",
-      "publishedAt": "2027-01-01T02:03:10.000Z",
+      "title": "Ukraine-Krieg - Waffenruhe zum Jahreswechsel endet am Abend",
+      "excerpt": "Im Ukraine-Krieg endet am Abend die Waffenruhe zum Jahreswechsel. Beide Seiten warfen sich wiederholt Verstöße vor. Der ukrainische Generalstab erklärte, es seien unter anderem mehr als 5.000 Angriffe mit Drohnen und Art",
+      "url": "https://www.deutschlandfunk.de/waffenruhe-zum-jahreswechsel-endet-am-abend-100.html",
+      "publishedAt": "2027-01-01T09:01:42.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "Ukraine-Krieg - Kiew meldet viele Verstöße gegen Neujahrs-Waffenruhe - drei Menschen getötet",
-      "excerpt": "Die Ukraine hat Russland vorgeworfen, wiederholt gegen die Waffenruhe zu Neujahr verstoßen zu haben.",
-      "url": "https://www.deutschlandfunk.de/kiew-meldet-viele-verstoesse-gegen-neujahrs-waffenruhe-drei-menschen-getoetet-110.html",
-      "publishedAt": "2027-01-01T02:03:10.000Z",
+      "title": "Ende der Unifil-Mission - Der Südlibanon ohne UNO-Truppen: Wie geht es weiter?",
+      "excerpt": "Im Süden des Libanon waren fast fünf Jahrzehnte UNO-Soldaten stationiert, um für Stabilität zu sorgen. Zum Jahresende lief das Mandat der Unifil aus. Im Laufe dieses Jahres sollen die Blauhelmsoldaten das Land verlassen.",
+      "url": "https://www.deutschlandfunk.de/der-suedlibanon-ohne-uno-truppen-wie-geht-es-weiter-100.html",
+      "publishedAt": "2027-01-01T09:01:42.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "USA - Washington: Krypto-Vermögen mit Verbindung zu Iran beschlagnahmt",
-      "excerpt": "Die USA haben nach eigenen Angaben erneut Krypto-Vermögen im Millionenwert mit Verbindungen zum Iran beschlagnahmt.",
-      "url": "https://www.deutschlandfunk.de/washington-krypto-vermoegen-mit-verbindung-zu-iran-beschlagnahmt-106.html",
-      "publishedAt": "2027-01-01T02:03:10.000Z",
+      "title": "Handelsstreit - China will \"zu gegebener Zeit\" auf US-Autoverbot reagieren",
+      "excerpt": "Im Handelsstreit mit den USA hat China Gegenmaßnahmen angekündigt.",
+      "url": "https://www.deutschlandfunk.de/china-will-zu-gegebener-zeit-auf-us-autoverbot-reagieren-100.html",
+      "publishedAt": "2027-01-01T09:01:42.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Deutschland - Rente, Gesundheit, Pflege: Sozialverband mahnt Tempo bei Reformen an",
+      "excerpt": "Der Sozialverband Deutschland hat die Bundesregierung aufgefordert, die angekündigten Reformen im neuen Jahr zügig umzusetzen.",
+      "url": "https://www.deutschlandfunk.de/rente-gesundheit-pflege-sozialverband-mahnt-tempo-bei-reformen-an-100.html",
+      "publishedAt": "2027-01-01T09:01:42.000Z",
       "category": "NACHRICHTEN"
     },
     {
@@ -238,63 +270,111 @@
       "title": "Nach US-Angriff - Medien: Kubas Drohnen hätten USA laut CIA nicht erreicht",
       "excerpt": "Die Begründung der US-Regierung für den Angriff auf Kuba wird laut Medienberichten vom Auslandsgeheimdienst CIA in Frage gestellt.",
       "url": "https://www.deutschlandfunk.de/medien-kubas-drohnen-haetten-usa-laut-cia-nicht-erreicht-108.html",
-      "publishedAt": "2027-01-01T02:03:10.000Z",
+      "publishedAt": "2027-01-01T09:01:42.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "Hagelschauer und Glätte - Mindestens ein Todesopfer bei Unfällen auf A31",
-      "excerpt": "Hagelschauer und Glätte haben auf der Autobahn 31 in Niedersachsen zu mehreren schweren Unfällen geführt.",
-      "url": "https://www.deutschlandfunk.de/mindestens-ein-todesopfer-bei-unfaellen-auf-a-104.html",
-      "publishedAt": "2027-01-01T02:03:10.000Z",
+      "title": "Skispringen - Neujahrsspringen der Vierschanzentournee in Garmisch-Partenkirchen",
+      "excerpt": "In Garmisch-Partenkirchen findet heute das Neujahrsspringen der Vierschanzentournee der Männer statt.",
+      "url": "https://www.deutschlandfunk.de/neujahrsspringen-der-vierschanzentournee-in-garmisch-partenkirchen-100.html",
+      "publishedAt": "2027-01-01T09:01:42.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
-      "title": "Frankreich - Cyberangriff auf Behörden-Portal für Ausweise und Führerscheine",
-      "excerpt": "In Frankreich hat es einen Hackerangriff auf das für Ausweise, Pässe und Führerscheine zuständige Behördenportal gegeben.",
-      "url": "https://www.deutschlandfunk.de/cyberangriff-auf-behoerden-portal-fuer-ausweise-und-fuehrerscheine-104.html",
-      "publishedAt": "2027-01-01T02:03:10.000Z",
+      "title": "USA - Präsident Trump ernennt Lee Zeldin zum neuen US-Botschafter bei den Vereinten Nationen",
+      "excerpt": "US-Präsident Trump hat den Leiter der Umweltschutzbehörde, Zeldin, zum US-Botschafter bei den Vereinten Nationen ernannt.",
+      "url": "https://www.deutschlandfunk.de/praesident-trump-ernennt-lee-zeldin-zum-neuen-us-botschafter-bei-den-vereinten-nationen-104.html",
+      "publishedAt": "2027-01-01T09:01:42.000Z",
       "category": "NACHRICHTEN"
     },
     {
-      "source": "DLF",
-      "title": "Vierschanzentournee - Anna-Fay Scharfenberg springt in Garmisch aufs Podest",
-      "excerpt": "Beim zweiten Springen der Vierschanzentournee der Frauen hat Anna-Fay Scharfenberg den dritten Platz belegt.",
-      "url": "https://www.deutschlandfunk.de/anna-fay-scharfenberg-springt-in-garmisch-aufs-podest-110.html",
-      "publishedAt": "2027-01-01T02:03:10.000Z",
-      "category": "NACHRICHTEN"
+      "source": "TAZ.DE",
+      "title": "+++ Nachrichten im Ukrainekrieg +++: Selenskyj vergleicht Russland mit einem Huhn",
+      "excerpt": "Der ukrainische Präsident Selenskyj ruft die Bevölkerung zum Durchhalten auf. Im Februar sollen Gripen-Kampfjets an die Ukraine geliefert werden. mehr...",
+      "url": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6242339/",
+      "publishedAt": "2027-01-01T09:00:00.000Z",
+      "category": "POLITIK"
     },
     {
-      "source": "DLF",
-      "title": "Westafrika - Vertreibung arabischer Minderheit der Mahamid aus Niger: Ultimatum läuft heute ab",
-      "excerpt": "Im westafrikanischen Niger läuft heute ein Ultimatum der Militärregierung zur Ausweisung der arabischen Minderheit der Mahamid ab.",
-      "url": "https://www.deutschlandfunk.de/vertreibung-arabischer-minderheit-der-mahamid-aus-niger-ultimatum-laeuft-heute-ab-102.html",
-      "publishedAt": "2027-01-01T02:03:10.000Z",
-      "category": "NACHRICHTEN"
+      "source": "TAZ.DE",
+      "title": "Trumps Zollkrieg: USA kündigen 35-Prozent-Zoll auf Autos aus Kanada an",
+      "excerpt": "Bereits im Sommer hatte Präsident Trump eine Zollerhöhung für Autos aus Kanada angekündigt. Jetzt macht er Ernst. mehr...",
+      "url": "https://taz.de/Trumps-Zollkrieg/!6242340/",
+      "publishedAt": "2027-01-01T08:59:00.000Z",
+      "category": "POLITIK"
     },
     {
-      "source": "DLF",
-      "title": "Ostafrika - UNO warnt nach Drohnenangriff vor neuer Fluchtwelle im Sudan - mehrere Tote - darunter ein Al-Dschasira-Journalist",
-      "excerpt": "Nach einem tödlichen Drohnenangriff im Sudan warnt UNO-Menschenrechtskommissar Türk vor einer weiteren Eskalation.",
-      "url": "https://www.deutschlandfunk.de/uno-warnt-nach-drohnenangriff-vor-neuer-fluchtwelle-im-sudan-mehrere-tote-darunter-ein-al-dschasira--102.html",
-      "publishedAt": "2027-01-01T02:03:10.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Ozeanien - Hexereivorwürfe in Papua-Neuguinea: Nach Mord an fünf Frauen wächst Ruf nach Aufklärung",
-      "excerpt": "Nach dem gewaltsamen Tod von fünf Frauen wächst in Papua-Neuguinea der Ruf nach mehr medizinischer Aufklärung, um Gewalttaten infolge von Hexereivorwürfen zu verhindern.",
-      "url": "https://www.deutschlandfunk.de/hexereivorwuerfe-in-papua-neuguinea-nach-mord-an-fuenf-frauen-waechst-ruf-nach-aufklaerung-102.html",
-      "publishedAt": "2027-01-01T02:03:10.000Z",
-      "category": "NACHRICHTEN"
+      "source": "TAZ.DE",
+      "title": "Bilanz der Silvesternacht: 2027 startet meist friedlich",
+      "excerpt": "Weltweit feiern Menschen das neue Jahr. Es gibt 200 Festnahmen in Berlin, zwei Tote durch Feuerwerk in Deutschland. Aber insgesamt scheint der Schaden weniger groß. mehr...",
+      "url": "https://taz.de/Bilanz-der-Silvesternacht/!6242338/",
+      "publishedAt": "2027-01-01T08:53:00.000Z",
+      "category": "POLITIK"
     },
     {
       "source": "TAGESSCHAU.DE",
-      "title": "Vermutlich mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
-      "excerpt": "Schwere Schneefälle haben im indisch kontrollierten Teil Kaschmirs ganze Ortschaften von der Außenwelt abgeschnitten. Im Gurez-Tal verschüttete eine Lawine ein Dorf. Die Behörden gehen davon aus, dass mindestens 65 Mensc",
-      "url": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html",
-      "publishedAt": "2026-12-31T19:18:26.000Z",
+      "title": "Trotz Verbots - Toter und Verletzte bei Böllerei in den Niederlande",
+      "excerpt": "In den Niederlanden galt erstmals ein umfassendes Verbot für den Verkauf und die Verwendung von Feuerwerkskörpern. Doch viele Menschen deckten sich trotzdem ein. Ein Mann starb.",
+      "url": "https://www.tagesschau.de/ausland/europa/niederlande-silvester-boellerverbot-toter-100.html",
+      "publishedAt": "2027-01-01T08:49:42.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Zum Jahreswechsel: Oh, wie schön ist Walhalla",
+      "excerpt": "Zwischen den Jahren verschwimmen die Unterschiede von Stadt und Land fast wie die Grenzen zur Geisterwelt. Unser Kolumnist kann damit sehr gut leben. mehr...",
+      "url": "https://taz.de/Zum-Jahreswechsel/!6235924/",
+      "publishedAt": "2027-01-01T08:41:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Ende des Tankrabatts: Spritpreise explodieren wie Silvesterfeuerwerk",
+      "excerpt": "Tankrabatt und 12-Uhr-Regel sind mit dem Jahreswechsel Geschichte. Die Reaktion an den Tankstellen folgt prompt. Preise steigen um 12 bis 15 Cent je Liter. mehr...",
+      "url": "https://taz.de/Ende-des-Tankrabatts/!6242336/",
+      "publishedAt": "2027-01-01T08:32:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Verbot in Kraft: EU verbietet Importe von russischem Flüssiggas",
+      "excerpt": "Die EU hat zum Jahreswechsel die Einfuhr von russischem Flüssiggas verboten. Damit will die EU ihre Energieabhängigkeit weiter reduzieren und Moskau Einnahmen zur Finanzierung seines Angriffskriegs gegen die Ukraine entz",
+      "url": "https://www.tagesschau.de/ausland/fluessiggas-eu-russland-100.html",
+      "publishedAt": "2027-01-01T08:26:28.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "1 Jahr Zohran Mamdani: Der Star am Demokraten-Himmel",
+      "excerpt": "Vor einem Jahr wurde Zohran Mamdani Bürgermeister von New York. Heute ist er einer der beliebtesten Politiker der USA. Wie hat er das geschafft? mehr...",
+      "url": "https://taz.de/1-Jahr-Zohran-Mamdani/!6235979/",
+      "publishedAt": "2027-01-01T08:24:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Die Wahrheit: Neujahr",
+      "excerpt": "Besondere Anlässe verlangen am Gedichtetag der Wahrheit zur Freude der geneigten Leser nach einem Silvester- und einem Neujahrspoem. mehr...",
+      "url": "https://taz.de/Die-Wahrheit/!6241729/",
+      "publishedAt": "2027-01-01T08:07:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Zum Gedenken an Townes Van Zandt: Hart und süß wie ein Bonbon",
+      "excerpt": "Vor 30 Jahren starb der US-Singer-Songwriter Townes Van Zandt. Eine ätherische Stimme und feinsinnige Gitarrenbehandlung machten ihn aus, aber auch ein Leben mit der Sucht. mehr...",
+      "url": "https://taz.de/Zum-Gedenken-an-Townes-Van-Zandt/!6238634/",
+      "publishedAt": "2027-01-01T08:04:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Katastrophe von Crans-Montana - Angehörige und Überlebende gedenken der Opfer",
+      "excerpt": "41 Menschen starben, 115 weitere wurden verletzt - vor einem Jahr endete eine fröhliche Silvesterparty im Schweizer Skiort Crans-Montana in einer Katastrophe. Am Jahrestag wird der Opfer gedacht.",
+      "url": "https://www.tagesschau.de/ausland/europa/schweiz-katastrophe-crans-montana-ein-jahr-danach-102.html",
+      "publishedAt": "2027-01-01T08:01:21.000Z",
       "category": "AUSLANDSPOLITIK"
     },
     {
@@ -304,14 +384,6 @@
       "url": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
       "publishedAt": "2026-12-31T17:07:55.000Z",
       "category": "INNENPOLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "Willkommen in 2027 - erste Länder begrüßen das neue Jahr",
-      "excerpt": "Im Atoll Kiritimati begann 2027 bereits um 11 Uhr deutscher Zeit, wenig später folgten weitere Inseln. In Neuseeland, Australien und anderen Ländern wurde das neue Jahr mit gigantischen Feuerwerk-Shows begrüßt.",
-      "url": "https://www.tagesschau.de/ausland/ozeanien/silvester-weltweit-138.html",
-      "publishedAt": "2026-12-31T17:03:11.000Z",
-      "category": "AUSLANDSPOLITIK"
     },
     {
       "source": "TAGESSCHAU.DE",
@@ -343,14 +415,6 @@
       "excerpt": "Besondere Anlässe verlangen am Gedichtetag der Wahrheit zur Freude der geneigten Leser nach einem Silvester- und einem Neujahrspoem. mehr...",
       "url": "https://taz.de/Die-Wahrheit/!6241709/",
       "publishedAt": "2026-12-31T16:14:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Konflikt zwischen USA und Iran: Plant Trump neue Angriffe gegen Iran?",
-      "excerpt": "Laut Berichten könnten neue Militärschläge kommen – schon steigt der Ölpreis um über fünf Prozent. Und Trump sitzt eine Deadline im Nacken. mehr...",
-      "url": "https://taz.de/Konflikt-zwischen-USA-und-Iran/!6242331/",
-      "publishedAt": "2026-12-31T16:11:00.000Z",
       "category": "POLITIK"
     },
     {
@@ -402,14 +466,6 @@
       "category": "POLITIK"
     },
     {
-      "source": "TAZ.DE",
-      "title": "Kassen zahlen nicht mehr für Globuli: Endlich ist Schluss damit",
-      "excerpt": "Krankenkassen streichen ab Januar homöopathische Leistungen. Höchste Zeit, denn das beendet eine gefährliche Legitimation von Scheinmedizin. mehr...",
-      "url": "https://taz.de/Kassen-zahlen-nicht-mehr-fuer-Globuli/!6241816/",
-      "publishedAt": "2026-12-31T15:07:00.000Z",
-      "category": "POLITIK"
-    },
-    {
       "source": "TAGESSCHAU.DE",
       "title": "Was das Ende des \"Tankrabatts\" für die Autofahrer bedeutet",
       "excerpt": "Das Ende des \"Tankrabatts\" sorgt für Staus an den Zapfsäulen. Viele wollen mit einem vollen Tank ins neue Jahr starten, bevor die Preise steigen. Womit müssen Autofahrer rechnen? Was bringt der Spritpreisdeckel? Und wie ",
@@ -424,14 +480,6 @@
       "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-drohnen-100.html",
       "publishedAt": "2026-12-31T13:55:17.000Z",
       "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Raketenangriff im Jemen: „Das Schicksal einer ganzen Bevölkerung steht auf dem Spiel“",
-      "excerpt": "Die Huthi-Miliz belagert Taiz. Nun wurde die Stadt im Südwesten des Jemen mit Raketen beschossen. Unter den Verletzten sind mehrere Kinder. mehr...",
-      "url": "https://taz.de/Raketenangriff-im-Jemen/!6242313/",
-      "publishedAt": "2026-12-31T13:08:00.000Z",
-      "category": "POLITIK"
     },
     {
       "source": "TAGESSCHAU.DE",
@@ -459,14 +507,6 @@
     },
     {
       "source": "TAZ.DE",
-      "title": "Großspenden an die Parteien 2026: Immerhin beim Kassieren ist die Kanzlerpartei noch Spitze",
-      "excerpt": "Mehr als ein Drittel aller Großspenden ging in diesem Jahr an die CDU. Auf Platz 2 kommt das BSW. Gegenüber dem Vorjahr sank die Spendierlust jedoch deutlich. mehr...",
-      "url": "https://taz.de/Grossspenden-an-Parteien-in-diesem-Jahr-Welche-Partei-besonders-abkassierte/!6242268/",
-      "publishedAt": "2026-12-31T10:27:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
       "title": "Neujahrsansprache des Bundeskanzlers: Friedrich Merz will 2027 bei Sozialem entschlossen kürzen",
       "excerpt": "In seiner Ansprache zum neuen Jahr erklärt Merz, dass die Bundesregierung den eingeschlagenen Weg fortsetzen wird. Er ruft zur Zuversicht auf. mehr...",
       "url": "https://taz.de/Neujahrsansprache-des-Bundeskanzlers/!6242310/",
@@ -490,30 +530,6 @@
       "category": "AUSLANDSPOLITIK"
     },
     {
-      "source": "TAZ.DE",
-      "title": "Ende der Unifil-Mission im Libanon: Eine Mission zwischen den Fronten",
-      "excerpt": "Nach fast 50 Jahren endet zum 31. Dezember die Unifil-Mission im Libanon; die Friedenstruppen ziehen 2027 schrittweise ab. Konnten sie ihr Mandat erfüllen? mehr...",
-      "url": "https://taz.de/Unifil-Mission-im-Libanon-endet-Wie-geht-es-weiter-Die-wichtigsten-Fragen-und-Antworten/!6241719/",
-      "publishedAt": "2026-12-31T08:44:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Explosionen im Libanon: Wer steckt dahinter?",
-      "excerpt": "Anfang der Woche erschütterte eine Detonation Süd-Beirut. Die Hisbollah verwies auf einen Unfall in einer Schuhfabrik. Medien berichten von Drohnenproduktion. mehr...",
-      "url": "https://taz.de/Explosionen-im-Libanon/!6241733/",
-      "publishedAt": "2026-12-31T08:35:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Jugendorganisation Junge Linke: Zwischen Klassenkampf-Rhetorik und Pizza-Abend",
-      "excerpt": "Vor zwei Jahren spaltete sich der Vorstand der Grünen Jugend ab, um etwas Neues zu gründen. Heute träumen sie groß und arbeiten im Kleinen. mehr...",
-      "url": "https://taz.de/Abspaltung-der-Gruenen-Jugend-Was-macht-die-Jugendorganisation-Junge-Linke/!6239096/",
-      "publishedAt": "2026-12-31T08:29:00.000Z",
-      "category": "POLITIK"
-    },
-    {
       "source": "TAGESSCHAU.DE",
       "title": "Argentinien nach drei Jahren Milei: Ein Land der zwei Geschwindigkeiten",
       "excerpt": "Im Oktober stehen in Argentinien Präsidentschaftswahlen an. Der selbsternannte \"Anarcho-Kapitalist\" Milei hat angekündigt, wieder zu kandidieren. Nach drei Amtsjahren ist sein Land zunehmend gespalten. Von Kai Laufen.",
@@ -530,27 +546,11 @@
       "category": "POLITIK"
     },
     {
-      "source": "TAGESSCHAU.DE",
-      "title": "Silvesterfeier in New York: \"Es ist ein magischer Moment\"",
-      "excerpt": "Seit 120 Jahren sinkt am Times Square in New York kurz vor Mitternacht eine leuchtende Kugel herab. Der Ball Drop ist legendär. Wer dabei sein will, braucht Geduld - und sollte vorher zur Toilette gehen. Von M. Ganslmeie",
-      "url": "https://www.tagesschau.de/ausland/amerika/neujahr-ball-drop-new-york-100.html",
-      "publishedAt": "2026-12-31T04:25:46.000Z",
-      "category": "AUSLANDSPOLITIK"
-    },
-    {
       "source": "SPIEGEL.DE",
       "title": "Friedrich Merz fordert in Neujahrsansprache »Geduld, Kompromissbereitschaft und Ausdauer«",
       "excerpt": "Kanzler Friedrich Merz bittet in seiner Neujahrsansprache um Verständnis für das schleppende Reformtempo. Laut vorab verbreitetem Redetext sagt er: »Seien wir geduldig, wenn die Demokratie Zeit braucht.«",
       "url": "https://www.spiegel.de/politik/deutschland/friedrich-merz-fordert-in-neujahrsansprache-geduld-kompromissbereitschaft-und-ausdauer-a-d30f5917-8bf3-4462-84f2-04f03fccf362#ref=rss",
       "publishedAt": "2026-12-30T23:07:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Hauseinsturz in Leverkusen: Flammen, Sprengstoff und ein Verdacht",
-      "excerpt": "In der Maria-Terwiel-Straße zieht sich die Feuerwehr langsam zurück. Es bleiben 8 Tote, eine Lücke und die Frage: Sorgte ein Mann, dessen Ex-Partnerin im selben Haus lebte, für den Einsturz? mehr...",
-      "url": "https://taz.de/Hauseinsturz-in-Leverkusen/!6241956/",
-      "publishedAt": "2026-12-30T18:51:00.000Z",
       "category": "POLITIK"
     },
     {
