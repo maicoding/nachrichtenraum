@@ -1,28 +1,92 @@
 {
-  "updatedAt": "2027-01-02T03:30:22.423Z",
+  "updatedAt": "2027-01-02T10:51:36.929Z",
   "messages": [
     {
       "source": "BILD.DE",
-      "title": "Ober-Mullah soll Ziel sein - Trump greift Iran an",
+      "title": "USA und Israel greifen den Iran an - Video soll erste Raketen-Einschläge zeigen",
+      "excerpt": "Neue Angriffe auf den Iran! Die USA und Israel haben erneut Schläge gegen das Mullah-Regime gestartet. Ziel soll unter anderem Irans...",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/usa-und-israel-greifen-den-iran-an-video-soll-erste-raketen-einschlaege-zeigen-6b38afcec15c0a1596577691",
+      "publishedAt": "2027-01-02T10:51:36.688Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Nachrichtenagentur meldet - US-Botschaft in Saudi-Arabien bei Angriff getroffen",
+      "excerpt": "Gleich mehr bei BILD.",
+      "url": "https://www.bild.de/politik/medienberichte-us-botschaft-in-saudi-arabien-bei-angriff-getroffen-6b38acfb8d8e001f24c4c6b9",
+      "publishedAt": "2027-01-02T10:51:36.688Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Hunderte Ziele angegriffen! - Trump wirft „Mutter aller Bomben“ auf den Iran",
       "excerpt": "Gleich mehr bei BILD.",
       "url": "https://www.bild.de/politik/medienberichte-explosionen-im-iran-6b3826975a25007e0a3745ca",
-      "publishedAt": "2027-01-02T03:30:21.876Z",
+      "publishedAt": "2027-01-02T10:51:36.688Z",
       "category": "POLITIK"
     },
     {
       "source": "BILD.DE",
-      "title": "Modschtaba Chamenei - Diesen Mann wollen die USA und Israel töten",
+      "title": "Jan Philipp Burgard berichtet aus Tel Aviv - „Horror-Nacht!“ Sirenen und laute Detonationen",
+      "excerpt": "Das iranische Regime hat nach den Angriffen Raketen auf Israel gefeuert, u.a. auf Tel Aviv. Das Abwehrsystem Israels hat bislang off...",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/jan-philipp-burgard-berichtet-aus-tel-aviv-horror-nacht-sirenengeheul-und-laute-detonationen-6b389ecda11b8fcd3185229b",
+      "publishedAt": "2027-01-02T10:51:36.688Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Ex-Trump-Vertrauter leakte Details - Hat ein Insider den Großangriff auf den Iran verraten?",
+      "excerpt": "Der neue Krieg kommt für viele überraschend. Die Iraner waren aber vielleicht gewarnt.",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/krieg-im-nahen-osten-wer-hat-den-angriff-verraten-tucker-carlson-6b388b07a11b8fcd318521ca",
+      "publishedAt": "2027-01-02T10:51:36.688Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "US-Beamter über Ober-Mullah - „Wenn er sich in diesem Gebäude befand, ist er tot“",
       "excerpt": "Modschtaba Chamenei soll im Schutzraum gewesen sein; sein Schicksal ist unklar.",
       "url": "https://www.bild.de/politik/ausland-und-internationales/modschtaba-chamenei-diesen-mann-wollen-die-usa-und-israel-toeten-6b3840a25a25007e0a3746ba",
-      "publishedAt": "2027-01-02T03:30:21.876Z",
+      "publishedAt": "2027-01-02T10:51:36.688Z",
       "category": "POLITIK"
     },
     {
       "source": "BILD.DE",
-      "title": "Angriff vor Machtwechsel im Kongress - Warum Trump jetzt wieder auf Bomben setzt",
+      "title": "Trumps erste Worte nach dem neuen Angriff - „Ich hatte die absolute Pflicht zu handeln“",
       "excerpt": "Der Nahost-Krieg eskaliert: US- und Israels Kampfjets greifen zahlreiche Städte an.",
       "url": "https://www.bild.de/politik/ausland-und-internationales/vor-machtwechsel-im-kongress-warum-trump-im-iran-auf-bomben-setzt-6b385397d13160b543dc0bdc",
-      "publishedAt": "2027-01-02T03:30:21.876Z",
+      "publishedAt": "2027-01-02T10:51:36.688Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Luftabwehr über Tel Aviv! - Das filmte unser Reporter aus dem Fenster",
+      "excerpt": "Kurz nach den Explosionen im Iran heulte in Tel Aviv und Jerusalem der Luftalarm. Wenig später waren Detonationen in Tel Aviv zu hör...",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/luftabwehr-ueber-tel-aviv-das-filmte-unser-reporter-aus-dem-fenster-6b38926baab48ad0a3b91711",
+      "publishedAt": "2027-01-02T10:51:36.688Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "US-Angriffe auf Iran - Hier fliegt die „Mutter aller Bomben“",
+      "excerpt": "Die USA und Israel greifen den Iran an. Das US-Zentralkommando veröffentlicht Videos, die die Offensive zeigen sollen. Gewaltige Exp...",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/us-angriffe-auf-iran-hier-fliegt-die-mutter-aller-bomben-6b389bb4bf42e0fe46d7b816",
+      "publishedAt": "2027-01-02T10:51:36.688Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Eralp-Partei - Linke übernehmen Berlins Finanzressort",
+      "excerpt": "Rot-Grün-Rot plant für die Pleite-Hauptstadt mit einem Finanzsenator von den Linken.",
+      "url": "https://www.bild.de/politik/inland/pleite-kasse-geht-an-linke-eralp-partei-uebernimmt-berlin-finanzen-6b3817535a25007e0a374527",
+      "publishedAt": "2027-01-02T10:51:36.688Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "BILD.DE",
+      "title": "Tankrabatt ist jetzt Geschichte - Leergetankt! Hier ist der Sprit jetzt knapp",
+      "excerpt": "Nach dem Ansturm an Silvester fürchten die Tankstellen Engpässe. BILD hat nachgefragt.",
+      "url": "https://www.bild.de/politik/inland/tankrabatt-seit-heute-geschichte-leergetankt-hier-ist-der-sprit-jetzt-knapp-6b37cf4fa11b8fcd31851aa8",
+      "publishedAt": "2027-01-02T10:51:36.688Z",
       "category": "POLITIK"
     },
     {
@@ -30,7 +94,7 @@
       "title": "Belohnungssystem der Ukraine - Ein getöteter Russe bringt zwölf Punkte",
       "excerpt": "Für bestätigte Einsätze erhalten Truppen Punkte, die sie gegen Ausrüstung eintauschen.",
       "url": "https://www.bild.de/politik/ausland-und-internationales/ukraine-armee-fuehrt-belohnungssystem-ein-ein-getoeteter-russe-bringt-zwoelf-punkte-6b2f98145a25007e0a36bcdc",
-      "publishedAt": "2027-01-02T03:30:21.876Z",
+      "publishedAt": "2027-01-02T10:51:36.688Z",
       "category": "POLITIK"
     },
     {
@@ -38,7 +102,7 @@
       "title": "Hinweise verdichten sich auf neue Angriffe - Schlägt Trump heute Nacht gegen den Iran zu?",
       "excerpt": "Hat Donald Trump den Befehl für neue Luftangriffe auf den Iran schon gegeben?",
       "url": "https://www.bild.de/politik/ausland-und-internationales/schlaegt-trump-heute-nacht-gegen-den-iran-zu-hinweise-verdichten-sich-6b3820b55a25007e0a37458b",
-      "publishedAt": "2027-01-02T03:30:21.876Z",
+      "publishedAt": "2027-01-02T10:51:36.688Z",
       "category": "POLITIK"
     },
     {
@@ -46,15 +110,7 @@
       "title": "Von BILD gekürt - Gewinner & Verlierer",
       "excerpt": "Hier gibt es die aktuellen Gewinner und Verlierer des Tages.",
       "url": "https://www.bild.de/gewinner-verlierer-5c374fa54ae86300019b6bd4",
-      "publishedAt": "2027-01-02T03:30:21.876Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Pleite-Kasse geht an Linke - Eralp-Partei übernimmt Berlin Finanzen",
-      "excerpt": "Rot-Grün-Rot plant für die Pleite-Hauptstadt mit einem Finanzsenator von den Linken.",
-      "url": "https://www.bild.de/politik/inland/pleite-kasse-geht-an-linke-eralp-partei-uebernimmt-berlin-finanzen-6b3817535a25007e0a374527",
-      "publishedAt": "2027-01-02T03:30:21.876Z",
+      "publishedAt": "2027-01-02T10:51:36.688Z",
       "category": "POLITIK"
     },
     {
@@ -62,7 +118,7 @@
       "title": "Irres Statement vom Putin-Freund - Wagenknechts Ex-Mann tritt als „Exil-Kanzler“ zurück",
       "excerpt": "Ralph T. Niemeyer beendet seine selbst ernannte Regierung nach viereinhalb Jahren.",
       "url": "https://www.bild.de/politik/inland/wagenknechts-ex-mann-tritt-als-exil-kanzler-zurueck-6b37f5b0eb940c28c5921d67",
-      "publishedAt": "2027-01-02T03:30:21.876Z",
+      "publishedAt": "2027-01-02T10:51:36.688Z",
       "category": "POLITIK"
     },
     {
@@ -70,15 +126,7 @@
       "title": "Israel höchst alarmiert! - Greift Trump jetzt den Iran an?",
       "excerpt": "BILD-Globalreporter Jan-Philipp Burgard spricht über eine mögliche neue Eskalation im Iran.",
       "url": "https://www.bild.de/politik/global-reporter-jan-philipp-burgard-diese-4-anzeichen-sprechen-fuer-neue-us-schlaege-gegen-den-iran-6b37fe22a006df248423fa10",
-      "publishedAt": "2027-01-02T03:30:21.876Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Tankrabatt seit heute Geschichte - Leergetankt! Hier ist der Sprit jetzt knapp",
-      "excerpt": "Nach dem Ansturm an Silvester fürchten die Tankstellen Engpässe. BILD hat nachgefragt.",
-      "url": "https://www.bild.de/politik/inland/tankrabatt-seit-heute-geschichte-leergetankt-hier-ist-der-sprit-jetzt-knapp-6b37cf4fa11b8fcd31851aa8",
-      "publishedAt": "2027-01-02T03:30:21.876Z",
+      "publishedAt": "2027-01-02T10:51:36.688Z",
       "category": "POLITIK"
     },
     {
@@ -86,79 +134,119 @@
       "title": "Ärger im Internet - Ramadan-Kalender von Ferrero erstmals in Deutschland",
       "excerpt": "Ein Schoko-Countdown zum Fastenmonat entfacht online Debatten über Preis und Religion.",
       "url": "https://www.bild.de/politik/inland/ferrero-bringt-ramadan-kalender-streit-um-preis-und-religion-6b37f33aa11b8fcd31851c90",
-      "publishedAt": "2027-01-02T03:30:21.876Z",
+      "publishedAt": "2027-01-02T10:51:36.688Z",
       "category": "POLITIK"
     },
     {
       "source": "BILD.DE",
-      "title": "Kanzler wusste offenbar mehr - Machte Scholz bei Biden allen etwas vor?",
-      "excerpt": "Laut Bericht kannte der frühere Regierungschef den Zustand des US-Präsidenten.",
-      "url": "https://www.bild.de/politik/inland/kanzler-scholz-wusste-wohl-wie-schlecht-es-biden-geht-6b37dfdf0bfcd3bebf5f4a10",
-      "publishedAt": "2027-01-02T03:30:21.876Z",
+      "title": "Erst Silvester-Party, dann Bomben - Der Angriffsbefehl kam kurz nach dem Tanz",
+      "excerpt": "Trump feierte in Florida Silvester, wenige Stunden später griffen die USA und Israel Iran an.",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/iran-krieg-trumps-angriffsbefehl-kam-kurz-nach-dem-silvester-tanz-6b38bb7da11b8fcd3185245e",
+      "publishedAt": "2027-01-02T10:51:36.687Z",
       "category": "POLITIK"
     },
     {
-      "source": "BILD.DE",
-      "title": "Adenauer liebte junge Nachbarstochter - „Du gefielst mir als unreifes, junges Ding“",
-      "excerpt": "Rund 200 Dokumente zeigen die Liaison des ersten Nachkriegskanzlers mit einer jungen Frau.",
-      "url": "https://www.bild.de/politik/inland/adenauer-liebte-fast-50-jahre-juengere-nachbarstochter-du-gefielst-mir-als-unreifes-junges-ding-6b37a38b0547fc4e3fd4c08b",
-      "publishedAt": "2027-01-02T03:30:21.876Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Silvester-Hochzeit überrascht alle Gäste - Farage heiratet Ferrari",
-      "excerpt": "Der britische EU-Gegner gab seiner französischen Partnerin an Silvester das Ja-Wort.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/ueberraschungshochzeit-an-silvester-farage-heiratet-eine-ferrari-6b37baae5a25007e0a373f9b",
-      "publishedAt": "2027-01-02T03:30:21.876Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "BILD exklusiv - Der ganze Irrsinn mit den Palästinenserhilfen",
-      "excerpt": "EU‑Kommission nennt neue Zahlen über Finanzflüsse aus Europa in palästinensische Gebiete.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/eu-hilfen-fuer-palaestinenser-fast-30-milliarden-euro-seit-1994-6b1a638806dc7895683bb2bf",
-      "publishedAt": "2027-01-02T03:30:21.876Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Verfassungsschutz warnt - „Cyber-Angriffe in ungekanntem Ausmaß“",
-      "excerpt": "Geheimdienstler warnen: KI verschärft die Gefahr für Unternehmen und Demokratie.",
-      "url": "https://www.bild.de/politik/inland/verfassungsschutz-fuerchtet-ki-cyberattacken-in-voellig-neuer-dimension-6b1c20178324fcf23b740adc",
-      "publishedAt": "2027-01-02T03:30:21.876Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Der große BILD-Geldkalender - Wer 2027 wann wie viel mehr Lohn und Rente kriegt!",
-      "excerpt": "Der Mindestlohn steigt auf 14,60 Euro pro Stunde, die Minijob-Grenze auf 633 Euro.",
-      "url": "https://www.bild.de/politik/inland/lohn-und-rente-2027-wer-wann-wie-viel-mehr-geld-bekommt-6b255f3c4a81c74d09009faa",
-      "publishedAt": "2027-01-02T03:30:21.876Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "BILD.DE",
-      "title": "Tödlicher Angriff! Danach kam „Plan 110“ - Chameneis Top-Berater soll ihn verraten haben",
-      "excerpt": "Der Tod von Ali Chamenei schockte das iranische Regime. Jetzt jagt es mutmaßliche Verräter.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/er-kannte-geheimen-notfallplan-chameneis-top-berater-soll-ihn-verraten-haben-6b3788c25a25007e0a373af9",
-      "publishedAt": "2027-01-02T03:30:21.876Z",
-      "category": "POLITIK"
+      "source": "TAGESSCHAU.DE",
+      "title": "Iran reagiert mit Gegenschlägen auf Angriffe der USA und Israels",
+      "excerpt": "Der Nahost-Krieg eskaliert erneut: In der Nacht haben die USA und Israel Iran angegriffen, das dortige Regime reagierte mit Gegenschlägen. US-Präsident Trump sagte, er sei nicht mehr an Verhandlungen interessiert.",
+      "url": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-130.html",
+      "publishedAt": "2027-01-02T10:48:12.000Z",
+      "category": "AUSLANDSPOLITIK"
     },
     {
       "source": "DLF",
-      "title": "Nahost - Angriffe der USA und Israels auf den Iran - Gegenangriffe auf Israel und arabische Staaten",
-      "excerpt": "Die USA und Israel greifen seit den späten Abendstunden erneut Ziele im Iran an. US-Präsident Trump und der israelische Ministerpräsident Eisenkot begründeten die erneute Angriffswelle vor allem mit der anhaltenden atoma",
-      "url": "https://www.deutschlandfunk.de/angriffe-der-usa-und-israels-auf-den-iran-gegenangriffe-auf-israel-und-arabische-staaten-100.html",
-      "publishedAt": "2027-01-02T03:18:29.000Z",
+      "title": "Nahost - US-israelische Großoffensive gegen den Iran - Staatsmedien melden mindestens 25 Tote",
+      "excerpt": "Die USA und Israel haben eine erneute Großoffensive auf den Iran gestartet. Begründet werden die Angriffe mit einer anhaltenden atomaren Bedrohung durch den Iran. Nach Angaben iranischer Staatsmedien wurden mindestens 25",
+      "url": "https://www.deutschlandfunk.de/us-israelische-grossoffensive-gegen-den-iran-staatsmedien-melden-mindestens-25-tote-100.html",
+      "publishedAt": "2027-01-02T10:46:07.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Großoffensive gegen Iran - Internationale Besorgnis nach Eskalation im Nahen Osten - EU fordert Rückkehr zur Diplomatie",
+      "excerpt": "Die Eskalation im Nahen Osten hat international Besorgnis ausgelöst.",
+      "url": "https://www.deutschlandfunk.de/internationale-besorgnis-nach-eskalation-im-nahen-osten-eu-fordert-rueckkehr-zur-diplomatie-100.html",
+      "publishedAt": "2027-01-02T10:46:07.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Newsblog zur Lage im Nahen Osten - Bundesregierung ruft zu Zurückhaltung auf",
+      "excerpt": "+++ Die Bundesregierung beruft nach den erneuten Angriffen der USA und Israels auf den Iran das Sicherheitskabinett ein. +++ Die EU hat zu einer Rückkehr zu diplomatischen Gesprächen aufgerufen. +++ Der iranische Präside",
+      "url": "https://www.deutschlandfunk.de/bundesregierung-ruft-zu-zurueckhaltung-auf-100.html",
+      "publishedAt": "2027-01-02T10:46:07.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Parteien - CSU-Landesgruppe fordert Kopftuchverbot an deutschen Schulen",
+      "excerpt": "Die CSU-Landesgruppe im Bundestag fordert ein Kopftuchverbot in deutschen Schulen für Mädchen unter 14 Jahren. Das geht aus einem Beschlusspapier für die CSU-Klausur im bayerischen Kloster Seeon hervor, das dem Deutschla",
+      "url": "https://www.deutschlandfunk.de/csu-landesgruppe-fordert-kopftuchverbot-an-deutschen-schulen-100.html",
+      "publishedAt": "2027-01-02T10:46:07.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Bundespolitik - Dröge (Grüne) wirft Merz \"Gestümper\" im Kanzleramt vor",
+      "excerpt": "Die Fraktionsvorsitzende der Grünen, Dröge, hat Bundeskanzler Merz vorgeworfen, er agiere als Regierungschef dilettantisch.",
+      "url": "https://www.deutschlandfunk.de/droege-gruene-wirft-merz-gestuemper-im-kanzleramt-vor-102.html",
+      "publishedAt": "2027-01-02T10:46:07.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Anfrage - Mehr als 10.000 Bundesbedienstete haben Nebentätigkeit",
+      "excerpt": "Mehr als 10.000 Bundesbedienstete bei Ministerien und Polizeibehörden gehen neben ihrer eigentlichen Arbeit noch einer Nebentätigkeit nach.",
+      "url": "https://www.deutschlandfunk.de/mehr-als-10-000-bundesbedienstete-haben-nebentaetigkeit-102.html",
+      "publishedAt": "2027-01-02T10:46:07.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Gleichstellung - Frauenanteil in Dax-Vorständen steigt auf Höchststand - bleibt jedoch unter 30 Prozent",
+      "excerpt": "Der Frauenanteil in den Vorständen der Dax-Konzerne ist auf einen Höchststand gestiegen.",
+      "url": "https://www.deutschlandfunk.de/frauenanteil-in-dax-vorstaenden-steigt-auf-hoechststand-bleibt-jedoch-unter-30-prozent-100.html",
+      "publishedAt": "2027-01-02T10:46:07.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Wintersturm - Überschwemmungen und Schlammlawinen im US-Bundesstaat Kalifornien",
+      "excerpt": "Ein seit mehreren Tagen andauernder Wintersturm hat im US-Bundesstaat Kalifornien zu Überschwemmungen und Schlammlawinen geführt.",
+      "url": "https://www.deutschlandfunk.de/ueberschwemmungen-und-schlammlawinen-im-us-bundesstaat-kalifornien-100.html",
+      "publishedAt": "2027-01-02T10:46:07.000Z",
       "category": "NACHRICHTEN"
     },
     {
       "source": "DLF",
       "title": "Russlands Krieg - Neujahrs-Waffenruhe in der Ukraine endet - Luftalarm ausgerufen",
-      "excerpt": "Die zweitägige Waffenruhe zwischen Russland und der Ukraine ist offiziell beendet.",
-      "url": "https://www.deutschlandfunk.de/neujahrs-waffenruhe-in-der-ukraine-endet-luftalarm-ausgerufen-104.html",
-      "publishedAt": "2027-01-02T03:18:29.000Z",
+      "excerpt": "Nach dem Ende der Neujahrs-Waffenruhe zwischen dem ukrainischen und russischen Militär ist in der Ukraine umgehend Luftalarm ausgelöst worden.",
+      "url": "https://www.deutschlandfunk.de/neujahrs-waffenruhe-in-der-ukraine-endet-luftalarm-ausgerufen-116.html",
+      "publishedAt": "2027-01-02T10:46:07.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Wirtschaft - VDA erwartet 2027 deutlich mehr neue Elektroautos",
+      "excerpt": "Der Verband der Automobilindustrie rechnet damit, dass in diesem Jahr die Zahl der Zulassungen von Elektroautos deutlich steigen wird.",
+      "url": "https://www.deutschlandfunk.de/vda-erwartet-2027-deutlich-mehr-neue-elektroautos-100.html",
+      "publishedAt": "2027-01-02T10:46:07.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Digitales - Verfassungsschutz warnt vor Cyberangriffen \"in ungekanntem Ausmaß\"",
+      "excerpt": "Das Bundesamt für Verfassungsschutz warnt einem Bericht zufolge vor größeren Cyberangriffen, die durch den Einsatz Künstlicher Intelligenz möglich werden.",
+      "url": "https://www.deutschlandfunk.de/verfassungsschutz-warnt-vor-cyberangriffen-in-ungekanntem-ausmass-100.html",
+      "publishedAt": "2027-01-02T10:46:07.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Mit Ausweisfunktion - Digitale Brieftasche \"d-you\" startet - Funktionen noch eingeschränkt",
+      "excerpt": "Ab heute ist die digitale Brieftasche - eine Smartphone-App namens \"d-you\" - verfügbar. Verbraucher können darin ihren Personalausweis und ihren Führerschein hinterlegen. Noch sind die Funktionen eingeschränkt, im Laufe ",
+      "url": "https://www.deutschlandfunk.de/digitale-brieftasche-d-you-startet-funktionen-noch-eingeschraenkt-100.html",
+      "publishedAt": "2027-01-02T10:46:07.000Z",
       "category": "NACHRICHTEN"
     },
     {
@@ -166,7 +254,7 @@
       "title": "Nach US-Angriff - Kuba: Drohnen ausschließlich für Verteidigungszwecke - China soll Kuba beim Drohnenbau geholfen haben",
       "excerpt": "Nach dem US-Angriff auf eine Militäreinrichtung in Kuba hat die Regierung in Havanna den defensiven Charakter ihres Drohnenprogramms bekräftigt.",
       "url": "https://www.deutschlandfunk.de/kuba-drohnen-ausschliesslich-fuer-verteidigungszwecke-china-soll-kuba-beim-drohnenbau-geholfen-haben-102.html",
-      "publishedAt": "2027-01-02T03:18:29.000Z",
+      "publishedAt": "2027-01-02T10:46:07.000Z",
       "category": "NACHRICHTEN"
     },
     {
@@ -174,7 +262,7 @@
       "title": "Unwetter - Sturmtief sorgt für Probleme in Baden-Württemberg, Schweiz und Frankreich",
       "excerpt": "In Baden-Württemberg sorgen Auswirkungen eines Sturmtiefs für Probleme.",
       "url": "https://www.deutschlandfunk.de/sturmtief-sorgt-fuer-probleme-in-baden-wuerttemberg-schweiz-und-frankreich-102.html",
-      "publishedAt": "2027-01-02T03:18:29.000Z",
+      "publishedAt": "2027-01-02T10:46:07.000Z",
       "category": "NACHRICHTEN"
     },
     {
@@ -182,7 +270,15 @@
       "title": "Silvesternacht - Angriffe auf Einsatzkräfte: NRW-Innenminister Reul spricht von \"Silvester-Heckenschützen\"",
       "excerpt": "Nach der Silvesternacht gibt es erneut eine Diskussion über den Umgang mit Pyrotechnik. Nordrhein-Westfalens Innenminister Reul kritisierte Angriffe auf Einsatzkräfte. Der CDU-Politiker sprach wörtlich von Silvester-Heck",
       "url": "https://www.deutschlandfunk.de/angriffe-auf-einsatzkraefte-nrw-innenminister-reul-spricht-von-silvester-heckenschuetzen-108.html",
-      "publishedAt": "2027-01-02T03:18:29.000Z",
+      "publishedAt": "2027-01-02T10:46:07.000Z",
+      "category": "NACHRICHTEN"
+    },
+    {
+      "source": "DLF",
+      "title": "Auch einzelne Tage möglich - Niedersachsen: Aus Bildungsurlaub wird Bildungszeit",
+      "excerpt": "Beschäftigte in Niedersachsen sollen ab dem neuen Jahr leichter und flexibler sogenannte Bildungszeit bei voller Lohnfortzahlung nutzen können.",
+      "url": "https://www.deutschlandfunk.de/niedersachsen-aus-bildungsurlaub-wird-bildungszeit-100.html",
+      "publishedAt": "2027-01-02T10:46:07.000Z",
       "category": "NACHRICHTEN"
     },
     {
@@ -190,7 +286,7 @@
       "title": "Neujahrsansprachen - Ministerpräsidenten werben für Zusammenhalt und Zuversicht",
       "excerpt": "Mehrere Regierungschefs der Bundesländer haben in ihren Neujahrsansprachen zu Zusammenhalt und Zuversicht aufgerufen. Nordrhein-Westfalens Ministerpräsident Wüst hielt seine Rede in einem Kiosk in Gelsenkirchen. Der CDU-",
       "url": "https://www.deutschlandfunk.de/ministerpraesidenten-werben-fuer-zusammenhalt-und-zuversicht-104.html",
-      "publishedAt": "2027-01-02T03:18:29.000Z",
+      "publishedAt": "2027-01-02T10:46:07.000Z",
       "category": "NACHRICHTEN"
     },
     {
@@ -198,96 +294,144 @@
       "title": "Automarkt - Norweger kaufen immer mehr chinesische E-Autos - Marktanteil bei Neuwagen mehr als 20 Prozent",
       "excerpt": "In Norwegen ist im vergangenen Jahr rund jeder fünfte verkaufte Neuwagen von chinesischen Herstellern produziert worden.",
       "url": "https://www.deutschlandfunk.de/norweger-kaufen-immer-mehr-chinesische-e-autos-marktanteil-bei-neuwagen-mehr-als-20-prozent-104.html",
-      "publishedAt": "2027-01-02T03:18:29.000Z",
+      "publishedAt": "2027-01-02T10:46:07.000Z",
       "category": "NACHRICHTEN"
     },
     {
-      "source": "DLF",
-      "title": "US-Band - \"La Bamba\" machte sie berühmt: Los-Lobos-Mitgründer Louie Pérez gestorben",
-      "excerpt": "Der durch den Hit \"La Bamba\" bekannte Musiker Louie Pérez ist im Alter von 73 Jahren gestorben.",
-      "url": "https://www.deutschlandfunk.de/la-bamba-machte-sie-beruehmt-los-lobos-mitgruender-louie-p-rez-gestorben-112.html",
-      "publishedAt": "2027-01-02T03:18:29.000Z",
-      "category": "NACHRICHTEN"
+      "source": "TAZ.DE",
+      "title": "Nach der Neujahrs-Waffenruhe: Moskau nimmt Angriffe auf – Drohnen in Kyjiw",
+      "excerpt": "Der Alltag mit gegenseitigen Angriffen kehrt zurück. Aber beide Seiten ziehen auch Bilanz zur Feuerpause um den Jahreswechsel. mehr...",
+      "url": "https://taz.de/Nach-der-Neujahrs-Waffenruhe/!6242685/",
+      "publishedAt": "2027-01-02T10:24:00.000Z",
+      "category": "POLITIK"
     },
     {
-      "source": "DLF",
-      "title": "Afrika - UNO begrüßt Vereinbarung zur humanitären Feuerpause im Kongo",
-      "excerpt": "Die Vereinten Nationen haben die Vereinbarung für eine humanitäre Feuerpause in der Demokratischen Republik Kongo begrüßt.",
-      "url": "https://www.deutschlandfunk.de/uno-begruesst-vereinbarung-zur-humanitaeren-feuerpause-im-kongo-102.html",
-      "publishedAt": "2027-01-02T03:18:29.000Z",
-      "category": "NACHRICHTEN"
+      "source": "TAZ.DE",
+      "title": "Krieg zwischen USA, Israel und Iran: „Da sind wir wieder“, sagen die Leute im Schutzraum",
+      "excerpt": "Der Krieg mit Iran hat erneut begonnen, unsere Autorin muss in Tel Aviv in den Bunker flüchten. Dort trifft sie verängstigte Hunde und genervte Menschen. mehr...",
+      "url": "https://taz.de/Krieg-zwischen-USA-Israel-und-Iran/!6242682/",
+      "publishedAt": "2027-01-02T09:46:00.000Z",
+      "category": "POLITIK"
     },
     {
-      "source": "DLF",
-      "title": "Kuba - Präsident Diaz-Canel ruft nach US-Angriff zu Geschlossenheit auf",
-      "excerpt": "Nach dem US-Angriff auf Havanna hat der kubanische Präsident Díaz-Canel in seiner Neujahrsbotschaft die Bürger zu Geschlossenheit aufgerufen. Díaz-Canel sagte, die Einheit sei die Grundlage für die Unabhängigkeit und Sou",
-      "url": "https://www.deutschlandfunk.de/praesident-diaz-canel-ruft-nach-us-angriff-zu-geschlossenheit-auf-104.html",
-      "publishedAt": "2027-01-02T03:18:29.000Z",
-      "category": "NACHRICHTEN"
+      "source": "TAGESSCHAU.DE",
+      "title": "Preisdeckel statt \"Tankrabatt\" - Koalitionspolitiker dämpfen Erwartungen",
+      "excerpt": "Der \"Tankrabatt\" ist Geschichte, stattdessen kommt am 6. Januar der Spritpreisdeckel. Aber Koalitionspolitiker warnen schon, Autofahrer sollten sich aber nicht zu viele Hoffnungen machen.",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreisdeckel-tanken-wirkung-100.html",
+      "publishedAt": "2027-01-02T09:05:07.000Z",
+      "category": "WIRTSCHAFT & PREISE"
     },
     {
-      "source": "DLF",
-      "title": "Schweiz - Gedenkfeier für Opfer von Brand in Crans-Montana vor einem Jahr",
-      "excerpt": "In der Schweiz ist der Opfer der Brandkatastrophe in Crans-Montana vor einem Jahr gedacht worden. Bundespräsident Cassis sicherte in seiner Ansprache weitere Aufklärung zu. An die Hinterbliebenen und Überlebenden gewandt",
-      "url": "https://www.deutschlandfunk.de/gedenkfeier-fuer-opfer-von-brand-in-crans-montana-vor-einem-jahr-108.html",
-      "publishedAt": "2027-01-02T03:18:29.000Z",
-      "category": "NACHRICHTEN"
+      "source": "TAZ.DE",
+      "title": "Ausstellung über Dichterin Mascha Kaléko: Verborgen glüht der freie Weltblick",
+      "excerpt": "Berlin muss geglänzt haben. Eine Ausstellung im Centrum Judaicum über die Dichterin Mascha Kaléko, die von den Nazis vertrieben wurde, kann traurig machen. mehr...",
+      "url": "https://taz.de/Ausstellung-ueber-Dichterin-Mascha-Kaleko/!6235976/",
+      "publishedAt": "2027-01-02T08:27:00.000Z",
+      "category": "POLITIK"
     },
     {
-      "source": "DLF",
-      "title": "Mittlerer Osten - Iran kündigt Treffen zur regionalen Sicherheit an",
-      "excerpt": "Der Iran hat für Sonntag ein Treffen mit den Außenministern von Saudi-Arabien, Ägypten, der Türkei, Katar und Pakistan zur regionalen Sicherheit angekündigt.",
-      "url": "https://www.deutschlandfunk.de/iran-kuendigt-treffen-zur-regionalen-sicherheit-an-106.html",
-      "publishedAt": "2027-01-02T03:18:29.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "UNO - Blauhelm-Mission Unifil beginnt \"geordneten Rückzug\" aus dem Libanon",
-      "excerpt": "Nach dem Ablauf ihres Mandats hat die UNO-Mission Unifil im Libanon den Beginn des geordneten Rückzugs aus dem Süden des Landes bekanntgegeben.",
-      "url": "https://www.deutschlandfunk.de/blauhelm-mission-unifil-beginnt-geordneten-rueckzug-aus-dem-libanon-104.html",
-      "publishedAt": "2027-01-02T03:18:29.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Gazastreifen - Mindestens 18 Tote nach israelischen Angriffen auf Palästinensergebiet",
-      "excerpt": "Nach israelischen Angriffen im Gazastreifen hat sich die Zahl der Todesopfer erhöht.",
-      "url": "https://www.deutschlandfunk.de/mindestens-18-tote-nach-israelischen-angriffen-auf-palaestinensergebiet-102.html",
-      "publishedAt": "2027-01-02T03:18:29.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "USA - Kalifornisches Gericht bremst Newsom bei Umwandlung von Todesstrafen aus",
-      "excerpt": "In den USA hat das Oberste Gericht von Kalifornien eine Initiative von Gouverneur Newsom teilweise untersagt, wonach alle Todesstrafen in lebenslange Haft umgewandelt werden sollten.",
-      "url": "https://www.deutschlandfunk.de/kalifornisches-gericht-bremst-newsom-bei-umwandlung-von-todesstrafen-aus-102.html",
-      "publishedAt": "2027-01-02T03:18:29.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "2026 - Zahl der Gewebespenden gestiegen",
-      "excerpt": "Im Jahr 2026 gab es 4.800 Gewebespenden. Das meldet die Deutsche Gesellschaft für Gewebetransplantation (DGFG). Das ist eine Steigerung um knapp 15 Prozent. Dabei handelt es sich um vorläufige Zahlen der DGFG, die nach e",
-      "url": "https://www.deutschlandfunk.de/zahl-der-gewebespenden-gestiegen-104.html",
-      "publishedAt": "2027-01-02T03:18:29.000Z",
-      "category": "NACHRICHTEN"
-    },
-    {
-      "source": "DLF",
-      "title": "Wetter - Bewölkt und einzelne Schnee- und Regenschauer, 1 bis 7 Grad",
-      "excerpt": "Das Wetter: Wechselnd bis stark bewölkt und einzelne Schnee-, Graupel- oder Regenschauer.Tagsüber nachlassender Wind. Höchstwerte 1 bis 7 Grad. Am morgigen Sonntag weiterhin wechselhaft mit Regen- und Schneeschauern, an ",
-      "url": "https://www.deutschlandfunk.de/bewoelkt-und-einzelne-schnee-und-regenschauer-1-bis-7-grad-100.html",
-      "publishedAt": "2027-01-02T03:18:29.000Z",
-      "category": "NACHRICHTEN"
+      "source": "TAGESSCHAU.DE",
+      "title": "Neue Führung im US-Kongress - Hakeem Jeffries schreibt Geschichte",
+      "excerpt": "Der neue US-Kongress tritt morgen zusammen - und schreibt gleich Geschichte. Das Repräsentantenhaus wählt Hakeem Jeffries zum Sprecher. Er ist dann einer der mächtigsten US-Politiker - und der erste Schwarze in diesem Am",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-kongress-jeffries-100.html",
+      "publishedAt": "2027-01-02T08:26:12.000Z",
+      "category": "AUSLANDSPOLITIK"
     },
     {
       "source": "TAGESSCHAU.DE",
       "title": "USA und Israel greifen Iran an",
-      "excerpt": "Die USA und Israel haben Ziele in Iran angegriffen. Aus mehreren Großstädten in dem Land wurden Explosionen gemeldet. Iran reagierte mit Raketenbeschuss auf Israel.",
+      "excerpt": "Die USA und Israel haben Ziele in Iran angegriffen. Aus mehreren Großstädten in dem Land wurden Explosionen gemeldet. Iran reagierte mit Raketenbeschuss auf Israel und Angriffen auf viele andere Länder der Region.",
       "url": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html",
-      "publishedAt": "2027-01-02T01:58:28.000Z",
+      "publishedAt": "2027-01-02T08:24:55.000Z",
       "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Auf die finnische Art: Der Mann, der weiß, wie man mit Russland spricht",
+      "excerpt": "Finnlands Präsident Stubb setzt auf Stärke, Gesprächsbereitschaft – und Coolness. Beim russischen Machthaber Putin zeigt dies offenbar Wirkung. mehr...",
+      "url": "https://taz.de/Auf-die-finnische-Art/!6235972/",
+      "publishedAt": "2027-01-02T08:24:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Zukunftsforschung: „Vielleicht geht es jetzt wieder langsam bergauf“",
+      "excerpt": "Die einen fürchten den Weltuntergang, die anderen träumen vom Mars. Die Zukunftsforscher Matthias und Tristan Horx halten beides für wenig hilfreich. mehr...",
+      "url": "https://taz.de/Zukunftsforschung/!6236066/",
+      "publishedAt": "2027-01-02T08:23:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Eurovision – Europa auf links gedreht: Ein freies, gar soziales Europa – das wäre doch was!",
+      "excerpt": "Europa ist in Bewegung – in welche Richtung, entscheidet sich im Superwahljahr 2027, in dem 150 Millionen Europäer zur Urne gerufen werden. mehr...",
+      "url": "https://taz.de/Eurovision---Europa-auf-links-gedreht/!6236010/",
+      "publishedAt": "2027-01-02T08:19:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Superwahljahr 2027 in Europa: In der Summe eine Richtungsentscheidung",
+      "excerpt": "Die einen predigen Hass, andere pflegen Umverteilungsutopien, die einen wollen sparen, die anderen aufrüsten. 2027 wird über Europas Zukunft abgestimmt. mehr...",
+      "url": "https://taz.de/Superwahljahr-2027-in-Europa/!6236035/",
+      "publishedAt": "2027-01-02T08:18:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Ein Jahr nach Stromanschlag in Berlin: Große Lücken bei den „Leuchttürmen“",
+      "excerpt": "Ein Jahr nach dem Blackout rüstet Berlin auf beim Schutz kritischer Infrastruktur. Allerdings ist erst jeder zweite „Katastrophenschutz-Leuchtturm“ einsatzbereit. mehr...",
+      "url": "https://taz.de/Ein-Jahr-nach-dem-Stromanschlag/!6241670/",
+      "publishedAt": "2027-01-02T08:03:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Wahljahr in Frankreich: Starke Vorbehalte gegen Deutschland und die EU",
+      "excerpt": "Wenn Frankreich im Frühjahr einen neuen Präsidenten wählt, müssen sich Deutschland und die EU auf schwierige Zeiten einstellen. Die führenden Kandidaten Le Pen und Mélenchon setzen auf strikte Distanz zu Berlin und Brüss",
+      "url": "https://www.tagesschau.de/ausland/europa/frankreich-wahljahr-deutschland-eu-100.html",
+      "publishedAt": "2027-01-02T06:19:38.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Das ändert sich 2027 in der Klimapolitik",
+      "excerpt": "Nach langem Streit hat die Bundesregierung wichtige Entscheidungen für 2027 getroffen: Die Stromsteuer soll sinken, Solaranlagen werden doch weiter gefördert. Wer seine Heizung austauschen möchte, muss einiges beachten. ",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/klimapolitik-ausblick-2027-100.html",
+      "publishedAt": "2027-01-02T06:15:52.000Z",
+      "category": "INNENPOLITIK"
+    },
+    {
+      "source": "TAGESSCHAU.DE",
+      "title": "Krieg gegen die Ukraine: Waffenruhe endet - Raketenalarm ausgelöst",
+      "excerpt": "Die Feuerpause war brüchig - seit heute Nacht ist die Waffenruhe zwischen Russland und der Ukraine auch offiziell beendet. Die ukrainische Flugabwehr löste umgehend Raketenalarm aus.",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-164.html",
+      "publishedAt": "2027-01-02T05:47:44.000Z",
+      "category": "AUSLANDSPOLITIK"
+    },
+    {
+      "source": "TAZ.DE",
+      "title": "Israel und USA greifen Iran an: Explosionen im Iran, in Israel und arabischen Staaten",
+      "excerpt": "USA und Israel bombardieren erneut Ziele im Iran. Teheran schlägt zurück und attackiert Golfstaaten. EU und Bundesregierung fordern Rückkehr zur Diplomatie. Iran meldet Tod von Ex-Außenminister. mehr...",
+      "url": "https://taz.de/Israel-und-USA-greifen-Iran-an/!6242681/",
+      "publishedAt": "2027-01-02T05:35:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "SPIEGEL.DE",
+      "title": "Friedrich Merz: Grünenchefin Dröge wirft dem Kanzler Gestümper vor",
+      "excerpt": "Die Co-Fraktionschefin der Grünen hält Merz für den Falschen im Kanzleramt – und würde ihm gern eine Weiterbildung empfehlen. Sie spekuliert aber nicht auf vorgezogene Neuwahlen.",
+      "url": "https://www.spiegel.de/politik/friedrich-merz-gruenen-chefin-droege-wirft-dem-kanzler-gestuemper-vor-a-46e206aa-ae29-40b6-9a6f-52be029fa66f#ref=rss",
+      "publishedAt": "2027-01-02T05:27:00.000Z",
+      "category": "POLITIK"
+    },
+    {
+      "source": "SPIEGEL.DE",
+      "title": "News: Angriff auf Iran, neuer US-Kongress, Laura Dahlmeier",
+      "excerpt": "USA und Israel greifen Iran an. Der neue US-Kongress konstituiert sich. 2027 wird ein Schicksalsjahr für Europa. Das ist die Lage am Samstagmorgen.",
+      "url": "https://www.spiegel.de/politik/deutschland/news-angriff-auf-iran-neuer-us-kongress-laura-dahlmeier-a-79d10a69-e11a-42a2-b749-59bec4e01dcf#ref=rss",
+      "publishedAt": "2027-01-02T05:21:00.000Z",
+      "category": "POLITIK"
     },
     {
       "source": "SPIEGEL.DE",
@@ -323,58 +467,10 @@
     },
     {
       "source": "TAZ.DE",
-      "title": "Hybride russische Kriegsführung: Angebliche Notärztin in der Ukraine weiter in U-Haft",
-      "excerpt": "Die Aktivistin Valentyna Moloda wurde nach Behauptungen über ein angebliches Foltergefängnis inhaftiert. Ihre Vorwürfe sind aber nicht völlig haltlos. mehr...",
-      "url": "https://taz.de/Hybride-russische-Kriegsfuehrung/!6242343/",
-      "publishedAt": "2027-01-01T18:34:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "US-Angriff auf Havanna: Corona und Trump stürzen Kuba in seine schwerste Krise",
-      "excerpt": "Seit den 1960er Jahren bekämpfen die USA das kubanische Regime mit einem Handelsembargo. US-Präsident Donald Trump verschärft es massiv. mehr...",
-      "url": "https://taz.de/US-Angriff-auf-Havanna/!6242346/",
-      "publishedAt": "2027-01-01T18:34:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
       "title": "Neue private Altersvorsorge: Eine Rente, die stresst",
       "excerpt": "Die seit Neujahr geltenden Regeln könnten höhere Renditen als „Riester“ bringen. Der Nachteil: Jeder muss zum Rentenexperten in eigener Sache werden. mehr...",
       "url": "https://taz.de/Neue-private-Altersvorsorge/!6242349/",
       "publishedAt": "2027-01-01T18:33:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Sechs Rückblicke aufs Theaterjahr 2026: Alle lieben Else",
-      "excerpt": "Das Theaterjahr 2026 war geprägt von Personalien, maroder Infrastruktur und formalen Superlativen. Dazwischen drängten sich Kunst und Politik. Sechs Rückblicke. mehr...",
-      "url": "https://taz.de/Sechs-Rueckblicke-aufs-Theaterjahr-2026/!6235849/",
-      "publishedAt": "2027-01-01T18:33:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "Gedenken ein Jahr nach Brandkatastrophe von Crans-Montana",
-      "excerpt": "41 Menschen starben vor einem Jahr, als bei einer Silvesterparty in Crans-Montana ein Feuer ausbrach. Vor der Bar und bei einer bewegenden Trauerfeier erinnerten nun Überlebende und Angehörige an die Opfer. Von P. Verne,",
-      "url": "https://www.tagesschau.de/ausland/europa/crans-montana-gedenken-104.html",
-      "publishedAt": "2027-01-01T17:45:53.000Z",
-      "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Guatemalas Präsident unter Druck: Großer Frust über den zaudernden Arévalo",
-      "excerpt": "Vor drei Jahren startete Guatemalas Präsident als Hoffnungsträger. Ein Jahr vor dem Ende seiner Amtszeit hat er ein massives Glaubwürdigkeitsproblem. mehr...",
-      "url": "https://taz.de/Guatemalas-Praesident-unter-Druck/!6242354/",
-      "publishedAt": "2027-01-01T16:39:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Expertin über 7. Oktober 2023: „Neue Verbrechen gegen die Menschlichkeit“",
-      "excerpt": "Die Hamas-Verbrechen gegen Frauen und Kinder wurden von einer Zivilkommission dokumentiert. Deren Gründerin Cochav Elkayam-Levy hat klare Forderungen an die neue Regierung in Israel. mehr...",
-      "url": "https://taz.de/Expertin-ueber-7-Oktober-2023/!6240005/",
-      "publishedAt": "2027-01-01T16:38:00.000Z",
       "category": "POLITIK"
     },
     {
@@ -391,14 +487,6 @@
       "excerpt": "Der Staat fördert seit dem neuen Jahr Anlagen in sogenannte Altersvorsorgedepots. Verbraucherschützer mahnen zu Gelassenheit und gründlicher Prüfung. mehr...",
       "url": "https://taz.de/Neue-Altersvorsorgedepots-ab-Januar/!6242381/",
       "publishedAt": "2027-01-01T15:29:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Geflüchtete im südlichen Mittelmeer: Vermisste und Tote zum Jahreswechsel",
-      "excerpt": "Gerade zum Jahreswechsel brechen mehr Migranten von Nordafrika aus nach Europa auf. Viele von ihnen sterben wegen des rauen Wetters, die Dunkelziffer ist hoch. mehr...",
-      "url": "https://taz.de/Gefluechtete-im-suedlichen-Mittelmeer/!6242553/",
-      "publishedAt": "2027-01-01T15:25:00.000Z",
       "category": "POLITIK"
     },
     {
@@ -498,14 +586,6 @@
       "category": "AUSLANDSPOLITIK"
     },
     {
-      "source": "TAZ.DE",
-      "title": "Die Wahrheit: Neujahr",
-      "excerpt": "Besondere Anlässe verlangen am Gedichtetag der Wahrheit zur Freude der geneigten Leser nach einem Silvester- und einem Neujahrspoem. mehr...",
-      "url": "https://taz.de/Die-Wahrheit/!6241729/",
-      "publishedAt": "2027-01-01T08:07:00.000Z",
-      "category": "POLITIK"
-    },
-    {
       "source": "TAGESSCHAU.DE",
       "title": "Katastrophe von Crans-Montana - Angehörige und Überlebende gedenken der Opfer",
       "excerpt": "41 Menschen starben, 115 weitere wurden verletzt - vor einem Jahr endete eine fröhliche Silvesterparty im Schweizer Skiort Crans-Montana in einer Katastrophe. Am Jahrestag wird der Opfer gedacht.",
@@ -528,14 +608,6 @@
       "url": "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreise-tankrabatt-spritpreisdeckel-100.html",
       "publishedAt": "2026-12-31T14:25:33.000Z",
       "category": "WIRTSCHAFT & PREISE"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "CIA-Bericht widerspricht Trumps Gründen für Kuba-Angriff",
-      "excerpt": "Ein Bericht der CIA widerlegt offenbar die Argumentation von US-Präsident Trump für den Angriff auf Kuba. Demnach habe keine unmittelbare Gefahr durch kubanische Drohnen bestanden, berichten US-Medien.",
-      "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-drohnen-100.html",
-      "publishedAt": "2026-12-31T13:55:17.000Z",
-      "category": "AUSLANDSPOLITIK"
     },
     {
       "source": "TAGESSCHAU.DE",
@@ -567,14 +639,6 @@
       "excerpt": "Vor einem Jahr starben bei einem Brand in einer Bar in Crans-Montana 41 Menschen, die meisten Jugendliche. Die Aufarbeitung der Katastrophe ist ein Mammutverfahren, das Hinterbliebene und Überlebende erneut fordert. Von ",
       "url": "https://www.tagesschau.de/ausland/europa/schweiz-katastrophe-crans-montana-ein-jahr-danach-100.html",
       "publishedAt": "2026-12-31T09:01:51.000Z",
-      "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "Argentinien nach drei Jahren Milei: Ein Land der zwei Geschwindigkeiten",
-      "excerpt": "Im Oktober stehen in Argentinien Präsidentschaftswahlen an. Der selbsternannte \"Anarcho-Kapitalist\" Milei hat angekündigt, wieder zu kandidieren. Nach drei Amtsjahren ist sein Land zunehmend gespalten. Von Kai Laufen.",
-      "url": "https://www.tagesschau.de/ausland/amerika/milei-argentinien-100.html",
-      "publishedAt": "2026-12-31T07:32:48.000Z",
       "category": "AUSLANDSPOLITIK"
     },
     {
@@ -746,22 +810,6 @@
       "category": "INNENPOLITIK"
     },
     {
-      "source": "SPIEGEL.DE",
-      "title": "Rechtsextremismus: Wie AfD-Anhänger Journalistinnen am Wahlabend attackieren",
-      "excerpt": "Die AfD und ihre Anhänger greifen die Pressefreiheit an. Auch wir beim SPIEGEL sind davon betroffen. Eine unserer Redakteurinnen wurde am Wahlabend in Sachsen-Anhalt von einem Streamer bedrängt. Sie weiß, welcher Strateg",
-      "url": "https://www.spiegel.de/politik/deutschland/rechtsextremismus-wie-afd-anhaenger-journalistinnen-am-wahlabend-attackieren-a-a2d31de2-6776-4fa8-ba5c-a35459fd61de#ref=rss",
-      "publishedAt": "2026-12-30T06:18:00.000Z",
-      "category": "POLITIK"
-    },
-    {
-      "source": "SPIEGEL.DE",
-      "title": "News: Wahlgeheimnis in Deutschland, Gefahren der KI, Trumps Angriff auf Kuba",
-      "excerpt": "Politiker debattieren über die verdeckte Wahl von Regierungschefs. Der US-Kongress knöpft sich bald die KI-Revolution vor. Donald Trumps größter Kuba-Fehler liegt in Asien. Das ist die Lage am Mittwochmorgen.",
-      "url": "https://www.spiegel.de/politik/deutschland/news-wahlgeheimnis-in-deutschland-gefahren-der-ki-trumps-angriff-auf-kuba-a-655c2002-ebc8-46a4-84bf-f58813ac4637#ref=rss",
-      "publishedAt": "2026-12-30T04:37:00.000Z",
-      "category": "POLITIK"
-    },
-    {
       "source": "TAGESSCHAU.DE",
       "title": "NABU verleiht Negativpreis für Energiepolitik der Bundesregierung",
       "excerpt": "Seit 1993 verleiht der NABU einen Preis für \"rückschrittliches Engagement\" beim Umweltschutz. In diesem Jahr geht er an Wirtschaftsministerin Reiche - stellvertretend für die Energiepolitik der Bundesregierung. Von S. He",
@@ -891,27 +939,11 @@
     },
     {
       "source": "TAGESSCHAU.DE",
-      "title": "Kandidat der Studentenliste Saicic gewinnt Präsidentenwahl in Serbien",
-      "excerpt": "Im Oktober hatte die Studentenliste schon die Parlamentswahl gewonnen, nun siegte ihr Kandidat Saicic bei der Präsidentenwahl. Nach Jahren unter Machthaber Vucic hoffen viele Serben auf einen Neuanfang. Von Verena Fücker",
-      "url": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-saicic-100.html",
-      "publishedAt": "2026-12-28T02:05:24.000Z",
-      "category": "AUSLANDSPOLITIK"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
       "title": "Weihnachtsgeschenke: Was tun, wenn das Präsent nicht gefällt?",
       "excerpt": "Der Pullover ist zu groß, das Küchengerät wird nicht gebraucht oder das gleiche Buch liegt schon im Regal: Nicht jedes Weihnachtsgeschenk ist ein Erfolg. Wie sind die Regeln im Handel - und was die Alternativen, falls um",
       "url": "https://www.tagesschau.de/wirtschaft/verbraucher/weihnachten-geschenke-umtausch-rueckgabe-weiterverkauf-100.html",
       "publishedAt": "2026-12-27T16:28:14.000Z",
       "category": "WIRTSCHAFT & PREISE"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "Noch schnell tanken vor dem Jahreswechsel?",
-      "excerpt": "Zum Ende des Jahres laufen der \"Tankrabatt\" und die 12-Uhr-Regel aus. Der neue Spritpreisdeckel greift aber erst ab dem 6. Januar. Was bedeutet das für die Preise an der Zapfsäule?",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/tanken-jahreswechsel-100.html",
-      "publishedAt": "2026-12-27T14:45:22.000Z",
-      "category": "INNENPOLITIK"
     },
     {
       "source": "TAGESSCHAU.DE",
@@ -1031,14 +1063,6 @@
       "excerpt": "Harte Arbeit, bei der immer weniger rumkommt: Die deutschen Landwirte haben im vergangenen Wirtschaftsjahr deutlich weniger verdient. Dafür gibt es vor allem zwei zentrale Gründe.",
       "url": "https://www.tagesschau.de/wirtschaft/verbraucher/bauern-landwirtschaft-gewinneinbruch-krise-100.html",
       "publishedAt": "2026-12-10T11:58:59.000Z",
-      "category": "WIRTSCHAFT & PREISE"
-    },
-    {
-      "source": "TAGESSCHAU.DE",
-      "title": "Verbraucherpreise: Teure Eier, günstige Butter",
-      "excerpt": "Der staatliche Tankrabatt und sinkende Ölpreise haben die Inflation im November gedämpft. Viele Lebensmittel verteuerten sich hingegen, vor allem Eier. Anders bei Butter. Sie wurde günstiger.",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-november-endgueltig-100.html",
-      "publishedAt": "2026-12-10T09:49:09.000Z",
       "category": "WIRTSCHAFT & PREISE"
     },
     {
@@ -1416,14 +1440,6 @@
       "url": "https://www.tagesschau.de/wissen/wissen-abnehmspritze-glp1-haarausfall-100.html",
       "publishedAt": "2026-09-01T08:40:33.000Z",
       "category": "GESUNDHEIT & PSYCHE"
-    },
-    {
-      "source": "TAZ.DE",
-      "title": "Antifa-Film von Leftvision frei streamen: Weil der Staat versagte",
-      "excerpt": "Der Film „Antifa“ des linken Videokollektivs Leftvision erzählt die Geschichte der Bewegung. Ab sofort ist er frei im Netz verfügbar. Wie die taz ihn sieht. mehr...",
-      "url": "https://taz.de/Antifa-Film-von-Leftvision-frei-streamen/!6029660/",
-      "publishedAt": "2024-08-27T09:14:00.000Z",
-      "category": "POLITIK"
     }
   ]
 }
